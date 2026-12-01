@@ -1388,6 +1388,5 @@ namespace AVC
       "Afficher les commandes A>V>C> pertinentes dans les menus contextuels des objets de dessin",
       "Çizim nesnelerinin bağlam menülerinde ilgili A>V>C> komutlarını göster" };
 
-
   }
 }

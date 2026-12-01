@@ -945,6 +945,16 @@ namespace AVC
       "Recharges",
       "Yeniden Doldurmalar"};
 
+    public static readonly string[] Orders = {
+      "Payments",
+      "Платежи",
+      "Pagamenti",
+      "Zahlungen",
+      "付款",
+      "Pagos",
+      "Paiements",
+      "Ödemeler"};
+
     public static readonly string[] Reason = {
       "Reason",
       "Причина",
