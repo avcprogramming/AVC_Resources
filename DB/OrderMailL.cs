@@ -86,5 +86,16 @@ namespace AVC
     public static readonly string[] Signature = {
       "The A>V>C> team", "Команда A>V>C>", "Il team A>V>C>", "Das A>V>C>-Team",
       "A>V>C> 团队", "El equipo A>V>C>", "L'équipe A>V>C>", "A>V>C> ekibi" };
+
+    /// <summary>Пояснение в копии письма для менеджера клиента. {0} — аккаунт клиента.</summary>
+    public static readonly string[] ManagerCopy = {
+      "You are receiving this copy as the manager of the A>V>C> account {0}. The letter below concerns this account.",
+      "Вы получили эту копию как менеджер аккаунта A>V>C> {0}. Письмо ниже относится к этому аккаунту.",
+      "Ricevi questa copia come manager dell'account A>V>C> {0}. La lettera seguente riguarda questo account.",
+      "Sie erhalten diese Kopie als Manager des A>V>C>-Kontos {0}. Das folgende Schreiben betrifft dieses Konto.",
+      "您作为 A>V>C> 账户 {0} 的管理员收到此副本。以下内容涉及该账户。",
+      "Recibes esta copia como gestor de la cuenta A>V>C> {0}. La siguiente carta se refiere a esta cuenta.",
+      "Vous recevez cette copie en tant que gestionnaire du compte A>V>C> {0}. Le message ci-dessous concerne ce compte.",
+      "Bu kopyayı A>V>C> {0} hesabının yöneticisi olarak alıyorsunuz. Aşağıdaki mektup bu hesapla ilgilidir." };
   }
 }
