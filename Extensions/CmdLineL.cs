@@ -460,6 +460,24 @@ namespace AVC
       "Nom du style",
       "Stil adı"};
 
+    public static readonly string[] StyleNameTip = {
+      "Style name for the user. Styles let you save several sets of settings of one command for different tasks and quickly switch between them.\r\n" +
+        "The name is shown in the style list of the settings dialog and in the command prompt when choosing a style. It does not affect the command operation.",
+      "Имя стиля для пользователя. Стили позволяют сохранить несколько наборов настроек одной команды для разных задач и быстро переключаться между ними.\r\n" +
+        "Имя отображается в списке стилей диалога настроек и при выборе стиля в командной строке. На работу команды не влияет.",
+      "Nome dello stile per l'utente. Gli stili permettono di salvare più set di impostazioni dello stesso comando per compiti diversi e di passare rapidamente dall'uno all'altro.\r\n" +
+        "Il nome è visualizzato nell'elenco degli stili della finestra delle impostazioni e nella riga di comando quando si sceglie uno stile. Non influisce sul funzionamento del comando.",
+      "Stilname für den Benutzer. Mit Stilen können Sie mehrere Einstellungssätze eines Befehls für verschiedene Aufgaben speichern und schnell zwischen ihnen wechseln.\r\n" +
+        "Der Name wird in der Stilliste des Einstellungsdialogs und bei der Stilauswahl in der Befehlszeile angezeigt. Er hat keinen Einfluss auf die Ausführung des Befehls.",
+      "供用户识别的样式名称。样式可以为不同任务保存同一命令的多组设置，并在它们之间快速切换。\r\n" +
+        "名称显示在设置对话框的样式列表中，以及在命令行中选择样式时。不影响命令的运行。",
+      "Nombre del estilo para el usuario. Los estilos permiten guardar varios conjuntos de configuraciones de un comando para diferentes tareas y cambiar rápidamente entre ellos.\r\n" +
+        "El nombre se muestra en la lista de estilos del cuadro de configuración y en la línea de comandos al elegir un estilo. No afecta al funcionamiento del comando.",
+      "Nom du style pour l'utilisateur. Les styles permettent d'enregistrer plusieurs jeux de paramètres d'une même commande pour différentes tâches et de passer rapidement de l'un à l'autre.\r\n" +
+        "Le nom s'affiche dans la liste des styles de la boîte de paramètres et dans la ligne de commande lors du choix d'un style. Il n'influence pas le fonctionnement de la commande.",
+      "Kullanıcı için stil adı. Stiller, bir komutun farklı görevler için birden fazla ayar setini kaydetmenizi ve aralarında hızla geçiş yapmanızı sağlar.\r\n" +
+        "Ad, ayarlar penceresindeki stil listesinde ve komut satırında stil seçilirken gösterilir. Komutun çalışmasını etkilemez."};
+
     public static readonly string[] Unsaved = {
       "Unsaved document",
       "Не сохраненный документ",

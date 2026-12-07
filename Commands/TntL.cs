@@ -214,6 +214,134 @@ namespace AVC
       "Bloc créé par la commande TNT à partir du bloc {0}",  // FR
       "TNT komutuyla {0} bloğundan oluşturulan blok" };  // TR
 
+    public static readonly string[] Power = {
+      "Explosion Force",
+      "Сила взрыва",
+      "Forza di esplosione",
+      "Explosionskraft",
+      "爆炸力",
+      "Fuerza de explosión",  // ES
+      "Force d'explosion",  // FR
+      "Patlama Gücü" };             // TR
+
+    public static readonly string[] PowerTip = {
+      "TNT command setting. Explosion force: how many times the distance from each part to the geometric center of the assembly will increase.\r\n" +
+        "Must be greater than 1 (1.5 to 4 is optimal). It is offered by default in the command prompt and is saved after each input.",
+      "Настройка команды TNT. Сила взрыва: во сколько раз увеличится расстояние от каждой детали до геометрического центра сборки.\r\n" +
+        "Должна быть больше 1 (оптимально от 1.5 до 4). Предлагается по умолчанию в запросе команды и сохраняется после каждого ввода.",
+      "Impostazione del comando TNT. Forza dell'esplosione: quante volte aumenterà la distanza di ogni parte dal centro geometrico dell'assieme.\r\n" +
+        "Deve essere maggiore di 1 (ottimale da 1,5 a 4). Viene proposta come predefinita nella richiesta del comando e salvata dopo ogni inserimento.",
+      "Einstellung des TNT-Befehls. Explosionskraft: um wie viel sich der Abstand jedes Teils zum geometrischen Mittelpunkt der Baugruppe vergrößert.\r\n" +
+        "Muss größer als 1 sein (optimal 1,5 bis 4). Wird in der Befehlsabfrage als Standard angeboten und nach jeder Eingabe gespeichert.",
+      "TNT 命令设置。爆炸力：每个零件到装配几何中心的距离增大的倍数。\r\n" +
+        "必须大于 1（最佳为 1.5 到 4）。在命令提示中作为默认值提供，每次输入后保存。",
+      "Configuración del comando TNT. Fuerza de explosión: cuántas veces aumentará la distancia de cada pieza al centro geométrico del ensamblaje.\r\n" +
+        "Debe ser mayor que 1 (óptimo de 1,5 a 4). Se ofrece por defecto en la solicitud del comando y se guarda después de cada entrada.",  // ES
+      "Paramètre de la commande TNT. Force d'explosion : combien de fois la distance de chaque pièce au centre géométrique de l'assemblage augmentera.\r\n" +
+        "Doit être supérieure à 1 (optimal de 1,5 à 4). Elle est proposée par défaut dans l'invite de commande et enregistrée après chaque saisie.",  // FR
+      "TNT komutu ayarı. Patlama gücü: her parçanın montajın geometrik merkezine olan uzaklığının kaç kat artacağı.\r\n" +
+        "1'den büyük olmalıdır (en uygun değer 1,5 ile 4 arası). Komut isteminde varsayılan olarak önerilir ve her girişten sonra kaydedilir." };  // TR
+
+    public static readonly string[] ExcludingLayer = {
+      "Layer of exploded blocks",
+      "Слой взорванных блоков",
+      "Layer dei blocchi esplosi",
+      "Layer der Explosionsblöcke",
+      "爆炸块图层",
+      "Capa de bloques explotados",                    // ES
+      "Calque des blocs éclatés",                      // FR
+      "Patlatılmış blok katmanı" };                    // TR
+
+    public static readonly string[] ExcludingLayerTip = {
+      "Layer for new blocks created by the TNT command from a block-assembly.\r\n" +
+        "By default, this is the Excluding layer, which all A>V>C> commands ignore, so exploded views do not add extra parts to tables.\r\n" +
+        "If the layer is not in the drawing, it will be created. Leave blank so as not to assign a special layer.",
+      "Слой для новых блоков, созданных командой TNT из блока-сборки.\r\n" +
+        "По умолчанию это слой Excluding, который игнорируют все команды A>V>C>, поэтому взорванные виды не добавят лишних деталей в таблицы.\r\n" +
+        "Если слоя нет в чертеже, он будет создан. Оставьте поле пустым, чтобы не назначать особый слой.",
+      "Layer per i nuovi blocchi creati dal comando TNT da un blocco-assieme.\r\n" +
+        "Per impostazione predefinita è il layer Excluding, ignorato da tutti i comandi A>V>C>, quindi le viste esplose non aggiungono parti in più alle tabelle.\r\n" +
+        "Se il layer non esiste nel disegno, verrà creato. Lasciare vuoto per non assegnare un layer speciale.",
+      "Layer für neue Blöcke, die der TNT-Befehl aus einem Baugruppenblock erstellt.\r\n" +
+        "Standardmäßig ist dies der Layer Excluding, den alle A>V>C>-Befehle ignorieren, sodass Explosionsansichten keine zusätzlichen Teile in Tabellen einfügen.\r\n" +
+        "Wenn der Layer in der Zeichnung fehlt, wird er erstellt. Leer lassen, um keinen speziellen Layer zuzuweisen.",
+      "TNT 命令从装配块创建的新块所在的图层。\r\n" +
+        "默认为 Excluding 图层，所有 A>V>C> 命令都会忽略该图层，因此爆炸视图不会向表格添加多余的零件。\r\n" +
+        "如果图形中没有该图层，将自动创建。留空则不指定特殊图层。",
+      "Capa para los nuevos bloques creados por el comando TNT a partir de un bloque-ensamblaje.\r\n" +
+        "Por defecto es la capa Excluding, que todos los comandos A>V>C> ignoran, por lo que las vistas explotadas no añaden piezas adicionales a las tablas.\r\n" +
+        "Si la capa no existe en el dibujo, se creará. Deje el campo vacío para no asignar una capa especial.",  // ES
+      "Calque des nouveaux blocs créés par la commande TNT à partir d'un bloc-assemblage.\r\n" +
+        "Par défaut, il s'agit du calque Excluding, ignoré par toutes les commandes A>V>C>, de sorte que les vues éclatées n'ajoutent pas de pièces supplémentaires aux tableaux.\r\n" +
+        "Si le calque n'existe pas dans le dessin, il sera créé. Laissez vide pour ne pas attribuer de calque spécial.",  // FR
+      "TNT komutunun montaj bloğundan oluşturduğu yeni blokların katmanı.\r\n" +
+        "Varsayılan olarak tüm A>V>C> komutlarının yok saydığı Excluding katmanıdır; böylece patlatılmış görünümler tablolara fazladan parça eklemez.\r\n" +
+        "Katman çizimde yoksa oluşturulur. Özel bir katman atamamak için boş bırakın." };  // TR
+
+    public static readonly string[] BlockNameTemplate = {
+      "Exploded block name",
+      "Имя взорванного блока",
+      "Nome del blocco esploso",
+      "Name des Explosionsblocks",
+      "爆炸块名称",
+      "Nombre del bloque explotado",                   // ES
+      "Nom du bloc éclaté",                            // FR
+      "Patlatılmış blok adı" };                        // TR
+
+    public static readonly string[] BlockNameTemplateTip = {
+      "Name template for the new block created by the TNT command from a block-assembly.\r\n" +
+        "Substitutions of the source block are available, for example: %name% - source block name, %tntpower% - explosion force.\r\n" +
+        "If a block with this name already exists, its contents will be replaced and all its references will be preserved.",
+      "Шаблон имени нового блока, который команда TNT создает из блока-сборки.\r\n" +
+        "Доступны подстановки исходного блока, например: %name% - имя исходного блока, %tntpower% - сила взрыва.\r\n" +
+        "Если блок с таким именем уже есть, его содержимое будет заменено, а все ссылки на него сохранятся.",
+      "Modello del nome del nuovo blocco creato dal comando TNT da un blocco-assieme.\r\n" +
+        "Sono disponibili le sostituzioni del blocco sorgente, ad esempio: %name% - nome del blocco sorgente, %tntpower% - forza dell'esplosione.\r\n" +
+        "Se esiste già un blocco con questo nome, il suo contenuto verrà sostituito e tutti i riferimenti verranno mantenuti.",
+      "Namensvorlage für den neuen Block, den der TNT-Befehl aus einem Baugruppenblock erstellt.\r\n" +
+        "Ersetzungen des Quellblocks sind verfügbar, zum Beispiel: %name% - Name des Quellblocks, %tntpower% - Explosionskraft.\r\n" +
+        "Wenn bereits ein Block mit diesem Namen existiert, wird sein Inhalt ersetzt und alle Referenzen bleiben erhalten.",
+      "TNT 命令从装配块创建的新块的名称模板。\r\n" +
+        "可使用源块的替换符，例如：%name% - 源块名称，%tntpower% - 爆炸力。\r\n" +
+        "如果已存在同名块，其内容将被替换，所有引用将被保留。",
+      "Plantilla del nombre del nuevo bloque creado por el comando TNT a partir de un bloque-ensamblaje.\r\n" +
+        "Están disponibles las sustituciones del bloque de origen, por ejemplo: %name% - nombre del bloque de origen, %tntpower% - fuerza de explosión.\r\n" +
+        "Si ya existe un bloque con este nombre, su contenido se reemplazará y se conservarán todas sus referencias.",  // ES
+      "Modèle du nom du nouveau bloc créé par la commande TNT à partir d'un bloc-assemblage.\r\n" +
+        "Les substitutions du bloc source sont disponibles, par exemple : %name% - nom du bloc source, %tntpower% - force d'explosion.\r\n" +
+        "Si un bloc portant ce nom existe déjà, son contenu sera remplacé et toutes ses références seront conservées.",  // FR
+      "TNT komutunun montaj bloğundan oluşturduğu yeni bloğun ad şablonu.\r\n" +
+        "Kaynak bloğun yer değiştirmeleri kullanılabilir, örneğin: %name% - kaynak blok adı, %tntpower% - patlama gücü.\r\n" +
+        "Bu adda bir blok zaten varsa içeriği değiştirilir ve tüm referansları korunur." };  // TR
+
+    public static readonly string[] WorkWith2d = {
+      "Process 2D curves and other objects",
+      "Обрабатывать 2d-кривые и прочие объекты",
+      "Elaborare curve 2D e altri oggetti",
+      "2D-Kurven und andere Objekte verarbeiten",
+      "处理二维曲线和其他对象",
+      "Procesar curvas 2D y otros objetos",            // ES
+      "Traiter les courbes 2D et autres objets",       // FR
+      "2D eğrileri ve diğer nesneleri işle" };         // TR
+
+    public static readonly string[] WorkWith2dTip = {
+      "Explode not only 3D solids and blocks with solids, but also surfaces, regions, meshes, and 2D curves.\r\n" +
+        "Can also be toggled with the Process2d option when entering the explosion force.",
+      "Разносить не только 3D-солиды и блоки с солидами, но и поверхности, области, сети и 2d-кривые.\r\n" +
+        "Можно переключить опцией Обрабатывать2d при вводе силы взрыва.",
+      "Esplodere non solo solidi 3D e blocchi con solidi, ma anche superfici, regioni, mesh e curve 2D.\r\n" +
+        "Si può attivare anche con l'opzione Elaborare2d durante l'inserimento della forza dell'esplosione.",
+      "Nicht nur 3D-Volumenkörper und Blöcke mit Volumenkörpern auseinanderziehen, sondern auch Flächen, Regionen, Netze und 2D-Kurven.\r\n" +
+        "Kann auch mit der Option Verarbeiten2d bei der Eingabe der Explosionskraft umgeschaltet werden.",
+      "不仅分解三维实体和包含实体的块，还包括曲面、面域、网格和二维曲线。\r\n" +
+        "也可在输入爆炸力时通过“其它对象(P)”选项切换。",
+      "Separar no solo sólidos 3D y bloques con sólidos, sino también superficies, regiones, mallas y curvas 2D.\r\n" +
+        "También se puede alternar con la opción Procesar2d al introducir la fuerza de explosión.",  // ES
+      "Éclater non seulement les solides 3D et les blocs contenant des solides, mais aussi les surfaces, régions, maillages et courbes 2D.\r\n" +
+        "Peut aussi être basculé avec l'option Traiter2d lors de la saisie de la force d'explosion.",  // FR
+      "Yalnızca 3D katıları ve katı içeren blokları değil, yüzeyleri, bölgeleri, kafesleri ve 2D eğrileri de patlat.\r\n" +
+        "Patlama gücü girilirken İşle2d seçeneğiyle de değiştirilebilir." };  // TR
+
     public static readonly string[] PowerPrompt = {
       "TNT command setting - Explosion Force",
       "Настройка команды TNT - сила взрыва",

@@ -15,7 +15,7 @@ namespace AVC
       "  Le style PlaceLeader sera utilisé : {0}",      // FR
       "  PlaceLeader stili kullanılacak: {0}" };        // TR
 
-    public static readonly string[] DefHidden = {
+    public static readonly string[] DefHiddenPrefix = {
       "Hidden:\\P",
       "Невидимые:\\P",
       "Nascosto:\\P",
@@ -377,6 +377,34 @@ namespace AVC
       "Crear un texto con una lista de piezas para las que no se encontró ningún punto visible",  // ES
       "Créer un texte avec une liste de pièces pour lesquelles aucun point visible n'a été trouvé",  // FR
       "Görünür nokta bulunmayan parçaların listesini içeren bir metin oluşturun"};  // TR
+
+    public static readonly string[] HiddenPrefix = {
+      "Invisible parts list prefix",
+      "Заголовок списка невидимых деталей",
+      "Prefisso dell'elenco delle parti invisibili",
+      "Präfix der Liste unsichtbarer Teile",
+      "不可见零件列表前缀",
+      "Prefijo de la lista de piezas invisibles",      // ES
+      "Préfixe de la liste des pièces invisibles",     // FR
+      "Görünmez parça listesi öneki"};                 // TR
+
+    public static readonly string[] HiddenPrefixTip = {
+      "Text before the list of parts for which no visible point was found (option 'List of invisible parts').\r\n" +
+        "\\P is a line break in MText. There is no field for this setting in the dialog yet.",
+      "Текст перед списком деталей, для которых не нашлось видимой точки (опция 'Список невидимых деталей').\r\n" +
+        "\\P - перенос строки в MText. В диалоге пока нет поля для этой настройки.",
+      "Testo prima dell'elenco delle parti per le quali non è stato trovato alcun punto visibile (opzione 'Elenco delle parti invisibili').\r\n" +
+        "\\P è un a capo in MText. Nella finestra di dialogo non c'è ancora un campo per questa impostazione.",
+      "Text vor der Liste der Teile, für die kein sichtbarer Punkt gefunden wurde (Option 'Liste der unsichtbaren Teile').\r\n" +
+        "\\P ist ein Zeilenumbruch in MText. Im Dialog gibt es noch kein Feld für diese Einstellung.",
+      "未找到可见点的零件列表之前的文本（选项“隐形零件清单”）。\r\n" +
+        "\\P 是 MText 中的换行符。对话框中暂时没有此设置的字段。",
+      "Texto antes de la lista de piezas para las que no se encontró ningún punto visible (opción 'Lista de piezas invisibles').\r\n" +
+        "\\P es un salto de línea en MText. Todavía no hay un campo para esta configuración en el cuadro de diálogo.",  // ES
+      "Texte avant la liste des pièces pour lesquelles aucun point visible n'a été trouvé (option 'Liste des pièces invisibles').\r\n" +
+        "\\P est un saut de ligne dans MText. Il n'y a pas encore de champ pour ce paramètre dans la boîte de dialogue.",  // FR
+      "Görünür nokta bulunamayan parçaların listesinden önceki metin ('Görünmez parçaların listesi' seçeneği).\r\n" +
+        "\\P, MText'te satır sonudur. İletişim kutusunda bu ayar için henüz bir alan yok."};  // TR
 
     public static readonly string[] PlaceLeft = {
       "Place left",

@@ -1057,6 +1057,32 @@ namespace AVC
       "Windows panosundan DWG tablosuna metin tablosu ekleme. " +
         "Uzun tabloları düzenlere bölme."};
 
+    public static readonly string[] QCleaningTip = {
+      "Quick cleaning of large cluttered drawings (for example, after import from PDF). " +
+        "Deletes curves of zero length and area, then selects all objects similar to the picked sample " +
+        "(type, layer, color, lineweight, linetype, length, area, block name, text) for deletion.",
+      "Быстрая чистка больших замусоренных чертежей (например, после импорта из PDF). " +
+        "Удаляет кривые нулевой длины и площади, затем выбирает все объекты, похожие на указанный образец " +
+        "(тип, слой, цвет, вес и тип линии, длина, площадь, имя блока, текст), для удаления.",
+      "Pulizia rapida di disegni grandi e disordinati (ad esempio, dopo l'importazione da PDF). " +
+        "Elimina le curve di lunghezza e area nulle, poi seleziona tutti gli oggetti simili al campione indicato " +
+        "(tipo, layer, colore, spessore e tipo di linea, lunghezza, area, nome del blocco, testo) per l'eliminazione.",
+      "Schnelle Bereinigung großer, überladener Zeichnungen (z. B. nach dem Import aus PDF). " +
+        "Löscht Kurven mit Länge und Fläche null und wählt dann alle Objekte aus, die der gewählten Probe ähneln " +
+        "(Typ, Layer, Farbe, Linienstärke, Linientyp, Länge, Fläche, Blockname, Text), um sie zu löschen.",
+      "快速清理大型杂乱图纸（例如从 PDF 导入后）。" +
+        "删除长度和面积为零的曲线，然后选择与所选样本相似的所有对象" +
+        "（类型、图层、颜色、线宽、线型、长度、面积、块名、文字）以便删除。",
+      "Limpieza rápida de dibujos grandes y desordenados (por ejemplo, tras importar desde PDF). " +
+        "Elimina curvas de longitud y área cero y luego selecciona todos los objetos similares a la muestra indicada " +
+        "(tipo, capa, color, grosor y tipo de línea, longitud, área, nombre de bloque, texto) para eliminarlos.",
+      "Nettoyage rapide de grands dessins encombrés (par exemple, après une importation depuis un PDF). " +
+        "Supprime les courbes de longueur et de surface nulles, puis sélectionne tous les objets semblables à l'échantillon choisi " +
+        "(type, calque, couleur, épaisseur et type de ligne, longueur, surface, nom de bloc, texte) pour les supprimer.",
+      "Büyük ve karmaşık çizimlerin hızlı temizliği (örneğin PDF'den içe aktarma sonrası). " +
+        "Sıfır uzunluk ve alana sahip eğrileri siler, ardından seçilen örneğe benzeyen tüm nesneleri " +
+        "(tür, katman, renk, çizgi kalınlığı ve tipi, uzunluk, alan, blok adı, metin) silmek için seçer."};
+
     public static readonly string[] ReduceWTip = {
       "Cut through windows or pockets in free places of the part to reduce its weight.",
       "Вырезать сквозные окна или выборки (карманы) в свободных местах детали, чтоб уменьшить ее вес.",
@@ -1514,6 +1540,19 @@ namespace AVC
       "Créer une boucle fermée autour d'une courbe à une distance spécifiée. Fusionner plusieurs de ces contours.",
       "Belirtilen mesafede bir eğri etrafında kapalı bir döngü oluşturma. Birkaç bu tür konturu birleştirme."};
 
+    /// <summary>
+    /// Описание команды-псевдонима. {0} - имя основной команды
+    /// </summary>
+    public static readonly string[] AliasTip = {
+      "Alias of the {0} command. See the description and settings of the main command.",
+      "Псевдоним команды {0}. Смотрите описание и настройки основной команды.",
+      "Alias del comando {0}. Vedere la descrizione e le impostazioni del comando principale.",
+      "Alias des Befehls {0}. Siehe Beschreibung und Einstellungen des Hauptbefehls.",
+      "{0} 命令的别名。请参阅主命令的说明和设置。",
+      "Alias del comando {0}. Consulte la descripción y la configuración del comando principal.",
+      "Alias de la commande {0}. Voir la description et les paramètres de la commande principale.",
+      "{0} komutunun takma adı. Ana komutun açıklamasına ve ayarlarına bakın."};
+
     // ============================================================================================================
     // Button Tips ================================================================================================
 
@@ -1939,6 +1978,26 @@ namespace AVC
       "Copia de seguridad de configuración de programas A>V>C>",
       "Sauvegarde des paramètres des programmes A>V>C>",
       "A>V>C> Program Ayarlarını Yedekle"};
+
+    public static readonly string[] Mcp = {
+      "AI assistant (MCP)",
+      "ИИ-ассистент (MCP)",
+      "Assistente IA (MCP)",
+      "KI-Assistent (MCP)",
+      "AI 助手 (MCP)",
+      "Asistente de IA (MCP)",       // ES
+      "Assistant IA (MCP)",          // FR
+      "Yapay zekâ asistanı (MCP)"};  // TR
+
+    public static readonly string[] McpTip = {
+      "Connecting an AI chat (Cherry Studio and similar) to A>V>C> settings via a local MCP server",
+      "Подключение ИИ-чата (Cherry Studio и аналогов) к настройкам A>V>C> через локальный MCP-сервер",
+      "Collegamento di una chat IA (Cherry Studio e simili) alle impostazioni A>V>C> tramite un server MCP locale",
+      "Verbindung eines KI-Chats (Cherry Studio u. ä.) mit den A>V>C>-Einstellungen über einen lokalen MCP-Server",
+      "通过本地 MCP 服务器将 AI 聊天 (Cherry Studio 等) 连接到 A>V>C> 设置",
+      "Conexión de un chat de IA (Cherry Studio y similares) a la configuración de A>V>C> mediante un servidor MCP local",
+      "Connexion d'un chat IA (Cherry Studio et similaires) aux paramètres A>V>C> via un serveur MCP local",
+      "Bir yapay zekâ sohbetini (Cherry Studio vb.) yerel MCP sunucusu üzerinden A>V>C> ayarlarına bağlama"};
 
     // ======================================================================================
     // Program Sections =======================================================================

@@ -67,6 +67,50 @@ namespace AVC
       "Quelle est l'erreur de comparaison de longueur acceptable ? (ou 0)",  // FR
       "Kabul edilebilir uzunluk karşılaştırma hatası nedir? (veya 0)" };  // TR
 
+    public static readonly string[] Tolerance = {
+      "Comparison tolerance",
+      "Точность сравнения",
+      "Tolleranza di confronto",
+      "Vergleichstoleranz",
+      "比较公差",
+      "Tolerancia de comparación",                   // ES
+      "Tolérance de comparaison",                     // FR
+      "Karşılaştırma toleransı" };                   // TR
+
+    public static readonly string[] ToleranceTip = {
+      "Allowable difference in length (perimeter), area and text height for objects similar to the sample. " +
+        "Curves shorter than this value and with an area less than its square are deleted as garbage at the start of the command.\n" +
+        "0 - automatically: one millionth of the overall size of the drawing. Current drawing units (mm or inch).\n" +
+        "It can also be changed with the Tolerance option when selecting a sample.",
+      "Допустимая разница длины (периметра), площади и высоты текста у объектов, похожих на образец. " +
+        "Кривые короче этого значения и с площадью меньше его квадрата удаляются как мусор в начале команды.\n" +
+        "0 - автоматически: одна миллионная от габарита чертежа. В текущих единицах чертежа (мм или дюйм).\n" +
+        "Можно изменить и опцией Точность при выборе образца.",
+      "Differenza ammessa di lunghezza (perimetro), area e altezza del testo per gli oggetti simili al campione. " +
+        "Le curve più corte di questo valore e con un'area inferiore al suo quadrato vengono eliminate come spazzatura all'avvio del comando.\n" +
+        "0 - automaticamente: un milionesimo della dimensione complessiva del disegno. Unità correnti del disegno (mm o pollici).\n" +
+        "Può essere modificata anche con l'opzione Tolleranza durante la selezione del campione.",
+      "Zulässiger Unterschied in Länge (Umfang), Fläche und Texthöhe bei Objekten, die der Probe ähneln. " +
+        "Kurven, die kürzer als dieser Wert sind und eine Fläche kleiner als sein Quadrat haben, werden zu Beginn des Befehls als Müll gelöscht.\n" +
+        "0 - automatisch: ein Millionstel der Gesamtgröße der Zeichnung. Aktuelle Zeichnungseinheiten (mm oder Zoll).\n" +
+        "Kann auch mit der Option Toleranz bei der Auswahl der Probe geändert werden.",
+      "与样本相似的对象在长度（周长）、面积和文字高度上允许的差异。" +
+        "长度小于此值且面积小于其平方的曲线在命令开始时作为垃圾删除。\n" +
+        "0 - 自动：图纸总尺寸的百万分之一。使用当前图纸单位（毫米或英寸）。\n" +
+        "也可在选择样本时通过“宽容”选项更改。",
+      "Diferencia admisible de longitud (perímetro), área y altura de texto para los objetos similares a la muestra. " +
+        "Las curvas más cortas que este valor y con un área menor que su cuadrado se eliminan como basura al inicio del comando.\n" +
+        "0 - automáticamente: una millonésima del tamaño total del dibujo. Unidades actuales del dibujo (mm o pulgadas).\n" +
+        "También se puede cambiar con la opción Tolerancia al seleccionar la muestra.",  // ES
+      "Différence admissible de longueur (périmètre), de surface et de hauteur de texte pour les objets semblables à l'échantillon. " +
+        "Les courbes plus courtes que cette valeur et dont la surface est inférieure à son carré sont supprimées comme déchets au début de la commande.\n" +
+        "0 - automatiquement : un millionième de la taille hors tout du dessin. Unités actuelles du dessin (mm ou pouce).\n" +
+        "Peut aussi être modifiée avec l'option Tolérance lors de la sélection de l'échantillon.",  // FR
+      "Örneğe benzeyen nesneler için uzunluk (çevre), alan ve metin yüksekliğinde izin verilen fark. " +
+        "Bu değerden kısa ve alanı karesinden küçük olan eğriler komutun başında çöp olarak silinir.\n" +
+        "0 - otomatik: çizimin toplam boyutunun milyonda biri. Geçerli çizim birimleri (mm veya inç).\n" +
+        "Örnek seçilirken Tolerans seçeneğiyle de değiştirilebilir." };  // TR
+
     public static readonly string[] Selected = {
       "  Selected {0} objects",
       "  Выбрано {0} объектов",

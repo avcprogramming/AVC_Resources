@@ -4319,6 +4319,76 @@ namespace AVC
       "Inconnu",
       "Bilinmeyen"};
 
+    public static readonly string[] UseUnknownTip = {
+      "Unknown purpose. Left for compatibility with old versions; it is treated as Volume.",
+      "Назначение неизвестно. Оставлено для совместимости со старыми версиями, учитывается как Массив.",
+      "Scopo sconosciuto. Mantenuto per compatibilità con le versioni precedenti, viene considerato come Volume.",
+      "Unbekannter Zweck. Aus Kompatibilitätsgründen mit alten Versionen beibehalten, wird wie Volumen behandelt.",
+      "用途未知。为兼容旧版本而保留，按体积材料处理。",
+      "Propósito desconocido. Se conserva por compatibilidad con versiones antiguas y se trata como Volumen.",
+      "Objectif inconnu. Conservé pour la compatibilité avec les anciennes versions, traité comme Volume.",
+      "Bilinmeyen amaç. Eski sürümlerle uyumluluk için korunmuştur, Hacim olarak değerlendirilir."};
+
+    public static readonly string[] UseVolumeTip = {
+      "Bulk material. Measured by the volume of parts, cubic meters | cubic inches. Default use when the purpose is unknown. Try not to use it.",
+      "Массив. Учет по объему деталей, кубометры | кубические дюймы. Используется по умолчанию, если назначение неизвестно. Старайтесь не применять.",
+      "Materiale massiccio. Misurato in base al volume delle parti, metri cubi | pollici cubi. Uso predefinito quando lo scopo è sconosciuto. Cercate di non usarlo.",
+      "Massivmaterial. Abrechnung nach dem Volumen der Teile, Kubikmeter | Kubikzoll. Standardverwendung, wenn der Zweck unbekannt ist. Möglichst nicht verwenden.",
+      "实体材料。按零件体积计量，立方米 | 立方英寸。用途未知时的默认值。尽量不要使用。",
+      "Material macizo. Se mide por el volumen de las piezas, metros cúbicos | pulgadas cúbicas. Uso por defecto cuando el propósito es desconocido. Intente no usarlo.",
+      "Matériau massif. Mesuré par le volume des pièces, mètres cubes | pouces cubes. Utilisation par défaut lorsque l'objectif est inconnu. Essayez de ne pas l'utiliser.",
+      "Masif malzeme. Parçaların hacmine göre ölçülür, metreküp | inç küp. Amaç bilinmediğinde varsayılan kullanım. Kullanmamaya çalışın."};
+
+    public static readonly string[] UseSheetTip = {
+      "Flat sheet material for sawing or milling parts. Measured by the facade area of parts, square meters | square inches. The sheet size is used for nesting and for checking part thickness.",
+      "Листовой материал для раскроя или фрезеровки деталей. Учет по площади фасада деталей, квадратные метры | квадратные дюймы. Размер листа используется для раскроя и проверки толщины деталей.",
+      "Materiale in fogli per il taglio o la fresatura delle parti. Misurato in base all'area della facciata delle parti, metri quadrati | pollici quadrati. La dimensione del foglio è usata per il nesting e per il controllo dello spessore delle parti.",
+      "Plattenmaterial zum Sägen oder Fräsen von Teilen. Abrechnung nach der Frontfläche der Teile, Quadratmeter | Quadratzoll. Die Plattengröße wird für die Verschachtelung und zur Prüfung der Teiledicke verwendet.",
+      "用于锯切或铣削零件的板材。按零件正面面积计量，平方米 | 平方英寸。板材尺寸用于排料和检查零件厚度。",
+      "Material en lámina para cortar o fresar piezas. Se mide por el área de la fachada de las piezas, metros cuadrados | pulgadas cuadradas. El tamaño de la lámina se usa para el anidado y para comprobar el espesor de las piezas.",
+      "Matériau en feuille pour le sciage ou le fraisage des pièces. Mesuré par la surface de façade des pièces, mètres carrés | pouces carrés. La taille de la feuille sert à l'imbrication et à la vérification de l'épaisseur des pièces.",
+      "Parçaların kesilmesi veya frezelenmesi için levha malzeme. Parçaların ön yüz alanına göre ölçülür, metrekare | inç kare. Levha boyutu yerleşim ve parça kalınlığının kontrolü için kullanılır."};
+
+    public static readonly string[] UseRodTip = {
+      "Linear material: bars, pipes, rods, profiles, moldings, cornices, baseboards. Measured by the length of parts, linear meters | inches.",
+      "Погонаж: бруски, трубы, прутки, прокат, профили, молдинги, багеты, карнизы, плинтусы. Учет по длине деталей, погонные метры | дюймы.",
+      "Materiale lineare: barre, tubi, tondini, profilati, modanature, cornici, battiscopa. Misurato in base alla lunghezza delle parti, metri lineari | pollici.",
+      "Langmaterial: Stäbe, Rohre, Stangen, Profile, Leisten, Gesimse, Sockelleisten. Abrechnung nach der Länge der Teile, laufende Meter | Zoll.",
+      "线材：棒材、管材、型材、线条、檐口、踢脚线。按零件长度计量，延米 | 英寸。",
+      "Material lineal: barras, tubos, varillas, perfiles, molduras, cornisas, zócalos. Se mide por la longitud de las piezas, metros lineales | pulgadas.",
+      "Matériau linéaire : barres, tubes, tiges, profilés, moulures, corniches, plinthes. Mesuré par la longueur des pièces, mètres linéaires | pouces.",
+      "Boy malzeme: çubuklar, borular, profiller, pervazlar, kornişler, süpürgelikler. Parçaların uzunluğuna göre ölçülür, metre | inç."};
+
+    public static readonly string[] UseCoverTip = {
+      "Coating: paint, film, laminate. Parts cannot be made of it; it is assigned to the faces of parts. Measured by the face area, square meters | square inches.",
+      "Покрытие: краска, пленка, ламинат. Из него нельзя сделать деталь, оно назначается граням деталей. Учет по площади граней, квадратные метры | квадратные дюймы.",
+      "Rivestimento: vernice, pellicola, laminato. Non si possono realizzare parti con esso, viene assegnato alle facce delle parti. Misurato in base all'area delle facce, metri quadrati | pollici quadrati.",
+      "Beschichtung: Farbe, Folie, Laminat. Daraus können keine Teile hergestellt werden, sie wird den Flächen der Teile zugewiesen. Abrechnung nach der Flächengröße, Quadratmeter | Quadratzoll.",
+      "涂层：油漆、薄膜、层压板。不能用它制作零件，它被指定给零件的面。按面面积计量，平方米 | 平方英寸。",
+      "Recubrimiento: pintura, película, laminado. No se pueden hacer piezas con él; se asigna a las caras de las piezas. Se mide por el área de las caras, metros cuadrados | pulgadas cuadradas.",
+      "Revêtement : peinture, film, stratifié. On ne peut pas en faire de pièces ; il est attribué aux faces des pièces. Mesuré par la surface des faces, mètres carrés | pouces carrés.",
+      "Kaplama: boya, film, laminat. Ondan parça yapılamaz; parçaların yüzlerine atanır. Yüz alanına göre ölçülür, metrekare | inç kare."};
+
+    public static readonly string[] UseBandingTip = {
+      "Edge banding. Parts cannot be made of it; it is assigned to the narrow end faces (edges) of parts. Measured by the length of the edge, linear meters | inches.",
+      "Кромка. Из нее нельзя сделать деталь, она назначается узким торцам деталей. Учет по длине торца, погонные метры | дюймы.",
+      "Bordo. Non si possono realizzare parti con esso, viene assegnato alle facce strette (bordi) delle parti. Misurato in base alla lunghezza del bordo, metri lineari | pollici.",
+      "Kante. Daraus können keine Teile hergestellt werden, sie wird den schmalen Stirnflächen (Kanten) der Teile zugewiesen. Abrechnung nach der Kantenlänge, laufende Meter | Zoll.",
+      "封边。不能用它制作零件，它被指定给零件的窄端面（边缘）。按边长计量，延米 | 英寸。",
+      "Canto. No se pueden hacer piezas con él; se asigna a las caras estrechas (cantos) de las piezas. Se mide por la longitud del canto, metros lineales | pulgadas.",
+      "Chant. On ne peut pas en faire de pièces ; il est attribué aux faces étroites (chants) des pièces. Mesuré par la longueur du chant, mètres linéaires | pouces.",
+      "Kenar bandı. Ondan parça yapılamaz; parçaların dar uç yüzlerine (kenarlarına) atanır. Kenar uzunluğuna göre ölçülür, metre | inç."};
+
+    public static readonly string[] UseVariesTip = {
+      "The selected materials have different uses.",
+      "У выбранных материалов разное использование.",
+      "I materiali selezionati hanno usi diversi.",
+      "Die ausgewählten Materialien haben unterschiedliche Verwendungen.",
+      "所选材料的用途各不相同。",
+      "Los materiales seleccionados tienen usos diferentes.",
+      "Les matériaux sélectionnés ont des utilisations différentes.",
+      "Seçilen malzemelerin kullanımları farklıdır."};
+
     // ============================================================================================================
     // MatQuantity для MatTable
     // ============================================================================================================

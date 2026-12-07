@@ -388,7 +388,7 @@ namespace AVC
       "Etiket metin stili.\r\n" +  // TR
         "Geçerli stili kullanmak için boş bırakın." };
 
-    public static readonly string[] ZTip = {
+    public static readonly string[] OnXYTip = {
       "Project the mark's location on the XY plane of the current coordinate system.",
       "Проецировать точку расположения метки на плоскость XY текущей системы координат.",
       "Proiettare la posizione del segno sul piano XY del sistema di coordinate corrente.",

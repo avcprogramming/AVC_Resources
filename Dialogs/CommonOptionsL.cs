@@ -59,7 +59,7 @@ namespace AVC
       "Tüm A>V>C> eklentileri için kısmi CUIX özelleştirme dosyalarını AutoCAD'den kaldırın ve tekrar yükleyin.\r\n" +
         "Bu, kendileri yüklenmediyse tüm komutların menülerini ve düğmelerini görmenize yardımcı olacaktır."};
 
-    public static readonly string[] BandingTip = {
+    public static readonly string[] BandingOffcutTip = {
       "An addition to the length of the edge to account for the margin for the cut from the two ends of the edge of the part.\r\n" +
         "Used to calculate the price of edge bandings. In drawing units (millimeters or inches).",
       "Добавка к длине кромки для учета запаса на отрез с двух концов торца детали.\r\n" +
@@ -686,6 +686,42 @@ namespace AVC
         "Ne kadar çok - hesaplamalar o kadar hassas. Ancak AutoCAD|BricsCAD yedinci basamaktan beri acımasızca yalan söylüyor.\r\n" +
         "Dikkatli değiştirin!"};
 
+    public static readonly string[] AngleToContiguousFace = {
+      "Angle of contiguous faces",
+      "Угол смежных граней",
+      "Angolo delle facce contigue",
+      "Winkel angrenzender Flächen",
+      "相邻面角度",
+      "Ángulo de caras contiguas",
+      "Angle des faces contiguës",
+      "Bitişik yüz açısı"};
+
+    public static readonly string[] AngleToContiguousFaceTip = {
+      "Maximum break angle between solid faces or curve segments at which they are considered contiguous (smoothly connected) and are processed together.\r\n" +
+        "From 0.1 to 5 degrees, default 3 degrees.\r\n" +
+        "There is no setting for this in the user interface yet.",
+      "Максимальный угол излома между гранями солида или сегментами кривой, при котором они считаются смежными (плавно сопряженными) и обрабатываются совместно.\r\n" +
+        "От 0.1 до 5 градусов, по умолчанию 3 градуса.\r\n" +
+        "В интерфейсе пользователя пока нет этой настройки.",
+      "Angolo massimo di rottura tra le facce di un solido o i segmenti di una curva per cui sono considerati contigui (raccordati) e vengono elaborati insieme.\r\n" +
+        "Da 0,1 a 5 gradi, predefinito 3 gradi.\r\n" +
+        "Nell'interfaccia utente non c'è ancora questa impostazione.",
+      "Maximaler Knickwinkel zwischen Flächen eines Volumenkörpers oder Kurvensegmenten, bei dem sie als angrenzend (tangential verbunden) gelten und gemeinsam verarbeitet werden.\r\n" +
+        "Von 0,1 bis 5 Grad, Standard 3 Grad.\r\n" +
+        "In der Benutzeroberfläche gibt es diese Einstellung noch nicht.",
+      "实体面或曲线段之间的最大折角，在此角度内它们被视为相邻（平滑连接）并一起处理。\r\n" +
+        "范围 0.1 到 5 度，默认 3 度。\r\n" +
+        "用户界面中暂时没有此设置。",
+      "Ángulo máximo de quiebre entre caras de un sólido o segmentos de una curva para considerarlas contiguas (unidas suavemente) y procesarlas juntas.\r\n" +
+        "De 0,1 a 5 grados, por defecto 3 grados.\r\n" +
+        "Todavía no hay esta configuración en la interfaz de usuario.",
+      "Angle de cassure maximal entre les faces d'un solide ou les segments d'une courbe pour qu'ils soient considérés comme contigus (raccordés) et traités ensemble.\r\n" +
+        "De 0,1 à 5 degrés, 3 degrés par défaut.\r\n" +
+        "Ce paramètre n'est pas encore disponible dans l'interface utilisateur.",
+      "Katı yüzleri veya eğri parçaları arasındaki, bunların bitişik (yumuşak bağlı) sayılıp birlikte işlendiği en büyük kırılma açısı.\r\n" +
+        "0,1 ile 5 derece arası, varsayılan 3 derece.\r\n" +
+        "Kullanıcı arayüzünde henüz bu ayar yok."};
+
     public static readonly string[] LinearTip = {
       "The maximum allowable deviation and quantization step of sizes.\r\n" +
         "It is used to compare the distances between points to define linearity and plane.\r\n" +
@@ -843,7 +879,7 @@ namespace AVC
       "Tolérance",
       "Tolerans"};
 
-    public static readonly string[] Banding = {
+    public static readonly string[] BandingOffcut = {
       "Offcut for Banding",
       "Обрезок кромки",
       "Rifilatura dei bordi",
@@ -1387,6 +1423,62 @@ namespace AVC
       "Mostrar los comandos A>V>C> relevantes en los menús contextuales de los objetos de dibujo",
       "Afficher les commandes A>V>C> pertinentes dans les menus contextuels des objets de dessin",
       "Çizim nesnelerinin bağlam menülerinde ilgili A>V>C> komutlarını göster" };
+
+    public static readonly string[] MaxMesh = {
+      "Maximum mesh size",
+      "Максимальный размер сети",
+      "Dimensione massima della mesh",
+      "Maximale Netzgröße",
+      "最大网格尺寸",
+      "Tamaño máximo de malla",
+      "Taille maximale du maillage",
+      "Maksimum ağ boyutu" };
+
+    public static readonly string[] MaxMeshTip = {
+      "Maximum number of mesh faces (polyface mesh, polygon mesh, subdivision mesh).\r\n" +
+        "More complex meshes are not processed by A>V>C> commands. 0 - no limit.",
+      "Максимальное количество граней сети (многогранная сеть, полигональная сеть, сеть подразделения).\r\n" +
+        "Более сложные сети команды A>V>C> не обрабатывают. 0 - без ограничений.",
+      "Numero massimo di facce della mesh (mesh poliedrica, mesh poligonale, mesh di suddivisione).\r\n" +
+        "Le mesh più complesse non vengono elaborate dai comandi A>V>C>. 0 - nessun limite.",
+      "Maximale Anzahl der Netzflächen (Vielflächennetz, Polygonnetz, Unterteilungsnetz).\r\n" +
+        "Komplexere Netze werden von A>V>C>-Befehlen nicht verarbeitet. 0 - keine Begrenzung.",
+      "网格面的最大数量（多面网格、多边形网格、细分网格）。\r\n" +
+        "A>V>C> 命令不处理更复杂的网格。0 - 无限制。",
+      "Número máximo de caras de la malla (malla policara, malla poligonal, malla de subdivisión).\r\n" +
+        "Los comandos A>V>C> no procesan mallas más complejas. 0 - sin límite.",
+      "Nombre maximal de faces du maillage (maillage polyface, maillage polygonal, maillage de subdivision).\r\n" +
+        "Les maillages plus complexes ne sont pas traités par les commandes A>V>C>. 0 - pas de limite.",
+      "Ağın maksimum yüz sayısı (çok yüzlü ağ, çokgen ağ, alt bölüm ağı).\r\n" +
+        "Daha karmaşık ağlar A>V>C> komutları tarafından işlenmez. 0 - sınır yok." };
+
+    public static readonly string[] MaxFaces = {
+      "Maximum solid faces",
+      "Максимум поверхностей солида",
+      "Numero massimo di facce del solido",
+      "Maximale Anzahl der Volumenkörperflächen",
+      "实体最大面数",
+      "Máximo de caras del sólido",
+      "Nombre maximal de faces du solide",
+      "Maksimum katı yüz sayısı" };
+
+    public static readonly string[] MaxFacesTip = {
+      "Maximum number of solid faces stored in the part metric.\r\n" +
+        "More complex solids are reported as problematic, their coverings and bandings are not stored in the metric.",
+      "Максимальное количество поверхностей солида, сохраняемых в метрике детали.\r\n" +
+        "Более сложные солиды помечаются как проблемные, их покрытия и кромки в метрике не сохраняются.",
+      "Numero massimo di facce del solido memorizzate nella metrica del pezzo.\r\n" +
+        "I solidi più complessi vengono segnalati come problematici, i loro rivestimenti e bordi non vengono memorizzati nella metrica.",
+      "Maximale Anzahl der Volumenkörperflächen, die in der Teilemetrik gespeichert werden.\r\n" +
+        "Komplexere Volumenkörper werden als problematisch gemeldet, ihre Beschichtungen und Kanten werden nicht in der Metrik gespeichert.",
+      "零件度量中保存的实体面的最大数量。\r\n" +
+        "更复杂的实体会被标记为有问题，其覆盖层和封边不会保存在度量中。",
+      "Número máximo de caras del sólido guardadas en la métrica de la pieza.\r\n" +
+        "Los sólidos más complejos se marcan como problemáticos, sus recubrimientos y cantos no se guardan en la métrica.",
+      "Nombre maximal de faces du solide enregistrées dans la métrique de la pièce.\r\n" +
+        "Les solides plus complexes sont signalés comme problématiques, leurs revêtements et chants ne sont pas enregistrés dans la métrique.",
+      "Parça metriğinde saklanan maksimum katı yüz sayısı.\r\n" +
+        "Daha karmaşık katılar sorunlu olarak işaretlenir, kaplamaları ve kenar bantları metrikte saklanmaz." };
 
   }
 }

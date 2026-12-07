@@ -81,6 +81,7 @@
     <Compile Include="Commands\InvertL.cs" />
     <Compile Include="Commands\LayL.cs" />
     <Compile Include="Commands\MarkL.cs" />
+    <Compile Include="Commands\McpL.cs" />
     <Compile Include="Commands\MeshCmdL.cs" />
     <Compile Include="Commands\MultiSliceL.cs" />
     <Compile Include="Commands\NumberingL.cs" />
