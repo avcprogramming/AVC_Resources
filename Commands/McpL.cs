@@ -9,29 +9,29 @@ namespace AVC
   McpL
   {
     public static readonly string[] Hint = {
-      "The AI chat can read and change the settings of A>V>C> commands, system variables of the CAD and open drawings. " +
-        "Copy the configuration below and import it into the MCP servers list of Cherry Studio. " +
+      "The AI chat can read and change the settings of A>V>C> commands, system variables of the CAD and open drawings. \r\n" +
+        "Copy the configuration below and import it into the MCP servers list of Cherry Studio. \r\n" +
         "All CAD windows with A>V>C> are available through one address.",
-      "ИИ-чат сможет читать и менять настройки команд A>V>C>, системные переменные CAD и открывать чертежи. " +
-        "Скопируйте конфигурацию ниже и импортируйте её в список MCP-серверов Cherry Studio. " +
+      "ИИ-чат сможет читать и менять настройки команд A>V>C>, системные переменные CAD и открывать чертежи. \r\n" +
+        "Скопируйте конфигурацию ниже и импортируйте её в список MCP-серверов Cherry Studio. \r\n" +
         "Все окна CAD с A>V>C> доступны через один адрес.",
-      "La chat IA potrà leggere e modificare le impostazioni dei comandi A>V>C>, le variabili di sistema del CAD e aprire disegni. " +
-        "Copia la configurazione qui sotto e importala nell'elenco dei server MCP di Cherry Studio. " +
+      "La chat IA potrà leggere e modificare le impostazioni dei comandi A>V>C>, le variabili di sistema del CAD e aprire disegni. \r\n" +
+        "Copia la configurazione qui sotto e importala nell'elenco dei server MCP di Cherry Studio. \r\n" +
         "Tutte le finestre CAD con A>V>C> sono accessibili tramite un unico indirizzo.",
-      "Der KI-Chat kann die Einstellungen der A>V>C>-Befehle und die Systemvariablen des CAD lesen und ändern sowie Zeichnungen öffnen. " +
-        "Kopieren Sie die Konfiguration unten und importieren Sie sie in die MCP-Serverliste von Cherry Studio. " +
+      "Der KI-Chat kann die Einstellungen der A>V>C>-Befehle und die Systemvariablen des CAD lesen und ändern sowie Zeichnungen öffnen. \r\n" +
+        "Kopieren Sie die Konfiguration unten und importieren Sie sie in die MCP-Serverliste von Cherry Studio. \r\n" +
         "Alle CAD-Fenster mit A>V>C> sind über eine Adresse erreichbar.",
-      "AI 聊天可以读取和更改 A>V>C> 命令的设置、CAD 系统变量并打开图纸。" +
-        "复制下面的配置并将其导入 Cherry Studio 的 MCP 服务器列表。" +
+      "AI 聊天可以读取和更改 A>V>C> 命令的设置、CAD 系统变量并打开图纸。\r\n" +
+        "复制下面的配置并将其导入 Cherry Studio 的 MCP 服务器列表。\r\n" +
         "所有带有 A>V>C> 的 CAD 窗口都可以通过一个地址访问。",
-      "El chat de IA podrá leer y cambiar la configuración de los comandos A>V>C>, las variables de sistema del CAD y abrir dibujos. " +  // ES
-        "Copie la configuración de abajo e impórtela en la lista de servidores MCP de Cherry Studio. " +
+      "El chat de IA podrá leer y cambiar la configuración de los comandos A>V>C>, las variables de sistema del CAD y abrir dibujos. \r\n" +  // ES
+        "Copie la configuración de abajo e impórtela en la lista de servidores MCP de Cherry Studio. \r\n" +
         "Todas las ventanas CAD con A>V>C> están disponibles a través de una sola dirección.",
-      "Le chat IA pourra lire et modifier les paramètres des commandes A>V>C>, les variables système du CAO et ouvrir des dessins. " +  // FR
-        "Copiez la configuration ci-dessous et importez-la dans la liste des serveurs MCP de Cherry Studio. " +
+      "Le chat IA pourra lire et modifier les paramètres des commandes A>V>C>, les variables système du CAO et ouvrir des dessins. \r\n" +  // FR
+        "Copiez la configuration ci-dessous et importez-la dans la liste des serveurs MCP de Cherry Studio. \r\n" +
         "Toutes les fenêtres CAO avec A>V>C> sont accessibles via une seule adresse.",
-      "Yapay zekâ sohbeti A>V>C> komutlarının ayarlarını ve CAD sistem değişkenlerini okuyup değiştirebilir, çizimleri açabilir. " +  // TR
-        "Aşağıdaki yapılandırmayı kopyalayıp Cherry Studio'nun MCP sunucuları listesine aktarın. " +
+      "Yapay zekâ sohbeti A>V>C> komutlarının ayarlarını ve CAD sistem değişkenlerini okuyup değiştirebilir, çizimleri açabilir. \r\n" +  // TR
+        "Aşağıdaki yapılandırmayı kopyalayıp Cherry Studio'nun MCP sunucuları listesine aktarın. \r\n" +
         "A>V>C> yüklü tüm CAD pencerelerine tek bir adresten erişilebilir."};
 
     public static readonly string[] Enabled = {
@@ -174,15 +174,90 @@ namespace AVC
       "❌ Le serveur MCP n'a pas démarré : {0}",  // FR
       "❌ MCP sunucusu başlatılamadı: {0}"};      // TR
 
-    public static readonly string[] LastRequest = {
-      "Last request: {0}",
-      "Последний запрос: {0}",
-      "Ultima richiesta: {0}",
-      "Letzte Anfrage: {0}",
-      "最后请求: {0}",
-      "Última solicitud: {0}",     // ES
-      "Dernière requête : {0}",    // FR
-      "Son istek: {0}"};           // TR
+    public static readonly string[] CallStats = {
+      "{0}: ≈{1} tokens, {2} ms",
+      "{0}: ≈{1} токенов, {2} мс",
+      "{0}: ≈{1} token, {2} ms",
+      "{0}: ≈{1} Token, {2} ms",
+      "{0}: 约 {1} 个 token, {2} 毫秒",
+      "{0}: ≈{1} tokens, {2} ms",    // ES
+      "{0} : ≈{1} jetons, {2} ms",   // FR
+      "{0}: ≈{1} token, {2} ms"};    // TR
+
+    public static readonly string[] TotalStats = {
+      "Since {0}: {1} calls, ≈{2} tokens\r\nTool list: ≈{3} tokens",
+      "С {0}: вызовов {1}, ≈{2} токенов\r\nСписок инструментов: ≈{3} токенов",
+      "Dalle {0}: {1} chiamate, ≈{2} token\r\nElenco strumenti: ≈{3} token",
+      "Seit {0}: {1} Aufrufe, ≈{2} Token\r\nWerkzeugliste: ≈{3} Token",
+      "自 {0} 起: {1} 次调用, 约 {2} 个 token\r\n工具列表: 约 {3} 个 token",
+      "Desde las {0}: {1} llamadas, ≈{2} tokens\r\nLista de herramientas: ≈{3} tokens",   // ES
+      "Depuis {0} : {1} appels, ≈{2} jetons\r\nListe des outils : ≈{3} jetons",          // FR
+      "{0} itibarıyla: {1} çağrı, ≈{2} token\r\nAraç listesi: ≈{3} token"};             // TR
+
+    public static readonly string[] StatsTip = {
+      "Approximate estimate of the tokens that passed through MCP only:\r\n" +
+        "• last request: time, tool, size of its arguments and result, duration;\r\n" +
+        "• since the given time: number of calls and total size of their arguments and results;\r\n" +
+        "• tool list: sent to the model in every AI request.\r\n" +
+        "The AI also spends tokens on the system prompt, the chat history and its own reasoning.\r\n" +
+        "At every step the whole history is sent to the model again together with the tool list\r\n" +
+        "and previous results, so the real consumption is several times higher.\r\n" +
+        "Exact figures are shown by the AI client (for example, Cherry Studio).",
+      "Примерная оценка только тех токенов, что прошли через MCP:\r\n" +
+        "• последний запрос: время, инструмент, размер аргументов и результата, длительность;\r\n" +
+        "• с указанного времени: число вызовов и сумма их аргументов и результатов;\r\n" +
+        "• список инструментов: отправляется модели в каждом запросе к ИИ.\r\n" +
+        "ИИ тратит токены ещё на системный промпт, историю чата и свои рассуждения.\r\n" +
+        "На каждом шаге модели заново отправляется вся история вместе со списком инструментов\r\n" +
+        "и прежними результатами, поэтому реальный расход в несколько раз больше.\r\n" +
+        "Точные цифры показывает ИИ-клиент (например, Cherry Studio).",
+      "Stima approssimativa dei soli token passati attraverso MCP:\r\n" +
+        "• ultima richiesta: ora, strumento, dimensione di argomenti e risultato, durata;\r\n" +
+        "• dall'ora indicata: numero di chiamate e totale dei loro argomenti e risultati;\r\n" +
+        "• elenco strumenti: inviato al modello in ogni richiesta all'IA.\r\n" +
+        "L'IA spende token anche per il prompt di sistema, la cronologia della chat e il proprio ragionamento.\r\n" +
+        "A ogni passo l'intera cronologia viene inviata di nuovo al modello insieme all'elenco degli strumenti\r\n" +
+        "e ai risultati precedenti, quindi il consumo reale è molte volte maggiore.\r\n" +
+        "I valori esatti sono mostrati dal client IA (ad esempio Cherry Studio).",
+      "Ungefähre Schätzung nur der Token, die über MCP gelaufen sind:\r\n" +
+        "• letzte Anfrage: Uhrzeit, Werkzeug, Größe der Argumente und des Ergebnisses, Dauer;\r\n" +
+        "• seit der angegebenen Zeit: Anzahl der Aufrufe und Summe ihrer Argumente und Ergebnisse;\r\n" +
+        "• Werkzeugliste: wird bei jeder KI-Anfrage an das Modell gesendet.\r\n" +
+        "Die KI verbraucht außerdem Token für den Systemprompt, den Chatverlauf und ihre eigenen Überlegungen.\r\n" +
+        "Bei jedem Schritt wird der gesamte Verlauf zusammen mit der Werkzeugliste und den bisherigen\r\n" +
+        "Ergebnissen erneut an das Modell gesendet, daher ist der tatsächliche Verbrauch um ein Mehrfaches höher.\r\n" +
+        "Genaue Werte zeigt der KI-Client (zum Beispiel Cherry Studio).",
+      "仅为经过 MCP 的 token 的大致估算:\r\n" +
+        "• 最后请求: 时间、工具、参数和结果的大小、耗时;\r\n" +
+        "• 自指定时间起: 调用次数及其参数和结果的总大小;\r\n" +
+        "• 工具列表: 每次 AI 请求都会发送给模型。\r\n" +
+        "AI 还会在系统提示、聊天记录和自身推理上消耗 token。\r\n" +
+        "每一步都会把完整的历史记录连同工具列表和之前的结果重新发送给模型，\r\n" +
+        "因此实际消耗要高出数倍。准确数字由 AI 客户端（例如 Cherry Studio）显示。",
+      "Estimación aproximada solo de los tokens que pasaron por MCP:\r\n" +
+        "• última solicitud: hora, herramienta, tamaño de argumentos y resultado, duración;\r\n" +
+        "• desde la hora indicada: número de llamadas y total de sus argumentos y resultados;\r\n" +
+        "• lista de herramientas: se envía al modelo en cada solicitud a la IA.\r\n" +
+        "La IA también gasta tokens en el prompt del sistema, el historial del chat y su propio razonamiento.\r\n" +
+        "En cada paso se vuelve a enviar al modelo todo el historial junto con la lista de herramientas\r\n" +
+        "y los resultados anteriores, por lo que el consumo real es varias veces mayor.\r\n" +
+        "Las cifras exactas las muestra el cliente de IA (por ejemplo, Cherry Studio).",  // ES
+      "Estimation approximative des seuls jetons passés par MCP :\r\n" +
+        "• dernière requête : heure, outil, taille des arguments et du résultat, durée ;\r\n" +
+        "• depuis l'heure indiquée : nombre d'appels et total de leurs arguments et résultats ;\r\n" +
+        "• liste des outils : envoyée au modèle à chaque requête à l'IA.\r\n" +
+        "L'IA dépense aussi des jetons pour le prompt système, l'historique de la conversation et son propre raisonnement.\r\n" +
+        "À chaque étape, tout l'historique est renvoyé au modèle avec la liste des outils et les résultats précédents,\r\n" +
+        "la consommation réelle est donc plusieurs fois plus élevée.\r\n" +
+        "Les chiffres exacts sont affichés par le client IA (par exemple Cherry Studio).", // FR
+      "Yalnızca MCP üzerinden geçen token'ların yaklaşık tahmini:\r\n" +
+        "• son istek: saat, araç, argüman ve sonuç boyutu, süre;\r\n" +
+        "• belirtilen saatten beri: çağrı sayısı ve argüman ile sonuçlarının toplamı;\r\n" +
+        "• araç listesi: her yapay zeka isteğinde modele gönderilir.\r\n" +
+        "Yapay zeka ayrıca sistem istemi, sohbet geçmişi ve kendi akıl yürütmesi için de token harcar.\r\n" +
+        "Her adımda tüm geçmiş, araç listesi ve önceki sonuçlarla birlikte modele yeniden gönderilir,\r\n" +
+        "bu nedenle gerçek tüketim birkaç kat daha fazladır.\r\n" +
+        "Kesin sayıları yapay zeka istemcisi (örneğin Cherry Studio) gösterir."}; // TR
 
     public static readonly string[] Working = {
       "⏳ Working: {0}",

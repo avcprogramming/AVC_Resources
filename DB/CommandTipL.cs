@@ -1979,16 +1979,6 @@ namespace AVC
       "Sauvegarde des paramètres des programmes A>V>C>",
       "A>V>C> Program Ayarlarını Yedekle"};
 
-    public static readonly string[] Mcp = {
-      "AI assistant (MCP)",
-      "ИИ-ассистент (MCP)",
-      "Assistente IA (MCP)",
-      "KI-Assistent (MCP)",
-      "AI 助手 (MCP)",
-      "Asistente de IA (MCP)",       // ES
-      "Assistant IA (MCP)",          // FR
-      "Yapay zekâ asistanı (MCP)"};  // TR
-
     public static readonly string[] McpTip = {
       "Connecting an AI chat (Cherry Studio and similar) to A>V>C> settings via a local MCP server",
       "Подключение ИИ-чата (Cherry Studio и аналогов) к настройкам A>V>C> через локальный MCP-сервер",

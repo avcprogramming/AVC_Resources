@@ -500,6 +500,15 @@ namespace AVC
       "Tabla de materiales",
       "Table des matériaux",
       "Malzeme tablosu" };
+    public static readonly string[] Mcp = {
+      "AI assistant (MCP)",
+      "ИИ Ассистент (MCP)",
+      "Assistente IA (MCP)",
+      "KI-Assistent (MCP)",
+      "AI 助手 (MCP)",
+      "Asistente de IA (MCP)",
+      "Assistant IA (MCP)",
+      "Yapay zekâ asistanı (MCP)" };
     public static readonly string[] MeshToSolid = {
       "Mesh to Solid",
       "Сеть в солид",

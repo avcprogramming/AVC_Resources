@@ -271,6 +271,8 @@ namespace AVC
     public static Bitmap MatTable16 => LoadPng("MatTable16");
     public static Bitmap MatTable32 => LoadPng("MatTable32");
     public static Bitmap MatTable80 => LoadPng("MatTable80");
+    public static Bitmap MCP16 => LoadPng("MCP16");
+    public static Bitmap MCP32 => LoadPng("MCP32");
     public static Bitmap Mechanical32 => LoadPng("Mechanical32");
     public static Bitmap Mesh32 => LoadPng("Mesh32");
     public static Bitmap MeshExplode16 => LoadPng("MeshExplode16");
@@ -490,6 +492,7 @@ namespace AVC
     public static Bitmap Lay120 => LoadPng("Lay120");
     public static Bitmap Mark120 => LoadPng("Mark120");
     public static Bitmap MatTable120 => LoadPng("MatTable120");
+    public static Bitmap MCP120 => LoadPng("MCP120");
     public static Bitmap MeshToSolid120 => LoadPng("MeshToSolid120");
     public static Bitmap Miter120 => LoadPng("Miter120");
     public static Bitmap MNum120 => LoadPng("MNum120");

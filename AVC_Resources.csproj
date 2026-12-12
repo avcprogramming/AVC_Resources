@@ -97,6 +97,7 @@
     <Compile Include="Commands\SmartLeaderL.cs" />
     <Compile Include="Commands\SolidSubL.cs" />
     <Compile Include="StyleParentL.cs" />
+    <Compile Include="StyleL.cs" />
     <Compile Include="Commands\SumLenL.cs" />
     <Compile Include="Commands\TabSlotL.cs" />
     <Compile Include="Commands\TntL.cs" />
@@ -174,6 +175,7 @@
     <EmbeddedResource Include="Resources\Lay120.png" />
     <EmbeddedResource Include="Resources\Mark120.png" />
     <EmbeddedResource Include="Resources\MatTable120.png" />
+    <EmbeddedResource Include="Resources\MCP120.png" />
     <EmbeddedResource Include="Resources\MeshToSolid120.png" />
     <EmbeddedResource Include="Resources\Miter120.png" />
     <EmbeddedResource Include="Resources\MNum120.png" />
@@ -424,6 +426,8 @@
     <EmbeddedResource Include="Resources\MatTable16.png" />
     <EmbeddedResource Include="Resources\MatTable32.png" />
     <EmbeddedResource Include="Resources\MatTable80.png" />
+    <EmbeddedResource Include="Resources\MCP16.png" />
+    <EmbeddedResource Include="Resources\MCP32.png" />
     <EmbeddedResource Include="Resources\Mechanical32.png" />
     <EmbeddedResource Include="Resources\Mesh32.png" />
     <EmbeddedResource Include="Resources\MeshExplode16.png" />

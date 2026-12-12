@@ -625,6 +625,42 @@ namespace AVC
       "Afficher un objet dans un dessin. Les objets masqués de cette manière ne sont disponibles que dans l'arborescence de dessin.",
       "Bir çizimde bir nesneyi gösterme. Bu şekilde gizlenen nesneler yalnızca Çizim Ağacında mevcuttur."};
 
+    public static readonly string[] IsPhysical = {
+      "Physical",
+      "Физический",
+      "Fisico",
+      "Physisch",
+      "物理的",
+      "Físico",      // ES
+      "Physique",    // FR
+      "Fiziksel"};   // TR
+
+    public static readonly string[] IsPhysicalTip = {
+      "A physical object for which a material makes sense:\r\n" +
+        "solids, surfaces, regions, meshes, curves, block references.\r\n" +
+        "Read-only.",
+      "Физический объект, для которого имеет смысл материал:\r\n" +
+        "солиды, поверхности, области, сети, кривые, вхождения блоков.\r\n" +
+        "Только для чтения.",
+      "Un oggetto fisico per il quale ha senso un materiale:\r\n" +
+        "solidi, superfici, regioni, mesh, curve, riferimenti a blocchi.\r\n" +
+        "Sola lettura.",
+      "Ein physisches Objekt, für das ein Material sinnvoll ist:\r\n" +
+        "Volumenkörper, Flächen, Regionen, Netze, Kurven, Blockreferenzen.\r\n" +
+        "Schreibgeschützt.",
+      "材质对其有意义的物理对象：\r\n" +
+         "实体、曲面、面域、网格、曲线、块参照。\r\n" +
+         "只读。",
+      "Un objeto físico para el que tiene sentido un material:\r\n" +
+        "sólidos, superficies, regiones, mallas, curvas, referencias de bloque.\r\n" +
+        "Solo lectura.",
+      "Un objet physique pour lequel un matériau a un sens :\r\n" +
+        "solides, surfaces, régions, maillages, courbes, références de bloc.\r\n" +
+        "Lecture seule.",
+      "Malzemenin anlamlı olduğu fiziksel bir nesne:\r\n" +
+        "katılar, yüzeyler, bölgeler, ağlar, eğriler, blok referansları.\r\n" +
+        "Salt okunur."};
+
 
     public static readonly string[] ExtentsXTip = {
       "X dimensions of the dimensional box into which the object fits. \r\n" +
@@ -1944,6 +1980,49 @@ namespace AVC
       "Blok adı.\r\n" +
         "Adı düzenlemek için Blok sekmesini kullanın\r\n" +
         "ve diğer değişmez blok özellikleri."};
+
+    public static readonly string[] InstanceName = {
+      "Instance Name",
+      "Имя экземпляра",
+      "Nome dell'istanza",
+      "Instanzname",
+      "实例名称",
+      "Nombre de instancia",   // ES
+      "Nom de l'instance",     // FR
+      "Örnek adı"};            // TR
+
+    public static readonly string[] InstanceNameTip = {
+      "The name of the anonymous block definition (variant) of a dynamic block\r\n" +
+        "that the reference actually points to,\r\n" +
+        "or the instance name of a BricsCAD Mechanical component.\r\n" +
+        "Read-only.",
+      "Имя анонимного описания (варианта) динамического блока,\r\n" +
+        "на который на самом деле ссылается вхождение,\r\n" +
+        "или имя экземпляра компонента BricsCAD Mechanical.\r\n" +
+        "Только для чтения.",
+      "Il nome della definizione anonima (variante) di un blocco dinamico\r\n" +
+        "a cui il riferimento punta effettivamente,\r\n" +
+        "oppure il nome dell'istanza di un componente BricsCAD Mechanical.\r\n" +
+        "Sola lettura.",
+      "Der Name der anonymen Blockdefinition (Variante) eines dynamischen Blocks,\r\n" +
+        "auf die die Referenz tatsächlich verweist,\r\n" +
+        "oder der Instanzname einer BricsCAD Mechanical-Komponente.\r\n" +
+        "Schreibgeschützt.",
+      "块参照实际指向的动态块匿名定义（变体）的名称，\r\n" +
+         "或 BricsCAD Mechanical 组件的实例名称。\r\n" +
+         "只读。",
+      "El nombre de la definición anónima (variante) de un bloque dinámico\r\n" +
+        "a la que realmente apunta la referencia,\r\n" +
+        "o el nombre de instancia de un componente de BricsCAD Mechanical.\r\n" +
+        "Solo lectura.",
+      "Le nom de la définition anonyme (variante) d'un bloc dynamique\r\n" +
+        "vers laquelle pointe réellement la référence,\r\n" +
+        "ou le nom d'instance d'un composant BricsCAD Mechanical.\r\n" +
+        "Lecture seule.",
+      "Referansın gerçekte işaret ettiği dinamik bloğun\r\n" +
+        "anonim tanımının (varyantının) adı\r\n" +
+        "veya bir BricsCAD Mechanical bileşeninin örnek adı.\r\n" +
+        "Salt okunur."};
 
     public static readonly string[] NonUniscale = {
       "Distorted",
@@ -4822,6 +4901,42 @@ namespace AVC
         "Katının geometrisindeki herhangi bir değişiklik bu kodu değiştirir.\r\n" +
         "Spline üzerindeki köşeler dikkate alınmaz."};
 
+    public static readonly string[] VertexHashX = {
+      "Mirror Vertex Hash",
+      "Код вершин зеркальный",
+      "Hash dei vertici speculare",
+      "Spiegel-Vertex-Hash",
+      "镜像顶点哈希",
+      "Hash de vértice espejo",   // ES
+      "Hash de vertex miroir",    // FR
+      "Ayna köşe hash'i"};        // TR
+
+    public static readonly string[] VertexHashXTip = {
+      "The hash code for the vertex coordinates of the solid mirrored along X.\r\n" +
+        "Used to find mirrored parts.\r\n" +
+        "Zero if the part is symmetrical with respect to the YZ plane.",
+      "Хэш-код координат вершин солида, отзеркаленного по X.\r\n" +
+        "Используется для поиска зеркальных деталей.\r\n" +
+        "Ноль, если деталь симметрична относительно плоскости YZ.",
+      "Il codice hash delle coordinate dei vertici del solido specchiato lungo X.\r\n" +
+        "Usato per trovare parti speculari.\r\n" +
+        "Zero se la parte è simmetrica rispetto al piano YZ.",
+      "Der Hash-Code der Vertex-Koordinaten des entlang X gespiegelten Volumenkörpers.\r\n" +
+        "Wird verwendet, um gespiegelte Teile zu finden.\r\n" +
+        "Null, wenn das Teil symmetrisch zur YZ-Ebene ist.",
+      "沿 X 镜像的实体顶点坐标的哈希代码。\r\n" +
+         "用于查找镜像零件。\r\n" +
+         "如果零件相对于 YZ 平面对称，则为零。",
+      "El código hash de las coordenadas de los vértices del sólido reflejado en X.\r\n" +
+        "Se utiliza para encontrar piezas simétricas.\r\n" +
+        "Cero si la pieza es simétrica respecto al plano YZ.",
+      "Le code de hachage des coordonnées des sommets du solide en miroir selon X.\r\n" +
+        "Utilisé pour trouver les pièces symétriques.\r\n" +
+        "Zéro si la pièce est symétrique par rapport au plan YZ.",
+      "X boyunca aynalanmış katının köşe koordinatları için hash kodu.\r\n" +
+        "Ayna parçaları bulmak için kullanılır.\r\n" +
+        "Parça YZ düzlemine göre simetrikse sıfırdır."};
+
     public static readonly string[] Chirality = {
       "Chirality",
       "Хиральность",
@@ -6930,6 +7045,6854 @@ namespace AVC
       "Altura",           // ES
       "Hauteur",          // FR
       "Yükseklik" };      // TR
+
+    // ======================================================================================================
+    // CAD styles
+    // ======================================================================================================
+
+    public static readonly string[] IsCurrent = {
+      "Current",
+      "Текущий",
+      "Corrente",
+      "Aktuell",
+      "当前",
+      "Actual",
+      "Courant",
+      "Geçerli"
+    };
+
+    public static readonly string[] IsCurrentTip = {
+      "The style is current in the drawing: new objects are created with it",
+      "Стиль текущий в чертеже: с ним создаются новые объекты",
+      "Lo stile è corrente nel disegno: i nuovi oggetti vengono creati con esso",
+      "Der Stil ist in der Zeichnung aktuell: neue Objekte werden damit erstellt",
+      "该样式是图形中的当前样式：新对象使用它创建",
+      "El estilo es el actual del dibujo: los objetos nuevos se crean con él",
+      "Le style est courant dans le dessin : les nouveaux objets sont créés avec lui",
+      "Stil çizimde geçerli: yeni nesneler bununla oluşturulur"
+    };
+
+    public static readonly string[] IsBuiltIn = {
+      "Built-in",
+      "Встроенный",
+      "Predefinito",
+      "Integriert",
+      "内置",
+      "Integrado",
+      "Intégré",
+      "Yerleşik"
+    };
+
+    public static readonly string[] IsBuiltInTip = {
+      "Standard or system style: it cannot be renamed",
+      "Стандартный или системный стиль: его нельзя переименовать",
+      "Stile standard o di sistema: non può essere rinominato",
+      "Standard- oder Systemstil: er kann nicht umbenannt werden",
+      "标准或系统样式：不能重命名",
+      "Estilo estándar o del sistema: no se puede cambiar el nombre",
+      "Style standard ou système : il ne peut pas être renommé",
+      "Standart veya sistem stili: yeniden adlandırılamaz"
+    };
+
+    public static readonly string[] Description = {
+      "Description",
+      "Описание",
+      "Descrizione",
+      "Beschreibung",
+      "说明",
+      "Descripción",
+      "Description",
+      "Açıklama"
+    };
+
+    public static readonly string[] DescriptionTip = {
+      "Style description",
+      "Описание стиля",
+      "Descrizione dello stile",
+      "Beschreibung des Stils",
+      "样式说明",
+      "Descripción del estilo",
+      "Description du style",
+      "Stil açıklaması"
+    };
+
+    public static readonly string[] FontFile = {
+      "Font file",
+      "Файл шрифта",
+      "File del font",
+      "Schriftdatei",
+      "字体文件",
+      "Archivo de fuente",
+      "Fichier de police",
+      "Yazı tipi dosyası"
+    };
+
+    public static readonly string[] FontFileTip = {
+      "SHX or TrueType (TTF) font file name. The file must be available to CAD",
+      "Имя файла шрифта SHX или TrueType (TTF). Файл должен быть доступен CAD",
+      "Nome del file del font SHX o TrueType (TTF). Il file deve essere disponibile per il CAD",
+      "Name der SHX- oder TrueType-Schriftdatei (TTF). Die Datei muss für CAD verfügbar sein",
+      "SHX 或 TrueType (TTF) 字体文件名。CAD 必须能找到该文件",
+      "Nombre del archivo de fuente SHX o TrueType (TTF). El archivo debe estar disponible para el CAD",
+      "Nom du fichier de police SHX ou TrueType (TTF). Le fichier doit être accessible au CAO",
+      "SHX veya TrueType (TTF) yazı tipi dosya adı. Dosya CAD tarafından erişilebilir olmalıdır"
+    };
+
+    public static readonly string[] BigFontFile = {
+      "Big font file",
+      "Файл большого шрифта",
+      "File big font",
+      "Big-Font-Datei",
+      "大字体文件",
+      "Archivo de fuente grande",
+      "Fichier de grande police",
+      "Büyük yazı tipi dosyası"
+    };
+
+    public static readonly string[] BigFontFileTip = {
+      "SHX big font for Asian characters. Only for SHX fonts",
+      "Большой шрифт SHX для азиатских символов. Только для шрифтов SHX",
+      "Big font SHX per i caratteri asiatici. Solo per font SHX",
+      "SHX-Big-Font für asiatische Zeichen. Nur für SHX-Schriften",
+      "用于亚洲字符的 SHX 大字体。仅适用于 SHX 字体",
+      "Fuente grande SHX para caracteres asiáticos. Solo para fuentes SHX",
+      "Grande police SHX pour les caractères asiatiques. Uniquement pour les polices SHX",
+      "Asya karakterleri için SHX büyük yazı tipi. Yalnızca SHX yazı tipleri için"
+    };
+
+    public static readonly string[] TypeFace = {
+      "Font name",
+      "Имя шрифта",
+      "Nome del font",
+      "Schriftname",
+      "字体名",
+      "Nombre de fuente",
+      "Nom de police",
+      "Yazı tipi adı"
+    };
+
+    public static readonly string[] TypeFaceTip = {
+      "TrueType font family name. Empty for SHX fonts",
+      "Имя семейства шрифта TrueType. Пусто для шрифтов SHX",
+      "Nome della famiglia del font TrueType. Vuoto per i font SHX",
+      "Name der TrueType-Schriftfamilie. Leer für SHX-Schriften",
+      "TrueType 字体族名称。SHX 字体为空",
+      "Nombre de la familia de fuentes TrueType. Vacío para fuentes SHX",
+      "Nom de la famille de polices TrueType. Vide pour les polices SHX",
+      "TrueType yazı tipi ailesi adı. SHX yazı tipleri için boş"
+    };
+
+    public static readonly string[] Bold = {
+      "Bold",
+      "Полужирный",
+      "Grassetto",
+      "Fett",
+      "粗体",
+      "Negrita",
+      "Gras",
+      "Kalın"
+    };
+
+    public static readonly string[] BoldTip = {
+      "Bold style of a TrueType font",
+      "Полужирное начертание шрифта TrueType",
+      "Stile grassetto del font TrueType",
+      "Fettschrift der TrueType-Schrift",
+      "TrueType 字体的粗体样式",
+      "Estilo negrita de la fuente TrueType",
+      "Style gras de la police TrueType",
+      "TrueType yazı tipinin kalın stili"
+    };
+
+    public static readonly string[] Italic = {
+      "Italic",
+      "Курсив",
+      "Corsivo",
+      "Kursiv",
+      "斜体",
+      "Cursiva",
+      "Italique",
+      "İtalik"
+    };
+
+    public static readonly string[] ItalicTip = {
+      "Italic style of a TrueType font",
+      "Курсивное начертание шрифта TrueType",
+      "Stile corsivo del font TrueType",
+      "Kursivschrift der TrueType-Schrift",
+      "TrueType 字体的斜体样式",
+      "Estilo cursiva de la fuente TrueType",
+      "Style italique de la police TrueType",
+      "TrueType yazı tipinin italik stili"
+    };
+
+    public static readonly string[] WidthFactor = {
+      "Width factor",
+      "Степень растяжения",
+      "Fattore di larghezza",
+      "Breitenfaktor",
+      "宽度因子",
+      "Factor de anchura",
+      "Facteur de largeur",
+      "Genişlik faktörü"
+    };
+
+    public static readonly string[] WidthFactorTip = {
+      "Character width relative to height (0.01..100)",
+      "Ширина символов относительно высоты (0.01..100)",
+      "Larghezza dei caratteri rispetto all'altezza (0.01..100)",
+      "Zeichenbreite relativ zur Höhe (0.01..100)",
+      "字符宽度与高度之比 (0.01..100)",
+      "Anchura de los caracteres respecto a la altura (0.01..100)",
+      "Largeur des caractères par rapport à la hauteur (0.01..100)",
+      "Yüksekliğe göre karakter genişliği (0.01..100)"
+    };
+
+    public static readonly string[] ObliqueAngle = {
+      "Oblique angle",
+      "Угол наклона",
+      "Angolo obliquo",
+      "Neigungswinkel",
+      "倾斜角度",
+      "Ángulo oblicuo",
+      "Angle d'inclinaison",
+      "Eğim açısı"
+    };
+
+    public static readonly string[] ObliqueAngleTip = {
+      "Character slant angle (-85°..85°)",
+      "Угол наклона символов (-85°..85°)",
+      "Angolo di inclinazione dei caratteri (-85°..85°)",
+      "Neigungswinkel der Zeichen (-85°..85°)",
+      "字符倾斜角度 (-85°..85°)",
+      "Ángulo de inclinación de los caracteres (-85°..85°)",
+      "Angle d'inclinaison des caractères (-85°..85°)",
+      "Karakter eğim açısı (-85°..85°)"
+    };
+
+    public static readonly string[] Vertical = {
+      "Vertical",
+      "Вертикальный",
+      "Verticale",
+      "Vertikal",
+      "垂直",
+      "Vertical",
+      "Vertical",
+      "Dikey"
+    };
+
+    public static readonly string[] VerticalTip = {
+      "Vertical text. Only for SHX fonts",
+      "Вертикальный текст. Только для шрифтов SHX",
+      "Testo verticale. Solo per font SHX",
+      "Vertikaler Text. Nur für SHX-Schriften",
+      "垂直文字。仅适用于 SHX 字体",
+      "Texto vertical. Solo para fuentes SHX",
+      "Texte vertical. Uniquement pour les polices SHX",
+      "Dikey metin. Yalnızca SHX yazı tipleri için"
+    };
+
+    public static readonly string[] Backwards = {
+      "Backwards",
+      "Справа налево",
+      "Al contrario",
+      "Rückwärts",
+      "反向",
+      "Reflejado",
+      "À l'envers",
+      "Ters"
+    };
+
+    public static readonly string[] BackwardsTip = {
+      "Mirrored single-line text",
+      "Зеркальный однострочный текст",
+      "Testo a riga singola specchiato",
+      "Gespiegelter einzeiliger Text",
+      "镜像单行文字",
+      "Texto de una línea reflejado",
+      "Texte sur une ligne inversé",
+      "Aynalanmış tek satırlık metin"
+    };
+
+    public static readonly string[] UpsideDown = {
+      "Upside down",
+      "Перевернутый",
+      "Capovolto",
+      "Auf den Kopf gestellt",
+      "颠倒",
+      "Cabeza abajo",
+      "Renversé",
+      "Baş aşağı"
+    };
+
+    public static readonly string[] UpsideDownTip = {
+      "Upside-down single-line text",
+      "Перевернутый однострочный текст",
+      "Testo a riga singola capovolto",
+      "Auf den Kopf gestellter einzeiliger Text",
+      "颠倒的单行文字",
+      "Texto de una línea cabeza abajo",
+      "Texte sur une ligne renversé",
+      "Baş aşağı tek satırlık metin"
+    };
+
+    public static readonly string[] IsShapeFile = {
+      "Shape file",
+      "Файл форм",
+      "File di forme",
+      "Formdatei",
+      "形文件",
+      "Archivo de formas",
+      "Fichier de formes",
+      "Şekil dosyası"
+    };
+
+    public static readonly string[] IsShapeFileTip = {
+      "The record stores a loaded shape file, not a text style. Read only",
+      "Запись хранит загруженный файл форм, а не текстовый стиль. Только чтение",
+      "Il record contiene un file di forme caricato, non uno stile di testo. Sola lettura",
+      "Der Eintrag enthält eine geladene Formdatei, keinen Textstil. Schreibgeschützt",
+      "该记录存储已加载的形文件，而不是文字样式。只读",
+      "El registro contiene un archivo de formas cargado, no un estilo de texto. Solo lectura",
+      "L'enregistrement contient un fichier de formes chargé, pas un style de texte. Lecture seule",
+      "Kayıt metin stili değil, yüklenmiş bir şekil dosyası içerir. Salt okunur"
+    };
+
+    public static readonly string[] ParentStyle = {
+      "Parent style",
+      "Родительский стиль",
+      "Stile padre",
+      "Übergeordneter Stil",
+      "父样式",
+      "Estilo principal",
+      "Style parent",
+      "Üst stil"
+    };
+
+    public static readonly string[] ParentStyleTip = {
+      "For a child style (name with $): the parent dimension style. Read only",
+      "Для дочернего стиля (имя с $): родительский размерный стиль. Только чтение",
+      "Per uno stile figlio (nome con $): lo stile di quota padre. Sola lettura",
+      "Für einen untergeordneten Stil (Name mit $): der übergeordnete Bemaßungsstil. Schreibgeschützt",
+      "对于子样式（名称含 $）：父标注样式。只读",
+      "Para un estilo secundario (nombre con $): el estilo de cota principal. Solo lectura",
+      "Pour un style enfant (nom avec $) : le style de cote parent. Lecture seule",
+      "Alt stil için (adında $ olan): üst ölçü stili. Salt okunur"
+    };
+
+    public static readonly string[] Dimadec = {
+      "Angular precision",
+      "Точность углов",
+      "Precisione angolare",
+      "Winkelgenauigkeit",
+      "角度精度",
+      "Precisión angular",
+      "Précision angulaire",
+      "Açı hassasiyeti"
+    };
+
+    public static readonly string[] DimadecTip = {
+      "Angular precision. -1..8. Dimension variable DIMADEC",
+      "Точность углов. -1..8. Размерная переменная DIMADEC",
+      "Precisione angolare. -1..8. Variabile di quota DIMADEC",
+      "Winkelgenauigkeit. -1..8. Bemaßungsvariable DIMADEC",
+      "角度精度. -1..8。 标注变量 DIMADEC",
+      "Precisión angular. -1..8. Variable de cota DIMADEC",
+      "Précision angulaire. -1..8. Variable de cotation DIMADEC",
+      "Açı hassasiyeti. -1..8. Ölçü değişkeni DIMADEC"
+    };
+
+    public static readonly string[] Dimarcsym = {
+      "Arc length symbol",
+      "Символ длины дуги",
+      "Simbolo lunghezza arco",
+      "Bogenlängensymbol",
+      "弧长符号",
+      "Símbolo de longitud de arco",
+      "Symbole de longueur d'arc",
+      "Yay uzunluğu sembolü"
+    };
+
+    public static readonly string[] DimarcsymTip = {
+      "Arc length symbol. 0 before, 1 above, 2 none. Dimension variable DIMARCSYM",
+      "Символ длины дуги. 0 перед текстом, 1 над текстом, 2 нет. Размерная переменная DIMARCSYM",
+      "Simbolo lunghezza arco. 0 prima, 1 sopra, 2 nessuno. Variabile di quota DIMARCSYM",
+      "Bogenlängensymbol. 0 davor, 1 darüber, 2 keins. Bemaßungsvariable DIMARCSYM",
+      "弧长符号. 0 前缀，1 上方，2 无。 标注变量 DIMARCSYM",
+      "Símbolo de longitud de arco. 0 delante, 1 encima, 2 ninguno. Variable de cota DIMARCSYM",
+      "Symbole de longueur d'arc. 0 avant, 1 au-dessus, 2 aucun. Variable de cotation DIMARCSYM",
+      "Yay uzunluğu sembolü. 0 önce, 1 üstte, 2 yok. Ölçü değişkeni DIMARCSYM"
+    };
+
+    public static readonly string[] Dimasz = {
+      "Arrow size",
+      "Размер стрелок",
+      "Dimensione freccia",
+      "Pfeilgröße",
+      "箭头大小",
+      "Tamaño de flecha",
+      "Taille de flèche",
+      "Ok boyutu"
+    };
+
+    public static readonly string[] DimaszTip = {
+      "Arrow size. Dimension variable DIMASZ",
+      "Размер стрелок. Размерная переменная DIMASZ",
+      "Dimensione freccia. Variabile di quota DIMASZ",
+      "Pfeilgröße. Bemaßungsvariable DIMASZ",
+      "箭头大小. 标注变量 DIMASZ",
+      "Tamaño de flecha. Variable de cota DIMASZ",
+      "Taille de flèche. Variable de cotation DIMASZ",
+      "Ok boyutu. Ölçü değişkeni DIMASZ"
+    };
+
+    public static readonly string[] Dimatfit = {
+      "Text and arrows fit",
+      "Размещение текста и стрелок",
+      "Adattamento testo e frecce",
+      "Text und Pfeile einpassen",
+      "文字和箭头调整",
+      "Ajuste de texto y flechas",
+      "Ajustement texte et flèches",
+      "Metin ve ok sığdırma"
+    };
+
+    public static readonly string[] DimatfitTip = {
+      "Text and arrows fit. 0..3. Dimension variable DIMATFIT",
+      "Размещение текста и стрелок. 0..3. Размерная переменная DIMATFIT",
+      "Adattamento testo e frecce. 0..3. Variabile di quota DIMATFIT",
+      "Text und Pfeile einpassen. 0..3. Bemaßungsvariable DIMATFIT",
+      "文字和箭头调整. 0..3。 标注变量 DIMATFIT",
+      "Ajuste de texto y flechas. 0..3. Variable de cota DIMATFIT",
+      "Ajustement texte et flèches. 0..3. Variable de cotation DIMATFIT",
+      "Metin ve ok sığdırma. 0..3. Ölçü değişkeni DIMATFIT"
+    };
+
+    public static readonly string[] Dimaunit = {
+      "Angular units",
+      "Единицы углов",
+      "Unità angolari",
+      "Winkeleinheiten",
+      "角度单位",
+      "Unidades angulares",
+      "Unités angulaires",
+      "Açı birimleri"
+    };
+
+    public static readonly string[] DimaunitTip = {
+      "Angular units. 0 degrees, 1 d/m/s, 2 grads, 3 radians. Dimension variable DIMAUNIT",
+      "Единицы углов. 0 градусы, 1 г/м/с, 2 грады, 3 радианы. Размерная переменная DIMAUNIT",
+      "Unità angolari. 0 gradi, 1 g/m/s, 2 gradi cent., 3 radianti. Variabile di quota DIMAUNIT",
+      "Winkeleinheiten. 0 Grad, 1 G/M/S, 2 Gon, 3 Bogenmaß. Bemaßungsvariable DIMAUNIT",
+      "角度单位. 0 度，1 度/分/秒，2 百分度，3 弧度。 标注变量 DIMAUNIT",
+      "Unidades angulares. 0 grados, 1 g/m/s, 2 grados cent., 3 radianes. Variable de cota DIMAUNIT",
+      "Unités angulaires. 0 degrés, 1 d/m/s, 2 grades, 3 radians. Variable de cotation DIMAUNIT",
+      "Açı birimleri. 0 derece, 1 d/d/s, 2 grad, 3 radyan. Ölçü değişkeni DIMAUNIT"
+    };
+
+    public static readonly string[] Dimazin = {
+      "Angular zero suppression",
+      "Подавление нулей в углах",
+      "Soppressione zeri angolari",
+      "Nullunterdrückung Winkel",
+      "角度消零",
+      "Supresión de ceros angulares",
+      "Suppression des zéros angulaires",
+      "Açı sıfır gizleme"
+    };
+
+    public static readonly string[] DimazinTip = {
+      "Angular zero suppression. Dimension variable DIMAZIN",
+      "Подавление нулей в углах. Размерная переменная DIMAZIN",
+      "Soppressione zeri angolari. Variabile di quota DIMAZIN",
+      "Nullunterdrückung Winkel. Bemaßungsvariable DIMAZIN",
+      "角度消零. 标注变量 DIMAZIN",
+      "Supresión de ceros angulares. Variable de cota DIMAZIN",
+      "Suppression des zéros angulaires. Variable de cotation DIMAZIN",
+      "Açı sıfır gizleme. Ölçü değişkeni DIMAZIN"
+    };
+
+    public static readonly string[] Dimblk = {
+      "Arrowhead",
+      "Стрелка",
+      "Freccia",
+      "Pfeilspitze",
+      "箭头",
+      "Flecha",
+      "Flèche",
+      "Ok ucu"
+    };
+
+    public static readonly string[] DimblkTip = {
+      "Arrowhead. Arrowhead block name, empty is closed filled. Dimension variable DIMBLK",
+      "Стрелка. Имя блока стрелки, пусто - закрашенная замкнутая. Размерная переменная DIMBLK",
+      "Freccia. Nome del blocco freccia, vuoto = chiusa piena. Variabile di quota DIMBLK",
+      "Pfeilspitze. Name des Pfeilblocks, leer = geschlossen gefüllt. Bemaßungsvariable DIMBLK",
+      "箭头. 箭头块名称，空为实心闭合。 标注变量 DIMBLK",
+      "Flecha. Nombre del bloque de flecha, vacío = cerrada rellena. Variable de cota DIMBLK",
+      "Flèche. Nom du bloc de flèche, vide = pleine fermée. Variable de cotation DIMBLK",
+      "Ok ucu. Ok bloğu adı, boş = kapalı dolu. Ölçü değişkeni DIMBLK"
+    };
+
+    public static readonly string[] Dimblk1 = {
+      "First arrowhead",
+      "Первая стрелка",
+      "Prima freccia",
+      "Erster Pfeil",
+      "第一个箭头",
+      "Primera flecha",
+      "Première flèche",
+      "Birinci ok"
+    };
+
+    public static readonly string[] Dimblk1Tip = {
+      "First arrowhead. Used if separate arrowheads are on. Dimension variable DIMBLK1",
+      "Первая стрелка. Используется, если включены разные стрелки. Размерная переменная DIMBLK1",
+      "Prima freccia. Usata se le frecce separate sono attive. Variabile di quota DIMBLK1",
+      "Erster Pfeil. Wird bei separaten Pfeilen verwendet. Bemaßungsvariable DIMBLK1",
+      "第一个箭头. 启用不同箭头时使用。 标注变量 DIMBLK1",
+      "Primera flecha. Se usa si las flechas separadas están activadas. Variable de cota DIMBLK1",
+      "Première flèche. Utilisée si les flèches distinctes sont activées. Variable de cotation DIMBLK1",
+      "Birinci ok. Ayrı oklar açıksa kullanılır. Ölçü değişkeni DIMBLK1"
+    };
+
+    public static readonly string[] Dimblk2 = {
+      "Second arrowhead",
+      "Вторая стрелка",
+      "Seconda freccia",
+      "Zweiter Pfeil",
+      "第二个箭头",
+      "Segunda flecha",
+      "Deuxième flèche",
+      "İkinci ok"
+    };
+
+    public static readonly string[] Dimblk2Tip = {
+      "Second arrowhead. Used if separate arrowheads are on. Dimension variable DIMBLK2",
+      "Вторая стрелка. Используется, если включены разные стрелки. Размерная переменная DIMBLK2",
+      "Seconda freccia. Usata se le frecce separate sono attive. Variabile di quota DIMBLK2",
+      "Zweiter Pfeil. Wird bei separaten Pfeilen verwendet. Bemaßungsvariable DIMBLK2",
+      "第二个箭头. 启用不同箭头时使用。 标注变量 DIMBLK2",
+      "Segunda flecha. Se usa si las flechas separadas están activadas. Variable de cota DIMBLK2",
+      "Deuxième flèche. Utilisée si les flèches distinctes sont activées. Variable de cotation DIMBLK2",
+      "İkinci ok. Ayrı oklar açıksa kullanılır. Ölçü değişkeni DIMBLK2"
+    };
+
+    public static readonly string[] Dimcen = {
+      "Center mark",
+      "Маркер центра",
+      "Contrassegno centro",
+      "Mittelpunktmarkierung",
+      "圆心标记",
+      "Marca de centro",
+      "Marque de centre",
+      "Merkez işareti"
+    };
+
+    public static readonly string[] DimcenTip = {
+      "Center mark. Negative value draws center lines. Dimension variable DIMCEN",
+      "Маркер центра. Отрицательное значение рисует осевые линии. Размерная переменная DIMCEN",
+      "Contrassegno centro. Un valore negativo disegna le linee d'asse. Variabile di quota DIMCEN",
+      "Mittelpunktmarkierung. Negativer Wert zeichnet Mittellinien. Bemaßungsvariable DIMCEN",
+      "圆心标记. 负值绘制中心线。 标注变量 DIMCEN",
+      "Marca de centro. Un valor negativo dibuja líneas de centro. Variable de cota DIMCEN",
+      "Marque de centre. Une valeur négative dessine des axes. Variable de cotation DIMCEN",
+      "Merkez işareti. Negatif değer merkez çizgileri çizer. Ölçü değişkeni DIMCEN"
+    };
+
+    public static readonly string[] Dimclrd = {
+      "Dimension line color",
+      "Цвет размерной линии",
+      "Colore linea di quota",
+      "Farbe der Maßlinie",
+      "尺寸线颜色",
+      "Color de línea de cota",
+      "Couleur de ligne de cote",
+      "Ölçü çizgisi rengi"
+    };
+
+    public static readonly string[] DimclrdTip = {
+      "Dimension line color. Dimension variable DIMCLRD",
+      "Цвет размерной линии. Размерная переменная DIMCLRD",
+      "Colore linea di quota. Variabile di quota DIMCLRD",
+      "Farbe der Maßlinie. Bemaßungsvariable DIMCLRD",
+      "尺寸线颜色. 标注变量 DIMCLRD",
+      "Color de línea de cota. Variable de cota DIMCLRD",
+      "Couleur de ligne de cote. Variable de cotation DIMCLRD",
+      "Ölçü çizgisi rengi. Ölçü değişkeni DIMCLRD"
+    };
+
+    public static readonly string[] Dimclre = {
+      "Extension line color",
+      "Цвет выносных линий",
+      "Colore linee di estensione",
+      "Farbe der Hilfslinien",
+      "尺寸界线颜色",
+      "Color de líneas de extensión",
+      "Couleur des lignes d'attache",
+      "Uzatma çizgisi rengi"
+    };
+
+    public static readonly string[] DimclreTip = {
+      "Extension line color. Dimension variable DIMCLRE",
+      "Цвет выносных линий. Размерная переменная DIMCLRE",
+      "Colore linee di estensione. Variabile di quota DIMCLRE",
+      "Farbe der Hilfslinien. Bemaßungsvariable DIMCLRE",
+      "尺寸界线颜色. 标注变量 DIMCLRE",
+      "Color de líneas de extensión. Variable de cota DIMCLRE",
+      "Couleur des lignes d'attache. Variable de cotation DIMCLRE",
+      "Uzatma çizgisi rengi. Ölçü değişkeni DIMCLRE"
+    };
+
+    public static readonly string[] Dimclrt = {
+      "Dimension text color",
+      "Цвет размерного текста",
+      "Colore testo di quota",
+      "Farbe des Maßtextes",
+      "标注文字颜色",
+      "Color de texto de cota",
+      "Couleur du texte de cote",
+      "Ölçü metni rengi"
+    };
+
+    public static readonly string[] DimclrtTip = {
+      "Dimension text color. Dimension variable DIMCLRT",
+      "Цвет размерного текста. Размерная переменная DIMCLRT",
+      "Colore testo di quota. Variabile di quota DIMCLRT",
+      "Farbe des Maßtextes. Bemaßungsvariable DIMCLRT",
+      "标注文字颜色. 标注变量 DIMCLRT",
+      "Color de texto de cota. Variable de cota DIMCLRT",
+      "Couleur du texte de cote. Variable de cotation DIMCLRT",
+      "Ölçü metni rengi. Ölçü değişkeni DIMCLRT"
+    };
+
+    public static readonly string[] Dimdec = {
+      "Precision",
+      "Точность",
+      "Precisione",
+      "Genauigkeit",
+      "精度",
+      "Precisión",
+      "Précision",
+      "Hassasiyet"
+    };
+
+    public static readonly string[] DimdecTip = {
+      "Precision. 0..8. Dimension variable DIMDEC",
+      "Точность. 0..8. Размерная переменная DIMDEC",
+      "Precisione. 0..8. Variabile di quota DIMDEC",
+      "Genauigkeit. 0..8. Bemaßungsvariable DIMDEC",
+      "精度. 0..8。 标注变量 DIMDEC",
+      "Precisión. 0..8. Variable de cota DIMDEC",
+      "Précision. 0..8. Variable de cotation DIMDEC",
+      "Hassasiyet. 0..8. Ölçü değişkeni DIMDEC"
+    };
+
+    public static readonly string[] Dimdle = {
+      "Dimension line extension",
+      "Удлинение размерной линии",
+      "Estensione linea di quota",
+      "Maßlinienverlängerung",
+      "尺寸线超出标记",
+      "Prolongación de línea de cota",
+      "Prolongement de ligne de cote",
+      "Ölçü çizgisi uzatması"
+    };
+
+    public static readonly string[] DimdleTip = {
+      "Dimension line extension. Dimension variable DIMDLE",
+      "Удлинение размерной линии. Размерная переменная DIMDLE",
+      "Estensione linea di quota. Variabile di quota DIMDLE",
+      "Maßlinienverlängerung. Bemaßungsvariable DIMDLE",
+      "尺寸线超出标记. 标注变量 DIMDLE",
+      "Prolongación de línea de cota. Variable de cota DIMDLE",
+      "Prolongement de ligne de cote. Variable de cotation DIMDLE",
+      "Ölçü çizgisi uzatması. Ölçü değişkeni DIMDLE"
+    };
+
+    public static readonly string[] Dimdli = {
+      "Baseline spacing",
+      "Шаг в базовых размерах",
+      "Spaziatura linea di base",
+      "Basislinienabstand",
+      "基线间距",
+      "Espaciado de línea base",
+      "Espacement de ligne de base",
+      "Taban çizgisi aralığı"
+    };
+
+    public static readonly string[] DimdliTip = {
+      "Baseline spacing. Dimension variable DIMDLI",
+      "Шаг в базовых размерах. Размерная переменная DIMDLI",
+      "Spaziatura linea di base. Variabile di quota DIMDLI",
+      "Basislinienabstand. Bemaßungsvariable DIMDLI",
+      "基线间距. 标注变量 DIMDLI",
+      "Espaciado de línea base. Variable de cota DIMDLI",
+      "Espacement de ligne de base. Variable de cotation DIMDLI",
+      "Taban çizgisi aralığı. Ölçü değişkeni DIMDLI"
+    };
+
+    public static readonly string[] Dimdsep = {
+      "Decimal separator",
+      "Десятичный разделитель",
+      "Separatore decimale",
+      "Dezimaltrennzeichen",
+      "小数分隔符",
+      "Separador decimal",
+      "Séparateur décimal",
+      "Ondalık ayırıcı"
+    };
+
+    public static readonly string[] DimdsepTip = {
+      "Decimal separator. Dimension variable DIMDSEP",
+      "Десятичный разделитель. Размерная переменная DIMDSEP",
+      "Separatore decimale. Variabile di quota DIMDSEP",
+      "Dezimaltrennzeichen. Bemaßungsvariable DIMDSEP",
+      "小数分隔符. 标注变量 DIMDSEP",
+      "Separador decimal. Variable de cota DIMDSEP",
+      "Séparateur décimal. Variable de cotation DIMDSEP",
+      "Ondalık ayırıcı. Ölçü değişkeni DIMDSEP"
+    };
+
+    public static readonly string[] Dimexe = {
+      "Extension beyond dimension lines",
+      "Удлинение выносных линий",
+      "Estensione oltre linee di quota",
+      "Hilfslinienüberstand",
+      "超出尺寸线",
+      "Extensión más allá de cota",
+      "Dépassement des lignes d'attache",
+      "Uzatma çizgisi taşması"
+    };
+
+    public static readonly string[] DimexeTip = {
+      "Extension beyond dimension lines. Dimension variable DIMEXE",
+      "Удлинение выносных линий. Размерная переменная DIMEXE",
+      "Estensione oltre linee di quota. Variabile di quota DIMEXE",
+      "Hilfslinienüberstand. Bemaßungsvariable DIMEXE",
+      "超出尺寸线. 标注变量 DIMEXE",
+      "Extensión más allá de cota. Variable de cota DIMEXE",
+      "Dépassement des lignes d'attache. Variable de cotation DIMEXE",
+      "Uzatma çizgisi taşması. Ölçü değişkeni DIMEXE"
+    };
+
+    public static readonly string[] Dimexo = {
+      "Extension line offset",
+      "Отступ выносных линий от объекта",
+      "Offset linee di estensione",
+      "Hilfslinienabstand",
+      "尺寸界线起点偏移",
+      "Desfase de líneas de extensión",
+      "Décalage des lignes d'attache",
+      "Uzatma çizgisi ofseti"
+    };
+
+    public static readonly string[] DimexoTip = {
+      "Extension line offset. Dimension variable DIMEXO",
+      "Отступ выносных линий от объекта. Размерная переменная DIMEXO",
+      "Offset linee di estensione. Variabile di quota DIMEXO",
+      "Hilfslinienabstand. Bemaßungsvariable DIMEXO",
+      "尺寸界线起点偏移. 标注变量 DIMEXO",
+      "Desfase de líneas de extensión. Variable de cota DIMEXO",
+      "Décalage des lignes d'attache. Variable de cotation DIMEXO",
+      "Uzatma çizgisi ofseti. Ölçü değişkeni DIMEXO"
+    };
+
+    public static readonly string[] Dimfrac = {
+      "Fraction format",
+      "Формат дробей",
+      "Formato frazione",
+      "Bruchformat",
+      "分数格式",
+      "Formato de fracción",
+      "Format de fraction",
+      "Kesir biçimi"
+    };
+
+    public static readonly string[] DimfracTip = {
+      "Fraction format. 0 horizontal, 1 diagonal, 2 not stacked. Dimension variable DIMFRAC",
+      "Формат дробей. 0 горизонтальная, 1 диагональная, 2 в строку. Размерная переменная DIMFRAC",
+      "Formato frazione. 0 orizzontale, 1 diagonale, 2 non impilata. Variabile di quota DIMFRAC",
+      "Bruchformat. 0 horizontal, 1 diagonal, 2 nicht gestapelt. Bemaßungsvariable DIMFRAC",
+      "分数格式. 0 水平，1 对角，2 不堆叠。 标注变量 DIMFRAC",
+      "Formato de fracción. 0 horizontal, 1 diagonal, 2 sin apilar. Variable de cota DIMFRAC",
+      "Format de fraction. 0 horizontale, 1 diagonale, 2 non empilée. Variable de cotation DIMFRAC",
+      "Kesir biçimi. 0 yatay, 1 çapraz, 2 yığılmamış. Ölçü değişkeni DIMFRAC"
+    };
+
+    public static readonly string[] Dimfxlen = {
+      "Fixed extension line length",
+      "Фиксированная длина выносных линий",
+      "Lunghezza fissa linee di estensione",
+      "Feste Hilfslinienlänge",
+      "固定尺寸界线长度",
+      "Longitud fija de líneas de extensión",
+      "Longueur fixe des lignes d'attache",
+      "Sabit uzatma çizgisi uzunluğu"
+    };
+
+    public static readonly string[] DimfxlenTip = {
+      "Fixed extension line length. Dimension variable DIMFXLEN",
+      "Фиксированная длина выносных линий. Размерная переменная DIMFXLEN",
+      "Lunghezza fissa linee di estensione. Variabile di quota DIMFXLEN",
+      "Feste Hilfslinienlänge. Bemaßungsvariable DIMFXLEN",
+      "固定尺寸界线长度. 标注变量 DIMFXLEN",
+      "Longitud fija de líneas de extensión. Variable de cota DIMFXLEN",
+      "Longueur fixe des lignes d'attache. Variable de cotation DIMFXLEN",
+      "Sabit uzatma çizgisi uzunluğu. Ölçü değişkeni DIMFXLEN"
+    };
+
+    public static readonly string[] DimfxlenOn = {
+      "Fixed length extension lines",
+      "Выносные линии фиксированной длины",
+      "Linee di estensione a lunghezza fissa",
+      "Hilfslinien mit fester Länge",
+      "固定长度的尺寸界线",
+      "Líneas de extensión de longitud fija",
+      "Lignes d'attache de longueur fixe",
+      "Sabit uzunlukta uzatma çizgileri"
+    };
+
+    public static readonly string[] DimfxlenOnTip = {
+      "Fixed length extension lines. Dimension variable DIMFXLENON",
+      "Выносные линии фиксированной длины. Размерная переменная DIMFXLENON",
+      "Linee di estensione a lunghezza fissa. Variabile di quota DIMFXLENON",
+      "Hilfslinien mit fester Länge. Bemaßungsvariable DIMFXLENON",
+      "固定长度的尺寸界线. 标注变量 DIMFXLENON",
+      "Líneas de extensión de longitud fija. Variable de cota DIMFXLENON",
+      "Lignes d'attache de longueur fixe. Variable de cotation DIMFXLENON",
+      "Sabit uzunlukta uzatma çizgileri. Ölçü değişkeni DIMFXLENON"
+    };
+
+    public static readonly string[] Dimgap = {
+      "Text offset from dimension line",
+      "Отступ текста от размерной линии",
+      "Distanza testo da linea di quota",
+      "Textabstand zur Maßlinie",
+      "文字与尺寸线间距",
+      "Desfase del texto desde línea de cota",
+      "Décalage du texte par rapport à la cote",
+      "Metnin ölçü çizgisinden uzaklığı"
+    };
+
+    public static readonly string[] DimgapTip = {
+      "Text offset from dimension line. Negative value draws a box around text. Dimension variable DIMGAP",
+      "Отступ текста от размерной линии. Отрицательное значение рисует рамку вокруг текста. Размерная переменная DIMGAP",
+      "Distanza testo da linea di quota. Un valore negativo disegna un riquadro attorno al testo. Variabile di quota DIMGAP",
+      "Textabstand zur Maßlinie. Negativer Wert zeichnet einen Rahmen um den Text. Bemaßungsvariable DIMGAP",
+      "文字与尺寸线间距. 负值在文字周围绘制边框。 标注变量 DIMGAP",
+      "Desfase del texto desde línea de cota. Un valor negativo dibuja un marco alrededor del texto. Variable de cota DIMGAP",
+      "Décalage du texte par rapport à la cote. Une valeur négative dessine un cadre autour du texte. Variable de cotation DIMGAP",
+      "Metnin ölçü çizgisinden uzaklığı. Negatif değer metnin etrafına çerçeve çizer. Ölçü değişkeni DIMGAP"
+    };
+
+    public static readonly string[] Dimjogang = {
+      "Jog angle",
+      "Угол излома",
+      "Angolo di raccordo",
+      "Verkürzungswinkel",
+      "折弯角度",
+      "Ángulo de recodo",
+      "Angle de raccourci",
+      "Kırılma açısı"
+    };
+
+    public static readonly string[] DimjogangTip = {
+      "Jog angle. Dimension variable DIMJOGANG",
+      "Угол излома. Размерная переменная DIMJOGANG",
+      "Angolo di raccordo. Variabile di quota DIMJOGANG",
+      "Verkürzungswinkel. Bemaßungsvariable DIMJOGANG",
+      "折弯角度. 标注变量 DIMJOGANG",
+      "Ángulo de recodo. Variable de cota DIMJOGANG",
+      "Angle de raccourci. Variable de cotation DIMJOGANG",
+      "Kırılma açısı. Ölçü değişkeni DIMJOGANG"
+    };
+
+    public static readonly string[] Dimjust = {
+      "Horizontal text position",
+      "Положение текста по горизонтали",
+      "Posizione orizzontale testo",
+      "Horizontale Textposition",
+      "文字水平位置",
+      "Posición horizontal del texto",
+      "Position horizontale du texte",
+      "Yatay metin konumu"
+    };
+
+    public static readonly string[] DimjustTip = {
+      "Horizontal text position. 0..4. Dimension variable DIMJUST",
+      "Положение текста по горизонтали. 0..4. Размерная переменная DIMJUST",
+      "Posizione orizzontale testo. 0..4. Variabile di quota DIMJUST",
+      "Horizontale Textposition. 0..4. Bemaßungsvariable DIMJUST",
+      "文字水平位置. 0..4。 标注变量 DIMJUST",
+      "Posición horizontal del texto. 0..4. Variable de cota DIMJUST",
+      "Position horizontale du texte. 0..4. Variable de cotation DIMJUST",
+      "Yatay metin konumu. 0..4. Ölçü değişkeni DIMJUST"
+    };
+
+    public static readonly string[] Dimldrblk = {
+      "Leader arrowhead",
+      "Стрелка выноски",
+      "Freccia direttrice",
+      "Führungspfeil",
+      "引线箭头",
+      "Flecha de directriz",
+      "Flèche de ligne de repère",
+      "Kılavuz oku"
+    };
+
+    public static readonly string[] DimldrblkTip = {
+      "Leader arrowhead. Dimension variable DIMLDRBLK",
+      "Стрелка выноски. Размерная переменная DIMLDRBLK",
+      "Freccia direttrice. Variabile di quota DIMLDRBLK",
+      "Führungspfeil. Bemaßungsvariable DIMLDRBLK",
+      "引线箭头. 标注变量 DIMLDRBLK",
+      "Flecha de directriz. Variable de cota DIMLDRBLK",
+      "Flèche de ligne de repère. Variable de cotation DIMLDRBLK",
+      "Kılavuz oku. Ölçü değişkeni DIMLDRBLK"
+    };
+
+    public static readonly string[] Dimlfac = {
+      "Linear scale factor",
+      "Масштаб линейных размеров",
+      "Fattore di scala lineare",
+      "Linearer Skalierfaktor",
+      "线性比例因子",
+      "Factor de escala lineal",
+      "Facteur d'échelle linéaire",
+      "Doğrusal ölçek faktörü"
+    };
+
+    public static readonly string[] DimlfacTip = {
+      "Linear scale factor. Measured value multiplier. Dimension variable DIMLFAC",
+      "Масштаб линейных размеров. Множитель измеренного значения. Размерная переменная DIMLFAC",
+      "Fattore di scala lineare. Moltiplicatore del valore misurato. Variabile di quota DIMLFAC",
+      "Linearer Skalierfaktor. Multiplikator des Messwerts. Bemaßungsvariable DIMLFAC",
+      "线性比例因子. 测量值乘数。 标注变量 DIMLFAC",
+      "Factor de escala lineal. Multiplicador del valor medido. Variable de cota DIMLFAC",
+      "Facteur d'échelle linéaire. Multiplicateur de la valeur mesurée. Variable de cotation DIMLFAC",
+      "Doğrusal ölçek faktörü. Ölçülen değer çarpanı. Ölçü değişkeni DIMLFAC"
+    };
+
+    public static readonly string[] Dimlim = {
+      "Limits tolerance",
+      "Предельные размеры",
+      "Limiti di tolleranza",
+      "Grenzmaße",
+      "极限尺寸",
+      "Límites de tolerancia",
+      "Cotes limites",
+      "Sınır toleransı"
+    };
+
+    public static readonly string[] DimlimTip = {
+      "Limits tolerance. Dimension variable DIMLIM",
+      "Предельные размеры. Размерная переменная DIMLIM",
+      "Limiti di tolleranza. Variabile di quota DIMLIM",
+      "Grenzmaße. Bemaßungsvariable DIMLIM",
+      "极限尺寸. 标注变量 DIMLIM",
+      "Límites de tolerancia. Variable de cota DIMLIM",
+      "Cotes limites. Variable de cotation DIMLIM",
+      "Sınır toleransı. Ölçü değişkeni DIMLIM"
+    };
+
+    public static readonly string[] Dimltex1 = {
+      "First extension linetype",
+      "Тип первой выносной линии",
+      "Tipo linea prima linea di estensione",
+      "Linientyp erste Hilfslinie",
+      "第一条尺寸界线线型",
+      "Tipo de línea de primera extensión",
+      "Type de ligne d'attache 1",
+      "Birinci uzatma çizgisi tipi"
+    };
+
+    public static readonly string[] Dimltex1Tip = {
+      "First extension linetype. Dimension variable DIMLTEX1",
+      "Тип первой выносной линии. Размерная переменная DIMLTEX1",
+      "Tipo linea prima linea di estensione. Variabile di quota DIMLTEX1",
+      "Linientyp erste Hilfslinie. Bemaßungsvariable DIMLTEX1",
+      "第一条尺寸界线线型. 标注变量 DIMLTEX1",
+      "Tipo de línea de primera extensión. Variable de cota DIMLTEX1",
+      "Type de ligne d'attache 1. Variable de cotation DIMLTEX1",
+      "Birinci uzatma çizgisi tipi. Ölçü değişkeni DIMLTEX1"
+    };
+
+    public static readonly string[] Dimltex2 = {
+      "Second extension linetype",
+      "Тип второй выносной линии",
+      "Tipo linea seconda linea di estensione",
+      "Linientyp zweite Hilfslinie",
+      "第二条尺寸界线线型",
+      "Tipo de línea de segunda extensión",
+      "Type de ligne d'attache 2",
+      "İkinci uzatma çizgisi tipi"
+    };
+
+    public static readonly string[] Dimltex2Tip = {
+      "Second extension linetype. Dimension variable DIMLTEX2",
+      "Тип второй выносной линии. Размерная переменная DIMLTEX2",
+      "Tipo linea seconda linea di estensione. Variabile di quota DIMLTEX2",
+      "Linientyp zweite Hilfslinie. Bemaßungsvariable DIMLTEX2",
+      "第二条尺寸界线线型. 标注变量 DIMLTEX2",
+      "Tipo de línea de segunda extensión. Variable de cota DIMLTEX2",
+      "Type de ligne d'attache 2. Variable de cotation DIMLTEX2",
+      "İkinci uzatma çizgisi tipi. Ölçü değişkeni DIMLTEX2"
+    };
+
+    public static readonly string[] Dimltype = {
+      "Dimension linetype",
+      "Тип размерной линии",
+      "Tipo linea di quota",
+      "Linientyp der Maßlinie",
+      "尺寸线线型",
+      "Tipo de línea de cota",
+      "Type de ligne de cote",
+      "Ölçü çizgisi tipi"
+    };
+
+    public static readonly string[] DimltypeTip = {
+      "Dimension linetype. Dimension variable DIMLTYPE",
+      "Тип размерной линии. Размерная переменная DIMLTYPE",
+      "Tipo linea di quota. Variabile di quota DIMLTYPE",
+      "Linientyp der Maßlinie. Bemaßungsvariable DIMLTYPE",
+      "尺寸线线型. 标注变量 DIMLTYPE",
+      "Tipo de línea de cota. Variable de cota DIMLTYPE",
+      "Type de ligne de cote. Variable de cotation DIMLTYPE",
+      "Ölçü çizgisi tipi. Ölçü değişkeni DIMLTYPE"
+    };
+
+    public static readonly string[] Dimlunit = {
+      "Linear units",
+      "Единицы линейных размеров",
+      "Unità lineari",
+      "Lineare Einheiten",
+      "线性单位",
+      "Unidades lineales",
+      "Unités linéaires",
+      "Doğrusal birimler"
+    };
+
+    public static readonly string[] DimlunitTip = {
+      "Linear units. 1 scientific, 2 decimal, 3 engineering, 4 architectural, 5 fractional, 6 Windows. Dimension variable DIMLUNIT",
+      "Единицы линейных размеров. 1 научные, 2 десятичные, 3 инженерные, 4 архитектурные, 5 дробные, 6 Windows. Размерная переменная DIMLUNIT",
+      "Unità lineari. 1 scientifiche, 2 decimali, 3 ingegneristiche, 4 architettoniche, 5 frazionarie, 6 Windows. Variabile di quota DIMLUNIT",
+      "Lineare Einheiten. 1 wissenschaftlich, 2 dezimal, 3 technisch, 4 architektonisch, 5 Bruch, 6 Windows. Bemaßungsvariable DIMLUNIT",
+      "线性单位. 1 科学，2 小数，3 工程，4 建筑，5 分数，6 Windows。 标注变量 DIMLUNIT",
+      "Unidades lineales. 1 científicas, 2 decimales, 3 ingeniería, 4 arquitectura, 5 fraccionarias, 6 Windows. Variable de cota DIMLUNIT",
+      "Unités linéaires. 1 scientifiques, 2 décimales, 3 ingénierie, 4 architecturales, 5 fractionnaires, 6 Windows. Variable de cotation DIMLUNIT",
+      "Doğrusal birimler. 1 bilimsel, 2 ondalık, 3 mühendislik, 4 mimari, 5 kesirli, 6 Windows. Ölçü değişkeni DIMLUNIT"
+    };
+
+    public static readonly string[] Dimlwd = {
+      "Dimension lineweight",
+      "Вес размерной линии",
+      "Spessore linea di quota",
+      "Linienstärke der Maßlinie",
+      "尺寸线线宽",
+      "Grosor de línea de cota",
+      "Épaisseur de ligne de cote",
+      "Ölçü çizgisi kalınlığı"
+    };
+
+    public static readonly string[] DimlwdTip = {
+      "Dimension lineweight. Dimension variable DIMLWD",
+      "Вес размерной линии. Размерная переменная DIMLWD",
+      "Spessore linea di quota. Variabile di quota DIMLWD",
+      "Linienstärke der Maßlinie. Bemaßungsvariable DIMLWD",
+      "尺寸线线宽. 标注变量 DIMLWD",
+      "Grosor de línea de cota. Variable de cota DIMLWD",
+      "Épaisseur de ligne de cote. Variable de cotation DIMLWD",
+      "Ölçü çizgisi kalınlığı. Ölçü değişkeni DIMLWD"
+    };
+
+    public static readonly string[] Dimlwe = {
+      "Extension lineweight",
+      "Вес выносных линий",
+      "Spessore linee di estensione",
+      "Linienstärke der Hilfslinien",
+      "尺寸界线线宽",
+      "Grosor de líneas de extensión",
+      "Épaisseur des lignes d'attache",
+      "Uzatma çizgisi kalınlığı"
+    };
+
+    public static readonly string[] DimlweTip = {
+      "Extension lineweight. Dimension variable DIMLWE",
+      "Вес выносных линий. Размерная переменная DIMLWE",
+      "Spessore linee di estensione. Variabile di quota DIMLWE",
+      "Linienstärke der Hilfslinien. Bemaßungsvariable DIMLWE",
+      "尺寸界线线宽. 标注变量 DIMLWE",
+      "Grosor de líneas de extensión. Variable de cota DIMLWE",
+      "Épaisseur des lignes d'attache. Variable de cotation DIMLWE",
+      "Uzatma çizgisi kalınlığı. Ölçü değişkeni DIMLWE"
+    };
+
+    public static readonly string[] Dimpost = {
+      "Prefix and suffix",
+      "Префикс и суффикс",
+      "Prefisso e suffisso",
+      "Präfix und Suffix",
+      "前缀和后缀",
+      "Prefijo y sufijo",
+      "Préfixe et suffixe",
+      "Önek ve sonek"
+    };
+
+    public static readonly string[] DimpostTip = {
+      "Prefix and suffix. <> is replaced by the measurement. Dimension variable DIMPOST",
+      "Префикс и суффикс. <> заменяется измеренным значением. Размерная переменная DIMPOST",
+      "Prefisso e suffisso. <> viene sostituito dalla misura. Variabile di quota DIMPOST",
+      "Präfix und Suffix. <> wird durch den Messwert ersetzt. Bemaßungsvariable DIMPOST",
+      "前缀和后缀. <> 替换为测量值。 标注变量 DIMPOST",
+      "Prefijo y sufijo. <> se sustituye por la medida. Variable de cota DIMPOST",
+      "Préfixe et suffixe. <> est remplacé par la mesure. Variable de cotation DIMPOST",
+      "Önek ve sonek. <> ölçü değeriyle değiştirilir. Ölçü değişkeni DIMPOST"
+    };
+
+    public static readonly string[] Dimrnd = {
+      "Rounding",
+      "Округление",
+      "Arrotondamento",
+      "Rundung",
+      "舍入",
+      "Redondeo",
+      "Arrondi",
+      "Yuvarlama"
+    };
+
+    public static readonly string[] DimrndTip = {
+      "Rounding. Dimension variable DIMRND",
+      "Округление. Размерная переменная DIMRND",
+      "Arrotondamento. Variabile di quota DIMRND",
+      "Rundung. Bemaßungsvariable DIMRND",
+      "舍入. 标注变量 DIMRND",
+      "Redondeo. Variable de cota DIMRND",
+      "Arrondi. Variable de cotation DIMRND",
+      "Yuvarlama. Ölçü değişkeni DIMRND"
+    };
+
+    public static readonly string[] Dimsah = {
+      "Separate arrowheads",
+      "Разные стрелки",
+      "Frecce separate",
+      "Separate Pfeile",
+      "不同箭头",
+      "Flechas separadas",
+      "Flèches distinctes",
+      "Ayrı oklar"
+    };
+
+    public static readonly string[] DimsahTip = {
+      "Separate arrowheads. Dimension variable DIMSAH",
+      "Разные стрелки. Размерная переменная DIMSAH",
+      "Frecce separate. Variabile di quota DIMSAH",
+      "Separate Pfeile. Bemaßungsvariable DIMSAH",
+      "不同箭头. 标注变量 DIMSAH",
+      "Flechas separadas. Variable de cota DIMSAH",
+      "Flèches distinctes. Variable de cotation DIMSAH",
+      "Ayrı oklar. Ölçü değişkeni DIMSAH"
+    };
+
+    public static readonly string[] Dimscale = {
+      "Overall scale",
+      "Общий масштаб",
+      "Scala globale",
+      "Globaler Maßstab",
+      "全局比例",
+      "Escala global",
+      "Échelle globale",
+      "Genel ölçek"
+    };
+
+    public static readonly string[] DimscaleTip = {
+      "Overall scale. 0 scales to layout. Dimension variable DIMSCALE",
+      "Общий масштаб. 0 - масштаб по листу. Размерная переменная DIMSCALE",
+      "Scala globale. 0 = scala in base al layout. Variabile di quota DIMSCALE",
+      "Globaler Maßstab. 0 = nach Layout skalieren. Bemaßungsvariable DIMSCALE",
+      "全局比例. 0 按布局缩放。 标注变量 DIMSCALE",
+      "Escala global. 0 = escala según presentación. Variable de cota DIMSCALE",
+      "Échelle globale. 0 = échelle selon la présentation. Variable de cotation DIMSCALE",
+      "Genel ölçek. 0 = düzene göre ölçekle. Ölçü değişkeni DIMSCALE"
+    };
+
+    public static readonly string[] Dimsd1 = {
+      "Suppress first dimension line",
+      "Скрыть первую размерную линию",
+      "Sopprimi prima linea di quota",
+      "Erste Maßlinie unterdrücken",
+      "隐藏第一条尺寸线",
+      "Suprimir primera línea de cota",
+      "Supprimer la ligne de cote 1",
+      "Birinci ölçü çizgisini gizle"
+    };
+
+    public static readonly string[] Dimsd1Tip = {
+      "Suppress first dimension line. Dimension variable DIMSD1",
+      "Скрыть первую размерную линию. Размерная переменная DIMSD1",
+      "Sopprimi prima linea di quota. Variabile di quota DIMSD1",
+      "Erste Maßlinie unterdrücken. Bemaßungsvariable DIMSD1",
+      "隐藏第一条尺寸线. 标注变量 DIMSD1",
+      "Suprimir primera línea de cota. Variable de cota DIMSD1",
+      "Supprimer la ligne de cote 1. Variable de cotation DIMSD1",
+      "Birinci ölçü çizgisini gizle. Ölçü değişkeni DIMSD1"
+    };
+
+    public static readonly string[] Dimsd2 = {
+      "Suppress second dimension line",
+      "Скрыть вторую размерную линию",
+      "Sopprimi seconda linea di quota",
+      "Zweite Maßlinie unterdrücken",
+      "隐藏第二条尺寸线",
+      "Suprimir segunda línea de cota",
+      "Supprimer la ligne de cote 2",
+      "İkinci ölçü çizgisini gizle"
+    };
+
+    public static readonly string[] Dimsd2Tip = {
+      "Suppress second dimension line. Dimension variable DIMSD2",
+      "Скрыть вторую размерную линию. Размерная переменная DIMSD2",
+      "Sopprimi seconda linea di quota. Variabile di quota DIMSD2",
+      "Zweite Maßlinie unterdrücken. Bemaßungsvariable DIMSD2",
+      "隐藏第二条尺寸线. 标注变量 DIMSD2",
+      "Suprimir segunda línea de cota. Variable de cota DIMSD2",
+      "Supprimer la ligne de cote 2. Variable de cotation DIMSD2",
+      "İkinci ölçü çizgisini gizle. Ölçü değişkeni DIMSD2"
+    };
+
+    public static readonly string[] Dimse1 = {
+      "Suppress first extension line",
+      "Скрыть первую выносную линию",
+      "Sopprimi prima linea di estensione",
+      "Erste Hilfslinie unterdrücken",
+      "隐藏第一条尺寸界线",
+      "Suprimir primera línea de extensión",
+      "Supprimer la ligne d'attache 1",
+      "Birinci uzatma çizgisini gizle"
+    };
+
+    public static readonly string[] Dimse1Tip = {
+      "Suppress first extension line. Dimension variable DIMSE1",
+      "Скрыть первую выносную линию. Размерная переменная DIMSE1",
+      "Sopprimi prima linea di estensione. Variabile di quota DIMSE1",
+      "Erste Hilfslinie unterdrücken. Bemaßungsvariable DIMSE1",
+      "隐藏第一条尺寸界线. 标注变量 DIMSE1",
+      "Suprimir primera línea de extensión. Variable de cota DIMSE1",
+      "Supprimer la ligne d'attache 1. Variable de cotation DIMSE1",
+      "Birinci uzatma çizgisini gizle. Ölçü değişkeni DIMSE1"
+    };
+
+    public static readonly string[] Dimse2 = {
+      "Suppress second extension line",
+      "Скрыть вторую выносную линию",
+      "Sopprimi seconda linea di estensione",
+      "Zweite Hilfslinie unterdrücken",
+      "隐藏第二条尺寸界线",
+      "Suprimir segunda línea de extensión",
+      "Supprimer la ligne d'attache 2",
+      "İkinci uzatma çizgisini gizle"
+    };
+
+    public static readonly string[] Dimse2Tip = {
+      "Suppress second extension line. Dimension variable DIMSE2",
+      "Скрыть вторую выносную линию. Размерная переменная DIMSE2",
+      "Sopprimi seconda linea di estensione. Variabile di quota DIMSE2",
+      "Zweite Hilfslinie unterdrücken. Bemaßungsvariable DIMSE2",
+      "隐藏第二条尺寸界线. 标注变量 DIMSE2",
+      "Suprimir segunda línea de extensión. Variable de cota DIMSE2",
+      "Supprimer la ligne d'attache 2. Variable de cotation DIMSE2",
+      "İkinci uzatma çizgisini gizle. Ölçü değişkeni DIMSE2"
+    };
+
+    public static readonly string[] Dimsoxd = {
+      "Suppress outside dimension lines",
+      "Скрыть размерные линии снаружи",
+      "Sopprimi linee di quota esterne",
+      "Äußere Maßlinien unterdrücken",
+      "隐藏界线外的尺寸线",
+      "Suprimir líneas de cota exteriores",
+      "Supprimer les lignes de cote extérieures",
+      "Dış ölçü çizgilerini gizle"
+    };
+
+    public static readonly string[] DimsoxdTip = {
+      "Suppress outside dimension lines. Dimension variable DIMSOXD",
+      "Скрыть размерные линии снаружи. Размерная переменная DIMSOXD",
+      "Sopprimi linee di quota esterne. Variabile di quota DIMSOXD",
+      "Äußere Maßlinien unterdrücken. Bemaßungsvariable DIMSOXD",
+      "隐藏界线外的尺寸线. 标注变量 DIMSOXD",
+      "Suprimir líneas de cota exteriores. Variable de cota DIMSOXD",
+      "Supprimer les lignes de cote extérieures. Variable de cotation DIMSOXD",
+      "Dış ölçü çizgilerini gizle. Ölçü değişkeni DIMSOXD"
+    };
+
+    public static readonly string[] Dimtad = {
+      "Vertical text position",
+      "Положение текста по вертикали",
+      "Posizione verticale testo",
+      "Vertikale Textposition",
+      "文字垂直位置",
+      "Posición vertical del texto",
+      "Position verticale du texte",
+      "Dikey metin konumu"
+    };
+
+    public static readonly string[] DimtadTip = {
+      "Vertical text position. 0 centered, 1 above, 2 outside, 3 JIS, 4 below. Dimension variable DIMTAD",
+      "Положение текста по вертикали. 0 по центру, 1 над линией, 2 снаружи, 3 JIS, 4 под линией. Размерная переменная DIMTAD",
+      "Posizione verticale testo. 0 centrato, 1 sopra, 2 esterno, 3 JIS, 4 sotto. Variabile di quota DIMTAD",
+      "Vertikale Textposition. 0 zentriert, 1 darüber, 2 außen, 3 JIS, 4 darunter. Bemaßungsvariable DIMTAD",
+      "文字垂直位置. 0 居中，1 上方，2 外部，3 JIS，4 下方。 标注变量 DIMTAD",
+      "Posición vertical del texto. 0 centrado, 1 encima, 2 exterior, 3 JIS, 4 debajo. Variable de cota DIMTAD",
+      "Position verticale du texte. 0 centré, 1 au-dessus, 2 extérieur, 3 JIS, 4 en dessous. Variable de cotation DIMTAD",
+      "Dikey metin konumu. 0 ortada, 1 üstte, 2 dışarıda, 3 JIS, 4 altta. Ölçü değişkeni DIMTAD"
+    };
+
+    public static readonly string[] Dimtfac = {
+      "Tolerance text scale",
+      "Масштаб текста допусков",
+      "Scala testo tolleranza",
+      "Skalierung Toleranztext",
+      "公差文字比例",
+      "Escala de texto de tolerancia",
+      "Échelle du texte de tolérance",
+      "Tolerans metni ölçeği"
+    };
+
+    public static readonly string[] DimtfacTip = {
+      "Tolerance text scale. Dimension variable DIMTFAC",
+      "Масштаб текста допусков. Размерная переменная DIMTFAC",
+      "Scala testo tolleranza. Variabile di quota DIMTFAC",
+      "Skalierung Toleranztext. Bemaßungsvariable DIMTFAC",
+      "公差文字比例. 标注变量 DIMTFAC",
+      "Escala de texto de tolerancia. Variable de cota DIMTFAC",
+      "Échelle du texte de tolérance. Variable de cotation DIMTFAC",
+      "Tolerans metni ölçeği. Ölçü değişkeni DIMTFAC"
+    };
+
+    public static readonly string[] Dimtfill = {
+      "Text background",
+      "Фон текста",
+      "Sfondo testo",
+      "Texthintergrund",
+      "文字背景",
+      "Fondo de texto",
+      "Arrière-plan du texte",
+      "Metin arka planı"
+    };
+
+    public static readonly string[] DimtfillTip = {
+      "Text background. 0 none, 1 drawing background, 2 color. Dimension variable DIMTFILL",
+      "Фон текста. 0 нет, 1 фон чертежа, 2 цвет. Размерная переменная DIMTFILL",
+      "Sfondo testo. 0 nessuno, 1 sfondo disegno, 2 colore. Variabile di quota DIMTFILL",
+      "Texthintergrund. 0 keiner, 1 Zeichnungshintergrund, 2 Farbe. Bemaßungsvariable DIMTFILL",
+      "文字背景. 0 无，1 图形背景，2 颜色。 标注变量 DIMTFILL",
+      "Fondo de texto. 0 ninguno, 1 fondo del dibujo, 2 color. Variable de cota DIMTFILL",
+      "Arrière-plan du texte. 0 aucun, 1 arrière-plan du dessin, 2 couleur. Variable de cotation DIMTFILL",
+      "Metin arka planı. 0 yok, 1 çizim arka planı, 2 renk. Ölçü değişkeni DIMTFILL"
+    };
+
+    public static readonly string[] Dimtfillclr = {
+      "Text background color",
+      "Цвет фона текста",
+      "Colore sfondo testo",
+      "Texthintergrundfarbe",
+      "文字背景颜色",
+      "Color de fondo de texto",
+      "Couleur d'arrière-plan du texte",
+      "Metin arka plan rengi"
+    };
+
+    public static readonly string[] DimtfillclrTip = {
+      "Text background color. Dimension variable DIMTFILLCLR",
+      "Цвет фона текста. Размерная переменная DIMTFILLCLR",
+      "Colore sfondo testo. Variabile di quota DIMTFILLCLR",
+      "Texthintergrundfarbe. Bemaßungsvariable DIMTFILLCLR",
+      "文字背景颜色. 标注变量 DIMTFILLCLR",
+      "Color de fondo de texto. Variable de cota DIMTFILLCLR",
+      "Couleur d'arrière-plan du texte. Variable de cotation DIMTFILLCLR",
+      "Metin arka plan rengi. Ölçü değişkeni DIMTFILLCLR"
+    };
+
+    public static readonly string[] Dimtih = {
+      "Text inside horizontal",
+      "Текст внутри горизонтально",
+      "Testo interno orizzontale",
+      "Text innen horizontal",
+      "内部文字水平",
+      "Texto interior horizontal",
+      "Texte intérieur horizontal",
+      "İç metin yatay"
+    };
+
+    public static readonly string[] DimtihTip = {
+      "Text inside horizontal. Dimension variable DIMTIH",
+      "Текст внутри горизонтально. Размерная переменная DIMTIH",
+      "Testo interno orizzontale. Variabile di quota DIMTIH",
+      "Text innen horizontal. Bemaßungsvariable DIMTIH",
+      "内部文字水平. 标注变量 DIMTIH",
+      "Texto interior horizontal. Variable de cota DIMTIH",
+      "Texte intérieur horizontal. Variable de cotation DIMTIH",
+      "İç metin yatay. Ölçü değişkeni DIMTIH"
+    };
+
+    public static readonly string[] Dimtix = {
+      "Text inside extension lines",
+      "Текст между выносными линиями",
+      "Testo tra linee di estensione",
+      "Text zwischen Hilfslinien",
+      "文字在尺寸界线之间",
+      "Texto entre líneas de extensión",
+      "Texte entre lignes d'attache",
+      "Metin uzatma çizgileri arasında"
+    };
+
+    public static readonly string[] DimtixTip = {
+      "Text inside extension lines. Dimension variable DIMTIX",
+      "Текст между выносными линиями. Размерная переменная DIMTIX",
+      "Testo tra linee di estensione. Variabile di quota DIMTIX",
+      "Text zwischen Hilfslinien. Bemaßungsvariable DIMTIX",
+      "文字在尺寸界线之间. 标注变量 DIMTIX",
+      "Texto entre líneas de extensión. Variable de cota DIMTIX",
+      "Texte entre lignes d'attache. Variable de cotation DIMTIX",
+      "Metin uzatma çizgileri arasında. Ölçü değişkeni DIMTIX"
+    };
+
+    public static readonly string[] Dimtm = {
+      "Minus tolerance",
+      "Нижнее отклонение",
+      "Tolleranza inferiore",
+      "Minustoleranz",
+      "下偏差",
+      "Tolerancia inferior",
+      "Tolérance inférieure",
+      "Alt tolerans"
+    };
+
+    public static readonly string[] DimtmTip = {
+      "Minus tolerance. Dimension variable DIMTM",
+      "Нижнее отклонение. Размерная переменная DIMTM",
+      "Tolleranza inferiore. Variabile di quota DIMTM",
+      "Minustoleranz. Bemaßungsvariable DIMTM",
+      "下偏差. 标注变量 DIMTM",
+      "Tolerancia inferior. Variable de cota DIMTM",
+      "Tolérance inférieure. Variable de cotation DIMTM",
+      "Alt tolerans. Ölçü değişkeni DIMTM"
+    };
+
+    public static readonly string[] Dimtmove = {
+      "Text movement",
+      "Перемещение текста",
+      "Spostamento testo",
+      "Textverschiebung",
+      "文字移动",
+      "Movimiento de texto",
+      "Déplacement du texte",
+      "Metin taşıma"
+    };
+
+    public static readonly string[] DimtmoveTip = {
+      "Text movement. 0 moves dimension line, 1 adds leader, 2 free. Dimension variable DIMTMOVE",
+      "Перемещение текста. 0 двигает размерную линию, 1 с выноской, 2 свободно. Размерная переменная DIMTMOVE",
+      "Spostamento testo. 0 sposta la linea di quota, 1 aggiunge direttrice, 2 libero. Variabile di quota DIMTMOVE",
+      "Textverschiebung. 0 verschiebt Maßlinie, 1 mit Führung, 2 frei. Bemaßungsvariable DIMTMOVE",
+      "文字移动. 0 移动尺寸线，1 添加引线，2 自由。 标注变量 DIMTMOVE",
+      "Movimiento de texto. 0 mueve la línea de cota, 1 añade directriz, 2 libre. Variable de cota DIMTMOVE",
+      "Déplacement du texte. 0 déplace la ligne de cote, 1 ajoute une ligne de repère, 2 libre. Variable de cotation DIMTMOVE",
+      "Metin taşıma. 0 ölçü çizgisini taşır, 1 kılavuz ekler, 2 serbest. Ölçü değişkeni DIMTMOVE"
+    };
+
+    public static readonly string[] Dimtofl = {
+      "Force dimension line inside",
+      "Размерная линия между выносными",
+      "Forza linea di quota interna",
+      "Maßlinie innen erzwingen",
+      "强制绘制内部尺寸线",
+      "Forzar línea de cota interior",
+      "Forcer la ligne de cote intérieure",
+      "İç ölçü çizgisini zorla"
+    };
+
+    public static readonly string[] DimtoflTip = {
+      "Force dimension line inside. Dimension variable DIMTOFL",
+      "Размерная линия между выносными. Размерная переменная DIMTOFL",
+      "Forza linea di quota interna. Variabile di quota DIMTOFL",
+      "Maßlinie innen erzwingen. Bemaßungsvariable DIMTOFL",
+      "强制绘制内部尺寸线. 标注变量 DIMTOFL",
+      "Forzar línea de cota interior. Variable de cota DIMTOFL",
+      "Forcer la ligne de cote intérieure. Variable de cotation DIMTOFL",
+      "İç ölçü çizgisini zorla. Ölçü değişkeni DIMTOFL"
+    };
+
+    public static readonly string[] Dimtoh = {
+      "Text outside horizontal",
+      "Текст снаружи горизонтально",
+      "Testo esterno orizzontale",
+      "Text außen horizontal",
+      "外部文字水平",
+      "Texto exterior horizontal",
+      "Texte extérieur horizontal",
+      "Dış metin yatay"
+    };
+
+    public static readonly string[] DimtohTip = {
+      "Text outside horizontal. Dimension variable DIMTOH",
+      "Текст снаружи горизонтально. Размерная переменная DIMTOH",
+      "Testo esterno orizzontale. Variabile di quota DIMTOH",
+      "Text außen horizontal. Bemaßungsvariable DIMTOH",
+      "外部文字水平. 标注变量 DIMTOH",
+      "Texto exterior horizontal. Variable de cota DIMTOH",
+      "Texte extérieur horizontal. Variable de cotation DIMTOH",
+      "Dış metin yatay. Ölçü değişkeni DIMTOH"
+    };
+
+    public static readonly string[] Dimtol = {
+      "Tolerances",
+      "Допуски",
+      "Tolleranze",
+      "Toleranzen",
+      "公差",
+      "Tolerancias",
+      "Tolérances",
+      "Toleranslar"
+    };
+
+    public static readonly string[] DimtolTip = {
+      "Tolerances. Dimension variable DIMTOL",
+      "Допуски. Размерная переменная DIMTOL",
+      "Tolleranze. Variabile di quota DIMTOL",
+      "Toleranzen. Bemaßungsvariable DIMTOL",
+      "公差. 标注变量 DIMTOL",
+      "Tolerancias. Variable de cota DIMTOL",
+      "Tolérances. Variable de cotation DIMTOL",
+      "Toleranslar. Ölçü değişkeni DIMTOL"
+    };
+
+    public static readonly string[] Dimtp = {
+      "Plus tolerance",
+      "Верхнее отклонение",
+      "Tolleranza superiore",
+      "Plustoleranz",
+      "上偏差",
+      "Tolerancia superior",
+      "Tolérance supérieure",
+      "Üst tolerans"
+    };
+
+    public static readonly string[] DimtpTip = {
+      "Plus tolerance. Dimension variable DIMTP",
+      "Верхнее отклонение. Размерная переменная DIMTP",
+      "Tolleranza superiore. Variabile di quota DIMTP",
+      "Plustoleranz. Bemaßungsvariable DIMTP",
+      "上偏差. 标注变量 DIMTP",
+      "Tolerancia superior. Variable de cota DIMTP",
+      "Tolérance supérieure. Variable de cotation DIMTP",
+      "Üst tolerans. Ölçü değişkeni DIMTP"
+    };
+
+    public static readonly string[] Dimtsz = {
+      "Tick size",
+      "Размер засечек",
+      "Dimensione tratto obliquo",
+      "Schrägstrichgröße",
+      "斜线大小",
+      "Tamaño de trazo oblicuo",
+      "Taille des traits obliques",
+      "Eğik çizgi boyutu"
+    };
+
+    public static readonly string[] DimtszTip = {
+      "Tick size. 0 draws arrowheads. Dimension variable DIMTSZ",
+      "Размер засечек. 0 - рисуются стрелки. Размерная переменная DIMTSZ",
+      "Dimensione tratto obliquo. 0 = disegna le frecce. Variabile di quota DIMTSZ",
+      "Schrägstrichgröße. 0 = Pfeile zeichnen. Bemaßungsvariable DIMTSZ",
+      "斜线大小. 0 绘制箭头。 标注变量 DIMTSZ",
+      "Tamaño de trazo oblicuo. 0 = dibuja flechas. Variable de cota DIMTSZ",
+      "Taille des traits obliques. 0 = dessine des flèches. Variable de cotation DIMTSZ",
+      "Eğik çizgi boyutu. 0 = ok çizer. Ölçü değişkeni DIMTSZ"
+    };
+
+    public static readonly string[] Dimtvp = {
+      "Text vertical offset",
+      "Вертикальное смещение текста",
+      "Spostamento verticale testo",
+      "Vertikaler Textversatz",
+      "文字垂直偏移",
+      "Desfase vertical del texto",
+      "Décalage vertical du texte",
+      "Dikey metin ofseti"
+    };
+
+    public static readonly string[] DimtvpTip = {
+      "Text vertical offset. Dimension variable DIMTVP",
+      "Вертикальное смещение текста. Размерная переменная DIMTVP",
+      "Spostamento verticale testo. Variabile di quota DIMTVP",
+      "Vertikaler Textversatz. Bemaßungsvariable DIMTVP",
+      "文字垂直偏移. 标注变量 DIMTVP",
+      "Desfase vertical del texto. Variable de cota DIMTVP",
+      "Décalage vertical du texte. Variable de cotation DIMTVP",
+      "Dikey metin ofseti. Ölçü değişkeni DIMTVP"
+    };
+
+    public static readonly string[] Dimtxsty = {
+      "Dimension text style",
+      "Текстовый стиль размера",
+      "Stile testo di quota",
+      "Textstil der Bemaßung",
+      "标注文字样式",
+      "Estilo de texto de cota",
+      "Style de texte de cote",
+      "Ölçü metin stili"
+    };
+
+    public static readonly string[] DimtxstyTip = {
+      "Dimension text style. Dimension variable DIMTXSTY",
+      "Текстовый стиль размера. Размерная переменная DIMTXSTY",
+      "Stile testo di quota. Variabile di quota DIMTXSTY",
+      "Textstil der Bemaßung. Bemaßungsvariable DIMTXSTY",
+      "标注文字样式. 标注变量 DIMTXSTY",
+      "Estilo de texto de cota. Variable de cota DIMTXSTY",
+      "Style de texte de cote. Variable de cotation DIMTXSTY",
+      "Ölçü metin stili. Ölçü değişkeni DIMTXSTY"
+    };
+
+    public static readonly string[] Dimtxt = {
+      "Dimension text height",
+      "Высота размерного текста",
+      "Altezza testo di quota",
+      "Höhe des Maßtextes",
+      "标注文字高度",
+      "Altura de texto de cota",
+      "Hauteur du texte de cote",
+      "Ölçü metni yüksekliği"
+    };
+
+    public static readonly string[] DimtxtTip = {
+      "Dimension text height. Dimension variable DIMTXT",
+      "Высота размерного текста. Размерная переменная DIMTXT",
+      "Altezza testo di quota. Variabile di quota DIMTXT",
+      "Höhe des Maßtextes. Bemaßungsvariable DIMTXT",
+      "标注文字高度. 标注变量 DIMTXT",
+      "Altura de texto de cota. Variable de cota DIMTXT",
+      "Hauteur du texte de cote. Variable de cotation DIMTXT",
+      "Ölçü metni yüksekliği. Ölçü değişkeni DIMTXT"
+    };
+
+    public static readonly string[] Dimtxtdirection = {
+      "Right-to-left text",
+      "Текст справа налево",
+      "Testo da destra a sinistra",
+      "Text von rechts nach links",
+      "从右到左的文字",
+      "Texto de derecha a izquierda",
+      "Texte de droite à gauche",
+      "Sağdan sola metin"
+    };
+
+    public static readonly string[] DimtxtdirectionTip = {
+      "Right-to-left text. Dimension variable DIMTXTDIRECTION",
+      "Текст справа налево. Размерная переменная DIMTXTDIRECTION",
+      "Testo da destra a sinistra. Variabile di quota DIMTXTDIRECTION",
+      "Text von rechts nach links. Bemaßungsvariable DIMTXTDIRECTION",
+      "从右到左的文字. 标注变量 DIMTXTDIRECTION",
+      "Texto de derecha a izquierda. Variable de cota DIMTXTDIRECTION",
+      "Texte de droite à gauche. Variable de cotation DIMTXTDIRECTION",
+      "Sağdan sola metin. Ölçü değişkeni DIMTXTDIRECTION"
+    };
+
+    public static readonly string[] Dimupt = {
+      "User positioned text",
+      "Ручное размещение текста",
+      "Testo posizionato dall'utente",
+      "Benutzerpositionierter Text",
+      "用户定位文字",
+      "Texto situado por el usuario",
+      "Texte positionné par l'utilisateur",
+      "Kullanıcı konumlu metin"
+    };
+
+    public static readonly string[] DimuptTip = {
+      "User positioned text. Dimension variable DIMUPT",
+      "Ручное размещение текста. Размерная переменная DIMUPT",
+      "Testo posizionato dall'utente. Variabile di quota DIMUPT",
+      "Benutzerpositionierter Text. Bemaßungsvariable DIMUPT",
+      "用户定位文字. 标注变量 DIMUPT",
+      "Texto situado por el usuario. Variable de cota DIMUPT",
+      "Texte positionné par l'utilisateur. Variable de cotation DIMUPT",
+      "Kullanıcı konumlu metin. Ölçü değişkeni DIMUPT"
+    };
+
+    public static readonly string[] Dimzin = {
+      "Zero suppression",
+      "Подавление нулей",
+      "Soppressione zeri",
+      "Nullunterdrückung",
+      "消零",
+      "Supresión de ceros",
+      "Suppression des zéros",
+      "Sıfır gizleme"
+    };
+
+    public static readonly string[] DimzinTip = {
+      "Zero suppression. Dimension variable DIMZIN",
+      "Подавление нулей. Размерная переменная DIMZIN",
+      "Soppressione zeri. Variabile di quota DIMZIN",
+      "Nullunterdrückung. Bemaßungsvariable DIMZIN",
+      "消零. 标注变量 DIMZIN",
+      "Supresión de ceros. Variable de cota DIMZIN",
+      "Suppression des zéros. Variable de cotation DIMZIN",
+      "Sıfır gizleme. Ölçü değişkeni DIMZIN"
+    };
+
+    public static readonly string[] ContentType = {
+      "Content type",
+      "Тип содержимого",
+      "Tipo di contenuto",
+      "Inhaltstyp",
+      "内容类型",
+      "Tipo de contenido",
+      "Type de contenu",
+      "İçerik türü"
+    };
+
+    public static readonly string[] ContentTypeTip = {
+      "MText, block or none. Text properties are editable only for MText content, block properties only for block content",
+      "Мтекст, блок или нет. Свойства текста доступны только для содержимого Мтекст, свойства блока - только для блока",
+      "Testo multilinea, blocco o nessuno. Le proprietà del testo sono modificabili solo per il contenuto testo, quelle del blocco solo per il blocco",
+      "MText, Block oder keiner. Texteigenschaften nur bei MText-Inhalt, Blockeigenschaften nur bei Blockinhalt bearbeitbar",
+      "多行文字、块或无。文字特性仅对多行文字内容可编辑，块特性仅对块内容可编辑",
+      "Texto de líneas múltiples, bloque o ninguno. Las propiedades de texto solo se editan con contenido de texto, las de bloque solo con bloque",
+      "Texte multiligne, bloc ou aucun. Les propriétés du texte ne sont modifiables que pour un contenu texte, celles du bloc que pour un bloc",
+      "Çok satırlı metin, blok veya yok. Metin özellikleri yalnızca metin içeriğinde, blok özellikleri yalnızca blok içeriğinde düzenlenebilir"
+    };
+
+    public static readonly string[] LeaderLineType = {
+      "Leader type",
+      "Тип выноски",
+      "Tipo di direttrice",
+      "Führungstyp",
+      "引线类型",
+      "Tipo de directriz",
+      "Type de ligne de repère",
+      "Kılavuz türü"
+    };
+
+    public static readonly string[] LeaderLineTypeTip = {
+      "Straight, spline or invisible",
+      "Прямая, сплайн или невидимая",
+      "Retta, spline o invisibile",
+      "Gerade, Spline oder unsichtbar",
+      "直线、样条曲线或不可见",
+      "Recta, spline o invisible",
+      "Droite, spline ou invisible",
+      "Düz, spline veya görünmez"
+    };
+
+    public static readonly string[] LeaderLineColor = {
+      "Leader color",
+      "Выноска: цвет",
+      "Direttrice: colore",
+      "Führungslinie: Farbe",
+      "引线颜色",
+      "Directriz: color",
+      "Ligne de repère : couleur",
+      "Kılavuz: renk"
+    };
+
+    public static readonly string[] LeaderLineWeight = {
+      "Leader lineweight",
+      "Выноска: вес линий",
+      "Direttrice: spessore",
+      "Führungslinie: Linienstärke",
+      "引线线宽",
+      "Directriz: grosor de línea",
+      "Ligne de repère : épaisseur",
+      "Kılavuz: çizgi kalınlığı"
+    };
+
+    public static readonly string[] LeaderLineTypeId = {
+      "Leader linetype",
+      "Выноска: тип линий",
+      "Direttrice: tipo di linea",
+      "Führungslinie: Linientyp",
+      "引线线型",
+      "Directriz: tipo de línea",
+      "Ligne de repère : type de ligne",
+      "Kılavuz: çizgi tipi"
+    };
+
+    public static readonly string[] ArrowSymbolId = {
+      "Arrowhead",
+      "Стрелка",
+      "Freccia",
+      "Pfeilspitze",
+      "箭头",
+      "Punta de flecha",
+      "Pointe de flèche",
+      "Ok ucu"
+    };
+
+    public static readonly string[] ArrowSymbolIdTip = {
+      "Arrowhead block name. Empty is closed filled",
+      "Имя блока стрелки. Пусто - закрашенная замкнутая",
+      "Nome del blocco freccia. Vuoto = chiusa piena",
+      "Name des Pfeilblocks. Leer = geschlossen gefüllt",
+      "箭头块名称。空为实心闭合",
+      "Nombre del bloque de flecha. Vacío = cerrada rellena",
+      "Nom du bloc de flèche. Vide = pleine fermée",
+      "Ok bloğu adı. Boş = kapalı dolu"
+    };
+
+    public static readonly string[] ArrowSize = {
+      "Arrow size",
+      "Размер стрелки",
+      "Dimensione freccia",
+      "Pfeilgröße",
+      "箭头大小",
+      "Tamaño de flecha",
+      "Taille de flèche",
+      "Ok boyutu"
+    };
+
+    public static readonly string[] BreakSize = {
+      "Break size",
+      "Размер разрыва",
+      "Dimensione interruzione",
+      "Unterbrechungsgröße",
+      "打断大小",
+      "Tamaño de corte",
+      "Taille de coupure",
+      "Kesme boyutu"
+    };
+
+    public static readonly string[] BreakSizeTip = {
+      "Gap size when the leader is broken by other objects",
+      "Размер разрыва выноски при пересечении с другими объектами",
+      "Dimensione dell'interruzione della direttrice con altri oggetti",
+      "Größe der Unterbrechung der Führungslinie an anderen Objekten",
+      "引线被其他对象打断时的间隙大小",
+      "Tamaño del corte de la directriz con otros objetos",
+      "Taille de la coupure de la ligne de repère par d'autres objets",
+      "Kılavuz diğer nesnelerle kesildiğinde boşluk boyutu"
+    };
+
+    public static readonly string[] MaxLeaderSegmentsPoints = {
+      "Max leader points",
+      "Макс. точек выноски",
+      "Punti max direttrice",
+      "Max. Führungspunkte",
+      "最大引线点数",
+      "Puntos máx. de directriz",
+      "Points max. de ligne de repère",
+      "Maks. kılavuz noktası"
+    };
+
+    public static readonly string[] MaxLeaderSegmentsPointsTip = {
+      "Maximum number of leader points (2..100)",
+      "Максимальное число точек выноски (2..100)",
+      "Numero massimo di punti della direttrice (2..100)",
+      "Maximale Anzahl der Führungspunkte (2..100)",
+      "引线点的最大数目 (2..100)",
+      "Número máximo de puntos de directriz (2..100)",
+      "Nombre maximal de points de ligne de repère (2..100)",
+      "En fazla kılavuz noktası sayısı (2..100)"
+    };
+
+    public static readonly string[] EnableLanding = {
+      "Landing",
+      "Полка",
+      "Approdo",
+      "Anschluss",
+      "基线",
+      "Aterrizaje",
+      "Palier",
+      "İniş"
+    };
+
+    public static readonly string[] EnableLandingTip = {
+      "The leader is connected to content through a horizontal landing",
+      "Выноска присоединяется к содержимому через горизонтальную полку",
+      "La direttrice si collega al contenuto tramite un approdo orizzontale",
+      "Die Führungslinie ist über einen horizontalen Anschluss mit dem Inhalt verbunden",
+      "引线通过水平基线连接到内容",
+      "La directriz se une al contenido mediante un aterrizaje horizontal",
+      "La ligne de repère est reliée au contenu par un palier horizontal",
+      "Kılavuz içeriğe yatay iniş çizgisiyle bağlanır"
+    };
+
+    public static readonly string[] EnableDogleg = {
+      "Landing line",
+      "Линия полки",
+      "Linea di approdo",
+      "Anschlusslinie",
+      "基线线段",
+      "Línea de aterrizaje",
+      "Ligne de palier",
+      "İniş çizgisi"
+    };
+
+    public static readonly string[] EnableDoglegTip = {
+      "Draw the landing line of the specified length",
+      "Рисовать линию полки заданной длины",
+      "Disegna la linea di approdo della lunghezza indicata",
+      "Anschlusslinie mit angegebener Länge zeichnen",
+      "绘制指定长度的基线",
+      "Dibujar la línea de aterrizaje con la longitud indicada",
+      "Dessiner la ligne de palier de la longueur indiquée",
+      "Belirtilen uzunlukta iniş çizgisi çiz"
+    };
+
+    public static readonly string[] DoglegLength = {
+      "Landing length",
+      "Длина полки",
+      "Lunghezza approdo",
+      "Anschlusslänge",
+      "基线长度",
+      "Longitud de aterrizaje",
+      "Longueur du palier",
+      "İniş uzunluğu"
+    };
+
+    public static readonly string[] LandingGap = {
+      "Landing gap",
+      "Отступ от полки",
+      "Distanza approdo",
+      "Anschlussabstand",
+      "基线间隙",
+      "Separación de aterrizaje",
+      "Écart du palier",
+      "İniş boşluğu"
+    };
+
+    public static readonly string[] LandingGapTip = {
+      "Gap between the landing and the text",
+      "Расстояние между полкой и текстом",
+      "Distanza tra approdo e testo",
+      "Abstand zwischen Anschluss und Text",
+      "基线与文字之间的距离",
+      "Distancia entre aterrizaje y texto",
+      "Distance entre le palier et le texte",
+      "İniş ile metin arasındaki boşluk"
+    };
+
+    public static readonly string[] TextStyleId = {
+      "Text style",
+      "Текстовый стиль",
+      "Stile di testo",
+      "Textstil",
+      "文字样式",
+      "Estilo de texto",
+      "Style de texte",
+      "Metin stili"
+    };
+
+    public static readonly string[] TextColor = {
+      "Text color",
+      "Цвет текста",
+      "Colore testo",
+      "Textfarbe",
+      "文字颜色",
+      "Color de texto",
+      "Couleur du texte",
+      "Metin rengi"
+    };
+
+    public static readonly string[] EnableFrameText = {
+      "Text frame",
+      "Рамка текста",
+      "Cornice testo",
+      "Textrahmen",
+      "文字边框",
+      "Marco de texto",
+      "Cadre du texte",
+      "Metin çerçevesi"
+    };
+
+    public static readonly string[] TextAngleType = {
+      "Text angle",
+      "Угол текста",
+      "Angolo testo",
+      "Textwinkel",
+      "文字角度",
+      "Ángulo de texto",
+      "Angle du texte",
+      "Metin açısı"
+    };
+
+    public static readonly string[] TextAngleTypeTip = {
+      "Text rotation relative to the leader",
+      "Поворот текста относительно выноски",
+      "Rotazione del testo rispetto alla direttrice",
+      "Textdrehung relativ zur Führungslinie",
+      "文字相对于引线的旋转",
+      "Rotación del texto respecto a la directriz",
+      "Rotation du texte par rapport à la ligne de repère",
+      "Kılavuza göre metin dönüşü"
+    };
+
+    public static readonly string[] TextAlignmentType = {
+      "Text alignment",
+      "Выравнивание текста",
+      "Allineamento testo",
+      "Textausrichtung",
+      "文字对齐",
+      "Alineación de texto",
+      "Alignement du texte",
+      "Metin hizalama"
+    };
+
+    public static readonly string[] TextAlignAlwaysLeft = {
+      "Always left justify",
+      "Всегда выравнивать влево",
+      "Giustifica sempre a sinistra",
+      "Immer linksbündig",
+      "始终左对正",
+      "Justificar siempre a la izquierda",
+      "Toujours justifier à gauche",
+      "Her zaman sola yasla"
+    };
+
+    public static readonly string[] TextAttachmentDirection = {
+      "Text attachment direction",
+      "Направление присоединения текста",
+      "Direzione collegamento testo",
+      "Textanbindungsrichtung",
+      "文字附着方向",
+      "Dirección de enlace de texto",
+      "Direction d'attache du texte",
+      "Metin bağlantı yönü"
+    };
+
+    public static readonly string[] TextAttachmentDirectionTip = {
+      "Horizontal or vertical attachment of the leader to the text",
+      "Горизонтальное или вертикальное присоединение выноски к тексту",
+      "Collegamento orizzontale o verticale della direttrice al testo",
+      "Horizontale oder vertikale Anbindung der Führungslinie an den Text",
+      "引线与文字的水平或垂直附着",
+      "Enlace horizontal o vertical de la directriz al texto",
+      "Attache horizontale ou verticale de la ligne de repère au texte",
+      "Kılavuzun metne yatay veya dikey bağlantısı"
+    };
+
+    public static readonly string[] TextAttachmentType = {
+      "Text attachment",
+      "Присоединение текста",
+      "Collegamento testo",
+      "Textanbindung",
+      "文字附着",
+      "Enlace de texto",
+      "Attache du texte",
+      "Metin bağlantısı"
+    };
+
+    public static readonly string[] TextAttachmentTypeTip = {
+      "Point of the text where the leader is attached",
+      "Точка текста, к которой присоединяется выноска",
+      "Punto del testo a cui si collega la direttrice",
+      "Punkt des Textes, an dem die Führungslinie angebunden ist",
+      "引线附着在文字上的位置",
+      "Punto del texto donde se une la directriz",
+      "Point du texte où s'attache la ligne de repère",
+      "Kılavuzun metne bağlandığı nokta"
+    };
+
+    public static readonly string[] ExtendLeaderToText = {
+      "Extend leader to text",
+      "Продлить выноску до текста",
+      "Estendi direttrice al testo",
+      "Führung bis zum Text verlängern",
+      "将引线延伸至文字",
+      "Extender directriz al texto",
+      "Prolonger la ligne de repère jusqu'au texte",
+      "Kılavuzu metne uzat"
+    };
+
+    public static readonly string[] BlockId = {
+      "Block",
+      "Блок",
+      "Blocco",
+      "Block",
+      "块",
+      "Bloque",
+      "Bloc",
+      "Blok"
+    };
+
+    public static readonly string[] BlockIdTip = {
+      "Block used as leader content",
+      "Блок, используемый как содержимое выноски",
+      "Blocco usato come contenuto della direttrice",
+      "Als Führungsinhalt verwendeter Block",
+      "用作引线内容的块",
+      "Bloque usado como contenido de la directriz",
+      "Bloc utilisé comme contenu de la ligne de repère",
+      "Kılavuz içeriği olarak kullanılan blok"
+    };
+
+    public static readonly string[] BlockColor = {
+      "Block color",
+      "Цвет блока",
+      "Colore blocco",
+      "Blockfarbe",
+      "块颜色",
+      "Color de bloque",
+      "Couleur du bloc",
+      "Blok rengi"
+    };
+
+    public static readonly string[] BlockConnectionType = {
+      "Block connection",
+      "Присоединение блока",
+      "Collegamento blocco",
+      "Blockanbindung",
+      "块连接",
+      "Conexión de bloque",
+      "Connexion du bloc",
+      "Blok bağlantısı"
+    };
+
+    public static readonly string[] BlockConnectionTypeTip = {
+      "The leader is attached to the block extents or to the insertion point",
+      "Выноска присоединяется к габаритам блока или к точке вставки",
+      "La direttrice si collega all'estensione del blocco o al punto di inserimento",
+      "Die Führung wird an die Blockgrenzen oder den Einfügepunkt angebunden",
+      "引线附着到块范围或插入点",
+      "La directriz se une a la extensión del bloque o al punto de inserción",
+      "La ligne de repère s'attache à l'étendue du bloc ou au point d'insertion",
+      "Kılavuz blok sınırlarına veya ekleme noktasına bağlanır"
+    };
+
+    public static readonly string[] EnableBlockScale = {
+      "Use block scale",
+      "Масштаб блока включен",
+      "Usa scala blocco",
+      "Blockskalierung verwenden",
+      "使用块比例",
+      "Usar escala de bloque",
+      "Utiliser l'échelle du bloc",
+      "Blok ölçeğini kullan"
+    };
+
+    public static readonly string[] BlockScale = {
+      "Block scale",
+      "Масштаб блока",
+      "Scala blocco",
+      "Blockskalierung",
+      "块比例",
+      "Escala de bloque",
+      "Échelle du bloc",
+      "Blok ölçeği"
+    };
+
+    public static readonly string[] EnableBlockRotation = {
+      "Use block rotation",
+      "Поворот блока включен",
+      "Usa rotazione blocco",
+      "Blockdrehung verwenden",
+      "使用块旋转",
+      "Usar rotación de bloque",
+      "Utiliser la rotation du bloc",
+      "Blok dönüşünü kullan"
+    };
+
+    public static readonly string[] BlockRotation = {
+      "Block rotation",
+      "Поворот блока",
+      "Rotazione blocco",
+      "Blockdrehung",
+      "块旋转",
+      "Rotación de bloque",
+      "Rotation du bloc",
+      "Blok dönüşü"
+    };
+
+    public static readonly string[] FlowDirection = {
+      "Table direction",
+      "Направление таблицы",
+      "Direzione tabella",
+      "Tabellenrichtung",
+      "表格方向",
+      "Dirección de tabla",
+      "Direction du tableau",
+      "Tablo yönü"
+    };
+
+    public static readonly string[] FlowDirectionTip = {
+      "Rows go down or up from the title",
+      "Строки идут вниз или вверх от заголовка",
+      "Le righe vanno in basso o in alto dal titolo",
+      "Zeilen verlaufen vom Titel nach unten oder oben",
+      "行从标题向下或向上排列",
+      "Las filas van hacia abajo o arriba desde el título",
+      "Les lignes vont vers le bas ou le haut depuis le titre",
+      "Satırlar başlıktan aşağı veya yukarı gider"
+    };
+
+    public static readonly string[] HorizontalCellMargin = {
+      "Horizontal cell margin",
+      "Отступ в ячейках по горизонтали",
+      "Margine orizzontale cella",
+      "Horizontaler Zellenrand",
+      "水平单元边距",
+      "Margen horizontal de celda",
+      "Marge horizontale de cellule",
+      "Yatay hücre kenar boşluğu"
+    };
+
+    public static readonly string[] VerticalCellMargin = {
+      "Vertical cell margin",
+      "Отступ в ячейках по вертикали",
+      "Margine verticale cella",
+      "Vertikaler Zellenrand",
+      "垂直单元边距",
+      "Margen vertical de celda",
+      "Marge verticale de cellule",
+      "Dikey hücre kenar boşluğu"
+    };
+
+    public static readonly string[] IsTitleSuppressed = {
+      "No title",
+      "Без заголовка",
+      "Senza titolo",
+      "Ohne Titel",
+      "无标题",
+      "Sin título",
+      "Sans titre",
+      "Başlıksız"
+    };
+
+    public static readonly string[] IsTitleSuppressedTip = {
+      "Tables of this style have no title row",
+      "Таблицы этого стиля без строки заголовка",
+      "Le tabelle di questo stile non hanno la riga del titolo",
+      "Tabellen dieses Stils haben keine Titelzeile",
+      "此样式的表格没有标题行",
+      "Las tablas de este estilo no tienen fila de título",
+      "Les tableaux de ce style n'ont pas de ligne de titre",
+      "Bu stildeki tabloların başlık satırı yoktur"
+    };
+
+    public static readonly string[] IsHeaderSuppressed = {
+      "No header",
+      "Без шапки",
+      "Senza intestazione",
+      "Ohne Kopfzeile",
+      "无表头",
+      "Sin encabezado",
+      "Sans en-tête",
+      "Üst bilgisiz"
+    };
+
+    public static readonly string[] IsHeaderSuppressedTip = {
+      "Tables of this style have no column header row",
+      "Таблицы этого стиля без строки шапки столбцов",
+      "Le tabelle di questo stile non hanno la riga di intestazione",
+      "Tabellen dieses Stils haben keine Spaltenkopfzeile",
+      "此样式的表格没有列标题行",
+      "Las tablas de este estilo no tienen fila de encabezado",
+      "Les tableaux de ce style n'ont pas de ligne d'en-tête",
+      "Bu stildeki tabloların sütun üst bilgi satırı yoktur"
+    };
+
+    public static readonly string[] CellStyles = {
+      "Cell styles",
+      "Стили ячеек",
+      "Stili di cella",
+      "Zellenstile",
+      "单元样式",
+      "Estilos de celda",
+      "Styles de cellule",
+      "Hücre stilleri"
+    };
+
+    public static readonly string[] CellStylesTip = {
+      "Cell styles of the table style. Read only, cell styles are edited separately",
+      "Стили ячеек табличного стиля. Только чтение, стили ячеек редактируются отдельно",
+      "Stili di cella dello stile tabella. Sola lettura, gli stili di cella si modificano separatamente",
+      "Zellenstile des Tabellenstils. Schreibgeschützt, Zellenstile werden separat bearbeitet",
+      "表格样式的单元样式。只读，单元样式单独编辑",
+      "Estilos de celda del estilo de tabla. Solo lectura, los estilos de celda se editan por separado",
+      "Styles de cellule du style de tableau. Lecture seule, les styles de cellule se modifient séparément",
+      "Tablo stilinin hücre stilleri. Salt okunur, hücre stilleri ayrı düzenlenir"
+    };
+
+    public static readonly string[] CellStyle = {
+      "Cell style",
+      "Стиль ячеек",
+      "Stile di cella",
+      "Zellenstil",
+      "单元样式",
+      "Estilo de celda",
+      "Style de cellule",
+      "Hücre stili"
+    };
+
+    public static readonly string[] CellStyleTip = {
+      "Cell style name: _TITLE, _HEADER, _DATA or user style",
+      "Имя стиля ячеек: _TITLE, _HEADER, _DATA или пользовательский",
+      "Nome dello stile di cella: _TITLE, _HEADER, _DATA o personalizzato",
+      "Name des Zellenstils: _TITLE, _HEADER, _DATA oder benutzerdefiniert",
+      "单元样式名称：_TITLE、_HEADER、_DATA 或用户样式",
+      "Nombre del estilo de celda: _TITLE, _HEADER, _DATA o de usuario",
+      "Nom du style de cellule : _TITLE, _HEADER, _DATA ou personnalisé",
+      "Hücre stili adı: _TITLE, _HEADER, _DATA veya kullanıcı stili"
+    };
+
+    public static readonly string[] TextStyle = {
+      "Text style",
+      "Текстовый стиль",
+      "Stile di testo",
+      "Textstil",
+      "文字样式",
+      "Estilo de texto",
+      "Style de texte",
+      "Metin stili"
+    };
+
+    public static readonly string[] MarginTop = {
+      "Top margin",
+      "Отступ сверху",
+      "Margine superiore",
+      "Oberer Rand",
+      "上边距",
+      "Margen superior",
+      "Marge supérieure",
+      "Üst kenar boşluğu"
+    };
+
+    public static readonly string[] MarginLeft = {
+      "Left margin",
+      "Отступ слева",
+      "Margine sinistro",
+      "Linker Rand",
+      "左边距",
+      "Margen izquierdo",
+      "Marge gauche",
+      "Sol kenar boşluğu"
+    };
+
+    public static readonly string[] MarginBottom = {
+      "Bottom margin",
+      "Отступ снизу",
+      "Margine inferiore",
+      "Unterer Rand",
+      "下边距",
+      "Margen inferior",
+      "Marge inférieure",
+      "Alt kenar boşluğu"
+    };
+
+    public static readonly string[] MarginRight = {
+      "Right margin",
+      "Отступ справа",
+      "Margine destro",
+      "Rechter Rand",
+      "右边距",
+      "Margen derecho",
+      "Marge droite",
+      "Sağ kenar boşluğu"
+    };
+
+    public static readonly string[] CellClass = {
+      "Cell class",
+      "Класс ячеек",
+      "Classe di cella",
+      "Zellenklasse",
+      "单元类别",
+      "Clase de celda",
+      "Classe de cellule",
+      "Hücre sınıfı"
+    };
+
+    public static readonly string[] CellClassTip = {
+      "Label (title, header) or data cells",
+      "Ячейки-метки (заголовок, шапка) или ячейки данных",
+      "Celle etichetta (titolo, intestazione) o dati",
+      "Beschriftungszellen (Titel, Kopf) oder Datenzellen",
+      "标签单元（标题、表头）或数据单元",
+      "Celdas de etiqueta (título, encabezado) o de datos",
+      "Cellules d'étiquette (titre, en-tête) ou de données",
+      "Etiket (başlık, üst bilgi) veya veri hücreleri"
+    };
+
+    public static readonly string[] Filled = {
+      "Fill",
+      "Заливка",
+      "Riempimento",
+      "Füllung",
+      "填充",
+      "Relleno",
+      "Remplissage",
+      "Dolgu"
+    };
+
+    public static readonly string[] FillColor = {
+      "Fill color",
+      "Цвет заливки",
+      "Colore riempimento",
+      "Füllfarbe",
+      "填充颜色",
+      "Color de relleno",
+      "Couleur de remplissage",
+      "Dolgu rengi"
+    };
+
+    public static readonly string[] ShowMiters = {
+      "Show joints",
+      "Показывать стыки",
+      "Mostra giunti",
+      "Verbindungen anzeigen",
+      "显示连接",
+      "Mostrar juntas",
+      "Afficher les joints",
+      "Birleşimleri göster"
+    };
+
+    public static readonly string[] ShowMitersTip = {
+      "Draw lines at the vertices of the multiline",
+      "Рисовать линии в вершинах мультилинии",
+      "Disegna linee ai vertici della multilinea",
+      "Linien an den Scheitelpunkten der Multilinie zeichnen",
+      "在多线顶点处绘制直线",
+      "Dibujar líneas en los vértices de la multilínea",
+      "Dessiner des lignes aux sommets de la multiligne",
+      "Çoklu çizgi köşelerinde çizgi çiz"
+    };
+
+    public static readonly string[] StartSquareCap = {
+      "Start: line cap",
+      "Начало: торцевая линия",
+      "Inizio: chiusura a linea",
+      "Anfang: Linienabschluss",
+      "起点直线封口",
+      "Inicio: remate de línea",
+      "Début : extrémité droite",
+      "Başlangıç: çizgi kapak"
+    };
+
+    public static readonly string[] StartRoundCap = {
+      "Start: outer arc",
+      "Начало: внешняя дуга",
+      "Inizio: arco esterno",
+      "Anfang: äußerer Bogen",
+      "起点外弧",
+      "Inicio: arco exterior",
+      "Début : arc extérieur",
+      "Başlangıç: dış yay"
+    };
+
+    public static readonly string[] StartInnerArcs = {
+      "Start: inner arcs",
+      "Начало: внутренние дуги",
+      "Inizio: archi interni",
+      "Anfang: innere Bögen",
+      "起点内弧",
+      "Inicio: arcos interiores",
+      "Début : arcs intérieurs",
+      "Başlangıç: iç yaylar"
+    };
+
+    public static readonly string[] StartAngle = {
+      "Start: angle",
+      "Начало: угол",
+      "Inizio: angolo",
+      "Anfang: Winkel",
+      "起点角度",
+      "Inicio: ángulo",
+      "Début : angle",
+      "Başlangıç: açı"
+    };
+
+    public static readonly string[] StartAngleTip = {
+      "10°..170°",
+      "10°..170°",
+      "10°..170°",
+      "10°..170°",
+      "10°..170°",
+      "10°..170°",
+      "10°..170°",
+      "10°..170°"
+    };
+
+    public static readonly string[] EndSquareCap = {
+      "End: line cap",
+      "Конец: торцевая линия",
+      "Fine: chiusura a linea",
+      "Ende: Linienabschluss",
+      "端点直线封口",
+      "Final: remate de línea",
+      "Fin : extrémité droite",
+      "Bitiş: çizgi kapak"
+    };
+
+    public static readonly string[] EndRoundCap = {
+      "End: outer arc",
+      "Конец: внешняя дуга",
+      "Fine: arco esterno",
+      "Ende: äußerer Bogen",
+      "端点外弧",
+      "Final: arco exterior",
+      "Fin : arc extérieur",
+      "Bitiş: dış yay"
+    };
+
+    public static readonly string[] EndInnerArcs = {
+      "End: inner arcs",
+      "Конец: внутренние дуги",
+      "Fine: archi interni",
+      "Ende: innere Bögen",
+      "端点内弧",
+      "Final: arcos interiores",
+      "Fin : arcs intérieurs",
+      "Bitiş: iç yaylar"
+    };
+
+    public static readonly string[] EndAngle = {
+      "End: angle",
+      "Конец: угол",
+      "Fine: angolo",
+      "Ende: Winkel",
+      "端点角度",
+      "Final: ángulo",
+      "Fin : angle",
+      "Bitiş: açı"
+    };
+
+    public static readonly string[] EndAngleTip = {
+      "10°..170°",
+      "10°..170°",
+      "10°..170°",
+      "10°..170°",
+      "10°..170°",
+      "10°..170°",
+      "10°..170°",
+      "10°..170°"
+    };
+
+    public static readonly string[] Elements = {
+      "Elements",
+      "Элементы",
+      "Elementi",
+      "Elemente",
+      "元素",
+      "Elementos",
+      "Éléments",
+      "Öğeler"
+    };
+
+    public static readonly string[] ElementsTip = {
+      "Lines of the multiline: offset, color, linetype. Cannot be changed if the style is used in the drawing",
+      "Линии мультилинии: смещение, цвет, тип линий. Нельзя изменить, если стиль используется в чертеже",
+      "Linee della multilinea: offset, colore, tipo di linea. Non modificabili se lo stile è usato nel disegno",
+      "Linien der Multilinie: Versatz, Farbe, Linientyp. Nicht änderbar, wenn der Stil in der Zeichnung verwendet wird",
+      "多线的直线：偏移、颜色、线型。如果样式已在图形中使用则无法更改",
+      "Líneas de la multilínea: desfase, color, tipo de línea. No se pueden cambiar si el estilo se usa en el dibujo",
+      "Lignes de la multiligne : décalage, couleur, type de ligne. Non modifiables si le style est utilisé dans le dessin",
+      "Çoklu çizginin çizgileri: ofset, renk, çizgi tipi. Stil çizimde kullanılıyorsa değiştirilemez"
+    };
+
+    public static readonly string[] VisualStyleType = {
+      "Visual style type",
+      "Тип визуального стиля",
+      "Tipo di stile di visualizzazione",
+      "Typ des visuellen Stils",
+      "视觉样式类型",
+      "Tipo de estilo visual",
+      "Type de style visuel",
+      "Görsel stil türü"
+    };
+
+    public static readonly string[] VisualStyleTypeTip = {
+      "Predefined type. Only Custom styles can be renamed",
+      "Предопределенный тип. Переименовывать можно только пользовательские стили",
+      "Tipo predefinito. Solo gli stili personalizzati possono essere rinominati",
+      "Vordefinierter Typ. Nur benutzerdefinierte Stile können umbenannt werden",
+      "预定义类型。只有自定义样式可以重命名",
+      "Tipo predefinido. Solo los estilos personalizados se pueden renombrar",
+      "Type prédéfini. Seuls les styles personnalisés peuvent être renommés",
+      "Önceden tanımlı tür. Yalnızca özel stiller yeniden adlandırılabilir"
+    };
+
+    public static readonly string[] InternalUseOnly = {
+      "Internal use only",
+      "Только для внутреннего использования",
+      "Solo uso interno",
+      "Nur interne Verwendung",
+      "仅限内部使用",
+      "Solo uso interno",
+      "Usage interne uniquement",
+      "Yalnızca dahili kullanım"
+    };
+
+    public static readonly string[] InternalUseOnlyTip = {
+      "System style that is not shown in the visual style manager. Read only",
+      "Системный стиль, не показываемый в диспетчере визуальных стилей. Только чтение",
+      "Stile di sistema non visualizzato nel gestore. Sola lettura",
+      "Systemstil, der im Stil-Manager nicht angezeigt wird. Schreibgeschützt",
+      "未在视觉样式管理器中显示的系统样式。只读",
+      "Estilo del sistema que no se muestra en el administrador. Solo lectura",
+      "Style système non affiché dans le gestionnaire. Lecture seule",
+      "Görsel stil yöneticisinde gösterilmeyen sistem stili. Salt okunur"
+    };
+
+    public static readonly string[] FaceLightingModel = {
+      "Face style",
+      "Стиль граней",
+      "Stile facce",
+      "Flächenstil",
+      "面样式",
+      "Estilo de caras",
+      "Style des faces",
+      "Yüz stili"
+    };
+
+    public static readonly string[] FaceLightingModelTip = {
+      "0 invisible, 1 constant, 2 Phong (realistic), 3 Gooch",
+      "0 невидимые, 1 постоянный, 2 Фонг (реалистичный), 3 Гуч",
+      "0 invisibile, 1 costante, 2 Phong (realistico), 3 Gooch",
+      "0 unsichtbar, 1 konstant, 2 Phong (realistisch), 3 Gooch",
+      "0 不可见，1 恒定，2 Phong（真实），3 Gooch",
+      "0 invisible, 1 constante, 2 Phong (realista), 3 Gooch",
+      "0 invisible, 1 constant, 2 Phong (réaliste), 3 Gooch",
+      "0 görünmez, 1 sabit, 2 Phong (gerçekçi), 3 Gooch"
+    };
+
+    public static readonly string[] FaceLightingQuality = {
+      "Lighting quality",
+      "Качество освещения",
+      "Qualità illuminazione",
+      "Beleuchtungsqualität",
+      "光源质量",
+      "Calidad de iluminación",
+      "Qualité de l'éclairage",
+      "Aydınlatma kalitesi"
+    };
+
+    public static readonly string[] FaceLightingQualityTip = {
+      "0 none, 1 faceted, 2 smooth, 3 per pixel",
+      "0 нет, 1 фасеточное, 2 гладкое, 3 попиксельное",
+      "0 nessuna, 1 sfaccettata, 2 uniforme, 3 per pixel",
+      "0 keine, 1 facettiert, 2 glatt, 3 pro Pixel",
+      "0 无，1 镶嵌面，2 平滑，3 逐像素",
+      "0 ninguna, 1 facetada, 2 suave, 3 por píxel",
+      "0 aucune, 1 à facettes, 2 lisse, 3 par pixel",
+      "0 yok, 1 yüzeyli, 2 düzgün, 3 piksel başına"
+    };
+
+    public static readonly string[] FaceColorMode = {
+      "Face color mode",
+      "Режим цвета граней",
+      "Modalità colore facce",
+      "Flächenfarbmodus",
+      "面颜色模式",
+      "Modo de color de caras",
+      "Mode de couleur des faces",
+      "Yüz rengi modu"
+    };
+
+    public static readonly string[] FaceColorModeTip = {
+      "0 no color, 1 object color, 2 background, 3 monochrome, 4 tint, 5 desaturate",
+      "0 без цвета, 1 цвет объекта, 2 фон, 3 монохромный, 4 оттенок, 5 обесцвечивание",
+      "0 nessun colore, 1 colore oggetto, 2 sfondo, 3 monocromatico, 4 tinta, 5 desaturazione",
+      "0 keine Farbe, 1 Objektfarbe, 2 Hintergrund, 3 monochrom, 4 Tönung, 5 entsättigen",
+      "0 无颜色，1 对象颜色，2 背景，3 单色，4 染色，5 降饱和度",
+      "0 sin color, 1 color del objeto, 2 fondo, 3 monocromo, 4 matiz, 5 desaturar",
+      "0 sans couleur, 1 couleur de l'objet, 2 arrière-plan, 3 monochrome, 4 teinte, 5 désaturation",
+      "0 renksiz, 1 nesne rengi, 2 arka plan, 3 tek renk, 4 ton, 5 doygunluğu azalt"
+    };
+
+    public static readonly string[] FaceOpacityOn = {
+      "Face opacity on",
+      "Прозрачность граней вкл.",
+      "Opacità facce attiva",
+      "Flächendeckkraft ein",
+      "面不透明度开",
+      "Opacidad de caras activada",
+      "Opacité des faces activée",
+      "Yüz opaklığı açık"
+    };
+
+    public static readonly string[] FaceSpecularOn = {
+      "Highlights on",
+      "Блики вкл.",
+      "Riflessi attivi",
+      "Glanzlichter ein",
+      "高光开",
+      "Reflejos activados",
+      "Reflets activés",
+      "Parlaklık açık"
+    };
+
+    public static readonly string[] FaceOpacity = {
+      "Face opacity",
+      "Непрозрачность граней",
+      "Opacità facce",
+      "Flächendeckkraft",
+      "面不透明度",
+      "Opacidad de caras",
+      "Opacité des faces",
+      "Yüz opaklığı"
+    };
+
+    public static readonly string[] FaceOpacityTip = {
+      "0..1",
+      "0..1",
+      "0..1",
+      "0..1",
+      "0..1",
+      "0..1",
+      "0..1",
+      "0..1"
+    };
+
+    public static readonly string[] FaceSpecular = {
+      "Highlight intensity",
+      "Интенсивность бликов",
+      "Intensità riflessi",
+      "Glanzlichtintensität",
+      "高光强度",
+      "Intensidad de reflejos",
+      "Intensité des reflets",
+      "Parlaklık yoğunluğu"
+    };
+
+    public static readonly string[] FaceSpecularTip = {
+      "0..100",
+      "0..100",
+      "0..100",
+      "0..100",
+      "0..100",
+      "0..100",
+      "0..100",
+      "0..100"
+    };
+
+    public static readonly string[] FaceMonoColor = {
+      "Monochrome color",
+      "Монохромный цвет",
+      "Colore monocromatico",
+      "Monochrome Farbe",
+      "单色",
+      "Color monocromo",
+      "Couleur monochrome",
+      "Tek renk"
+    };
+
+    public static readonly string[] FaceMonoColorTip = {
+      "Face color for monochrome and tint modes",
+      "Цвет граней для режимов монохромный и оттенок",
+      "Colore delle facce per le modalità monocromatico e tinta",
+      "Flächenfarbe für die Modi monochrom und Tönung",
+      "单色和染色模式下的面颜色",
+      "Color de caras para los modos monocromo y matiz",
+      "Couleur des faces pour les modes monochrome et teinte",
+      "Tek renk ve ton modları için yüz rengi"
+    };
+
+    public static readonly string[] EdgeModel = {
+      "Edge model",
+      "Модель ребер",
+      "Modello spigoli",
+      "Kantenmodell",
+      "边模式",
+      "Modelo de aristas",
+      "Modèle d'arêtes",
+      "Kenar modeli"
+    };
+
+    public static readonly string[] EdgeModelTip = {
+      "0 none, 1 isolines, 2 facet edges",
+      "0 нет, 1 изолинии, 2 ребра граней",
+      "0 nessuno, 1 isolinee, 2 spigoli delle facce",
+      "0 keine, 1 Isolinien, 2 Facettenkanten",
+      "0 无，1 素线，2 镶嵌面边",
+      "0 ninguno, 1 isolíneas, 2 aristas de facetas",
+      "0 aucun, 1 isolignes, 2 arêtes de facettes",
+      "0 yok, 1 izo çizgiler, 2 yüzey kenarları"
+    };
+
+    public static readonly string[] EdgeVisible = {
+      "Edges visible",
+      "Ребра видимы",
+      "Spigoli visibili",
+      "Kanten sichtbar",
+      "边可见",
+      "Aristas visibles",
+      "Arêtes visibles",
+      "Kenarlar görünür"
+    };
+
+    public static readonly string[] EdgeSilhouette = {
+      "Silhouette edges",
+      "Силуэтные ребра",
+      "Spigoli di contorno",
+      "Silhouettenkanten",
+      "轮廓边",
+      "Aristas de silueta",
+      "Arêtes de silhouette",
+      "Siluet kenarları"
+    };
+
+    public static readonly string[] EdgeObscured = {
+      "Obscured edges",
+      "Скрытые ребра",
+      "Spigoli nascosti",
+      "Verdeckte Kanten",
+      "遮挡边",
+      "Aristas ocultas",
+      "Arêtes masquées",
+      "Gizli kenarlar"
+    };
+
+    public static readonly string[] EdgeIntersection = {
+      "Intersection edges",
+      "Ребра пересечения",
+      "Spigoli di intersezione",
+      "Schnittkanten",
+      "相交边",
+      "Aristas de intersección",
+      "Arêtes d'intersection",
+      "Kesişim kenarları"
+    };
+
+    public static readonly string[] EdgeColor = {
+      "Edge color",
+      "Цвет ребер",
+      "Colore spigoli",
+      "Kantenfarbe",
+      "边颜色",
+      "Color de aristas",
+      "Couleur des arêtes",
+      "Kenar rengi"
+    };
+
+    public static readonly string[] EdgeIntersectionColor = {
+      "Intersection edge color",
+      "Цвет ребер пересечения",
+      "Colore spigoli di intersezione",
+      "Farbe der Schnittkanten",
+      "相交边颜色",
+      "Color de aristas de intersección",
+      "Couleur des arêtes d'intersection",
+      "Kesişim kenarı rengi"
+    };
+
+    public static readonly string[] EdgeObscuredColor = {
+      "Obscured edge color",
+      "Цвет скрытых ребер",
+      "Colore spigoli nascosti",
+      "Farbe der verdeckten Kanten",
+      "遮挡边颜色",
+      "Color de aristas ocultas",
+      "Couleur des arêtes masquées",
+      "Gizli kenar rengi"
+    };
+
+    public static readonly string[] EdgeSilhouetteColor = {
+      "Silhouette edge color",
+      "Цвет силуэтных ребер",
+      "Colore spigoli di contorno",
+      "Farbe der Silhouettenkanten",
+      "轮廓边颜色",
+      "Color de aristas de silueta",
+      "Couleur des arêtes de silhouette",
+      "Siluet kenarı rengi"
+    };
+
+    public static readonly string[] EdgeSilhouetteWidth = {
+      "Silhouette width",
+      "Ширина силуэта",
+      "Larghezza contorno",
+      "Silhouettenbreite",
+      "轮廓宽度",
+      "Anchura de silueta",
+      "Largeur de silhouette",
+      "Siluet genişliği"
+    };
+
+    public static readonly string[] EdgeSilhouetteWidthTip = {
+      "1..25 pixels",
+      "1..25 пикселей",
+      "1..25 pixel",
+      "1..25 Pixel",
+      "1..25 像素",
+      "1..25 píxeles",
+      "1..25 pixels",
+      "1..25 piksel"
+    };
+
+    public static readonly string[] EdgeCreaseAngle = {
+      "Crease angle",
+      "Угол сгиба",
+      "Angolo di piega",
+      "Knickwinkel",
+      "折痕角",
+      "Ángulo de pliegue",
+      "Angle de pli",
+      "Kırışık açısı"
+    };
+
+    public static readonly string[] EdgeCreaseAngleTip = {
+      "Facet edges are shown if the angle between faces is greater (0..180°)",
+      "Ребра граней показываются, если угол между гранями больше (0..180°)",
+      "Gli spigoli sono mostrati se l'angolo tra le facce è maggiore (0..180°)",
+      "Facettenkanten werden angezeigt, wenn der Winkel zwischen Flächen größer ist (0..180°)",
+      "面之间的角度大于此值时显示镶嵌面边 (0..180°)",
+      "Las aristas se muestran si el ángulo entre caras es mayor (0..180°)",
+      "Les arêtes sont affichées si l'angle entre les faces est supérieur (0..180°)",
+      "Yüzler arası açı daha büyükse yüzey kenarları gösterilir (0..180°)"
+    };
+
+    public static readonly string[] EdgeIsolines = {
+      "Isolines",
+      "Число изолиний",
+      "Isolinee",
+      "Isolinien",
+      "素线数",
+      "Isolíneas",
+      "Isolignes",
+      "İzo çizgiler"
+    };
+
+    public static readonly string[] EdgeIsolinesTip = {
+      "0..2047",
+      "0..2047",
+      "0..2047",
+      "0..2047",
+      "0..2047",
+      "0..2047",
+      "0..2047",
+      "0..2047"
+    };
+
+    public static readonly string[] EdgeHidePrecision = {
+      "Hide precision",
+      "Точность скрытия",
+      "Precisione occultamento",
+      "Verdeckungsgenauigkeit",
+      "隐藏精度",
+      "Precisión de ocultación",
+      "Précision de masquage",
+      "Gizleme hassasiyeti"
+    };
+
+    public static readonly string[] EdgeColorOn = {
+      "Edge color on",
+      "Цвет ребер вкл.",
+      "Colore spigoli attivo",
+      "Kantenfarbe ein",
+      "边颜色开",
+      "Color de aristas activado",
+      "Couleur des arêtes activée",
+      "Kenar rengi açık"
+    };
+
+    public static readonly string[] EdgeOpacityOn = {
+      "Edge opacity on",
+      "Прозрачность ребер вкл.",
+      "Opacità spigoli attiva",
+      "Kantendeckkraft ein",
+      "边不透明度开",
+      "Opacidad de aristas activada",
+      "Opacité des arêtes activée",
+      "Kenar opaklığı açık"
+    };
+
+    public static readonly string[] EdgeOpacity = {
+      "Edge opacity",
+      "Непрозрачность ребер",
+      "Opacità spigoli",
+      "Kantendeckkraft",
+      "边不透明度",
+      "Opacidad de aristas",
+      "Opacité des arêtes",
+      "Kenar opaklığı"
+    };
+
+    public static readonly string[] EdgeOpacityTip = {
+      "0..1",
+      "0..1",
+      "0..1",
+      "0..1",
+      "0..1",
+      "0..1",
+      "0..1",
+      "0..1"
+    };
+
+    public static readonly string[] EdgeWidthOn = {
+      "Edge width on",
+      "Ширина ребер вкл.",
+      "Larghezza spigoli attiva",
+      "Kantenbreite ein",
+      "边宽度开",
+      "Anchura de aristas activada",
+      "Largeur des arêtes activée",
+      "Kenar genişliği açık"
+    };
+
+    public static readonly string[] EdgeWidth = {
+      "Edge width",
+      "Ширина ребер",
+      "Larghezza spigoli",
+      "Kantenbreite",
+      "边宽度",
+      "Anchura de aristas",
+      "Largeur des arêtes",
+      "Kenar genişliği"
+    };
+
+    public static readonly string[] EdgeWidthTip = {
+      "1..25 pixels",
+      "1..25 пикселей",
+      "1..25 pixel",
+      "1..25 Pixel",
+      "1..25 像素",
+      "1..25 píxeles",
+      "1..25 pixels",
+      "1..25 piksel"
+    };
+
+    public static readonly string[] EdgeOverhangOn = {
+      "Line extensions on",
+      "Выступы линий вкл.",
+      "Estensioni linee attive",
+      "Linienverlängerung ein",
+      "直线延伸开",
+      "Extensiones de línea activadas",
+      "Prolongements des lignes activés",
+      "Çizgi uzantıları açık"
+    };
+
+    public static readonly string[] EdgeOverhang = {
+      "Line extensions",
+      "Выступы линий",
+      "Estensioni linee",
+      "Linienverlängerung",
+      "直线延伸",
+      "Extensiones de línea",
+      "Prolongements des lignes",
+      "Çizgi uzantıları"
+    };
+
+    public static readonly string[] EdgeOverhangTip = {
+      "0..100 pixels",
+      "0..100 пикселей",
+      "0..100 pixel",
+      "0..100 Pixel",
+      "0..100 像素",
+      "0..100 píxeles",
+      "0..100 pixels",
+      "0..100 piksel"
+    };
+
+    public static readonly string[] EdgeJitterOn = {
+      "Jitter on",
+      "Дрожание вкл.",
+      "Disturbo attivo",
+      "Zittern ein",
+      "抖动开",
+      "Fluctuación activada",
+      "Gigue activée",
+      "Titreme açık"
+    };
+
+    public static readonly string[] EdgeJitterAmount = {
+      "Jitter",
+      "Дрожание",
+      "Disturbo",
+      "Zittern",
+      "抖动",
+      "Fluctuación",
+      "Gigue",
+      "Titreme"
+    };
+
+    public static readonly string[] EdgeJitterAmountTip = {
+      "1 low, 2 medium, 3 high",
+      "1 слабое, 2 среднее, 3 сильное",
+      "1 basso, 2 medio, 3 alto",
+      "1 niedrig, 2 mittel, 3 hoch",
+      "1 低，2 中，3 高",
+      "1 bajo, 2 medio, 3 alto",
+      "1 faible, 2 moyen, 3 élevé",
+      "1 düşük, 2 orta, 3 yüksek"
+    };
+
+    public static readonly string[] EdgeHaloGapOn = {
+      "Halo gap on",
+      "Зазор ореола вкл.",
+      "Spazio alone attivo",
+      "Halo-Abstand ein",
+      "光晕间隔开",
+      "Separación de halo activada",
+      "Écart de halo activé",
+      "Hale boşluğu açık"
+    };
+
+    public static readonly string[] EdgeHaloGap = {
+      "Halo gap",
+      "Зазор ореола",
+      "Spazio alone",
+      "Halo-Abstand",
+      "光晕间隔",
+      "Separación de halo",
+      "Écart de halo",
+      "Hale boşluğu"
+    };
+
+    public static readonly string[] EdgeHaloGapTip = {
+      "0..100 pixels",
+      "0..100 пикселей",
+      "0..100 pixel",
+      "0..100 Pixel",
+      "0..100 像素",
+      "0..100 píxeles",
+      "0..100 pixels",
+      "0..100 piksel"
+    };
+
+    public static readonly string[] DisplayBackgrounds = {
+      "Backgrounds",
+      "Фоны",
+      "Sfondi",
+      "Hintergründe",
+      "背景",
+      "Fondos",
+      "Arrière-plans",
+      "Arka planlar"
+    };
+
+    public static readonly string[] DisplayLighting = {
+      "Lights",
+      "Источники света",
+      "Luci",
+      "Lichter",
+      "光源",
+      "Luces",
+      "Lumières",
+      "Işıklar"
+    };
+
+    public static readonly string[] DisplayMaterials = {
+      "Materials",
+      "Материалы",
+      "Materiali",
+      "Materialien",
+      "材质",
+      "Materiales",
+      "Matériaux",
+      "Malzemeler"
+    };
+
+    public static readonly string[] DisplayTextures = {
+      "Textures",
+      "Текстуры",
+      "Texture",
+      "Texturen",
+      "纹理",
+      "Texturas",
+      "Textures",
+      "Dokular"
+    };
+
+    public static readonly string[] DisplayBrightness = {
+      "Brightness",
+      "Яркость",
+      "Luminosità",
+      "Helligkeit",
+      "亮度",
+      "Brillo",
+      "Luminosité",
+      "Parlaklık"
+    };
+
+    public static readonly string[] DisplayBrightnessTip = {
+      "-10..10",
+      "-10..10",
+      "-10..10",
+      "-10..10",
+      "-10..10",
+      "-10..10",
+      "-10..10",
+      "-10..10"
+    };
+
+    public static readonly string[] DisplayShadowType = {
+      "Shadows",
+      "Тени",
+      "Ombre",
+      "Schatten",
+      "阴影",
+      "Sombras",
+      "Ombres",
+      "Gölgeler"
+    };
+
+    public static readonly string[] DisplayShadowTypeTip = {
+      "0 none, 1 ground shadow, 2 full, 3 full and ground",
+      "0 нет, 1 на плоскость земли, 2 полные, 3 полные и на землю",
+      "0 nessuna, 1 a terra, 2 complete, 3 complete e a terra",
+      "0 keine, 1 Bodenschatten, 2 vollständig, 3 vollständig und Boden",
+      "0 无，1 地面阴影，2 全阴影，3 全阴影和地面",
+      "0 ninguna, 1 en el suelo, 2 completas, 3 completas y en el suelo",
+      "0 aucune, 1 au sol, 2 complètes, 3 complètes et au sol",
+      "0 yok, 1 zemin gölgesi, 2 tam, 3 tam ve zemin"
+    };
+
+    public static readonly string[] IsScaledToFit = {
+      "Scale to fit",
+      "Масштабировать по размеру",
+      "Scala per adattare",
+      "Zum Anpassen skalieren",
+      "按比例缩放以适合",
+      "Escalar para ajustar",
+      "Mettre à l'échelle pour ajuster",
+      "Sığdırmak için ölçekle"
+    };
+
+    public static readonly string[] IsScaledToFitTip = {
+      "The pattern is scaled so that the line ends with a full dash",
+      "Шаблон масштабируется, чтобы линия заканчивалась полным штрихом",
+      "Il motivo viene scalato perché la linea termini con un tratto intero",
+      "Das Muster wird skaliert, damit die Linie mit einem vollen Strich endet",
+      "缩放图案使直线以完整的划线结束",
+      "El patrón se escala para que la línea termine con un trazo completo",
+      "Le motif est mis à l'échelle pour que la ligne se termine par un tiret complet",
+      "Desen, çizgi tam bir tireyle bitecek şekilde ölçeklenir"
+    };
+
+    public static readonly string[] PatternLength = {
+      "Pattern length",
+      "Длина шаблона",
+      "Lunghezza motivo",
+      "Musterlänge",
+      "图案长度",
+      "Longitud del patrón",
+      "Longueur du motif",
+      "Desen uzunluğu"
+    };
+
+    public static readonly string[] NumDashes = {
+      "Dash count",
+      "Число штрихов",
+      "Numero di tratti",
+      "Anzahl der Striche",
+      "划线数",
+      "Número de trazos",
+      "Nombre de tirets",
+      "Tire sayısı"
+    };
+
+    public static readonly string[] NumDashesTip = {
+      "Number of pattern elements. 0 for a continuous line",
+      "Число элементов шаблона. 0 для сплошной линии",
+      "Numero di elementi del motivo. 0 per linea continua",
+      "Anzahl der Musterelemente. 0 für eine durchgehende Linie",
+      "图案元素数。连续线为 0",
+      "Número de elementos del patrón. 0 para línea continua",
+      "Nombre d'éléments du motif. 0 pour une ligne continue",
+      "Desen öğesi sayısı. Sürekli çizgi için 0"
+    };
+
+    public static readonly string[] PaperUnits = {
+      "Paper units",
+      "Единицы листа",
+      "Unità carta",
+      "Papiereinheiten",
+      "图纸单位",
+      "Unidades de papel",
+      "Unités papier",
+      "Kağıt birimleri"
+    };
+
+    public static readonly string[] DrawingUnits = {
+      "Drawing units",
+      "Единицы чертежа",
+      "Unità disegno",
+      "Zeichnungseinheiten",
+      "图形单位",
+      "Unidades de dibujo",
+      "Unités de dessin",
+      "Çizim birimleri"
+    };
+
+    public static readonly string[] IsTemporaryScale = {
+      "Temporary scale",
+      "Временный масштаб",
+      "Scala temporanea",
+      "Temporärer Maßstab",
+      "临时比例",
+      "Escala temporal",
+      "Échelle temporaire",
+      "Geçici ölçek"
+    };
+
+    public static readonly string[] IsTemporaryScaleTip = {
+      "Scale added by an external reference",
+      "Масштаб, добавленный внешней ссылкой",
+      "Scala aggiunta da un riferimento esterno",
+      "Von einer externen Referenz hinzugefügter Maßstab",
+      "由外部参照添加的比例",
+      "Escala añadida por una referencia externa",
+      "Échelle ajoutée par une référence externe",
+      "Dış başvuru tarafından eklenen ölçek"
+    };
+
+    public static readonly string[] IdentifierStyleId = {
+      "Identifier text style",
+      "Текстовый стиль обозначения",
+      "Stile testo identificatore",
+      "Textstil der Kennung",
+      "标识符文字样式",
+      "Estilo de texto del identificador",
+      "Style de texte de l'identifiant",
+      "Tanımlayıcı metin stili"
+    };
+
+    public static readonly string[] IdentifierColor = {
+      "Identifier color",
+      "Цвет обозначения",
+      "Colore identificatore",
+      "Farbe der Kennung",
+      "标识符颜色",
+      "Color del identificador",
+      "Couleur de l'identifiant",
+      "Tanımlayıcı rengi"
+    };
+
+    public static readonly string[] IdentifierHeight = {
+      "Identifier height",
+      "Высота обозначения",
+      "Altezza identificatore",
+      "Höhe der Kennung",
+      "标识符高度",
+      "Altura del identificador",
+      "Hauteur de l'identifiant",
+      "Tanımlayıcı yüksekliği"
+    };
+
+    public static readonly string[] IdentifierExcludeCharacters = {
+      "Excluded characters",
+      "Исключаемые символы",
+      "Caratteri esclusi",
+      "Ausgeschlossene Zeichen",
+      "排除的字符",
+      "Caracteres excluidos",
+      "Caractères exclus",
+      "Hariç tutulan karakterler"
+    };
+
+    public static readonly string[] IdentifierExcludeCharactersTip = {
+      "Letters not used for identifiers, separated by commas, e.g. I, O, Q",
+      "Буквы, не используемые в обозначениях, через запятую, например I, O, Q",
+      "Lettere non usate negli identificatori, separate da virgole, ad es. I, O, Q",
+      "Nicht für Kennungen verwendete Buchstaben, durch Kommas getrennt, z. B. I, O, Q",
+      "标识符中不使用的字母，用逗号分隔，例如 I, O, Q",
+      "Letras no usadas en identificadores, separadas por comas, p. ej. I, O, Q",
+      "Lettres non utilisées dans les identifiants, séparées par des virgules, par ex. I, O, Q",
+      "Tanımlayıcılarda kullanılmayan harfler, virgülle ayrılmış, örn. I, O, Q"
+    };
+
+    public static readonly string[] IsContinuousLabeling = {
+      "Continuous labeling",
+      "Сквозная нумерация",
+      "Etichettatura continua",
+      "Fortlaufende Beschriftung",
+      "连续标注",
+      "Etiquetado continuo",
+      "Étiquetage continu",
+      "Sürekli etiketleme"
+    };
+
+    public static readonly string[] IsContinuousLabelingTip = {
+      "Identifiers continue the sequence of other views",
+      "Обозначения продолжают последовательность других видов",
+      "Gli identificatori continuano la sequenza delle altre viste",
+      "Kennungen setzen die Folge anderer Ansichten fort",
+      "标识符接续其他视图的序列",
+      "Los identificadores continúan la secuencia de otras vistas",
+      "Les identifiants continuent la séquence des autres vues",
+      "Tanımlayıcılar diğer görünümlerin sırasını sürdürür"
+    };
+
+    public static readonly string[] IdentifierPosition = {
+      "Identifier position",
+      "Положение обозначения",
+      "Posizione identificatore",
+      "Position der Kennung",
+      "标识符位置",
+      "Posición del identificador",
+      "Position de l'identifiant",
+      "Tanımlayıcı konumu"
+    };
+
+    public static readonly string[] IdentifierOffset = {
+      "Identifier offset",
+      "Отступ обозначения",
+      "Offset identificatore",
+      "Abstand der Kennung",
+      "标识符偏移",
+      "Desfase del identificador",
+      "Décalage de l'identifiant",
+      "Tanımlayıcı ofseti"
+    };
+
+    public static readonly string[] IdentifierPlacement = {
+      "Identifier placement",
+      "Размещение обозначения",
+      "Posizionamento identificatore",
+      "Platzierung der Kennung",
+      "标识符放置",
+      "Colocación del identificador",
+      "Placement de l'identifiant",
+      "Tanımlayıcı yerleşimi"
+    };
+
+    public static readonly string[] ShowAllBendIndentifiers = {
+      "Identifiers at all bends",
+      "Обозначения на всех изломах",
+      "Identificatori su tutte le pieghe",
+      "Kennungen an allen Knicken",
+      "所有折弯处显示标识符",
+      "Identificadores en todos los quiebres",
+      "Identifiants à tous les coudes",
+      "Tüm kırılmalarda tanımlayıcılar"
+    };
+
+    public static readonly string[] ShowArrowheads = {
+      "Show arrowheads",
+      "Показывать стрелки",
+      "Mostra frecce",
+      "Pfeilspitzen anzeigen",
+      "显示箭头",
+      "Mostrar flechas",
+      "Afficher les flèches",
+      "Ok uçlarını göster"
+    };
+
+    public static readonly string[] ArrowStartSymbolId = {
+      "Start arrowhead",
+      "Начальная стрелка",
+      "Freccia iniziale",
+      "Startpfeil",
+      "起点箭头",
+      "Flecha inicial",
+      "Flèche de début",
+      "Başlangıç oku"
+    };
+
+    public static readonly string[] ArrowStartSymbolIdTip = {
+      "Arrowhead block name. Empty is closed filled",
+      "Имя блока стрелки. Пусто - закрашенная замкнутая",
+      "Nome del blocco freccia. Vuoto = chiusa piena",
+      "Name des Pfeilblocks. Leer = geschlossen gefüllt",
+      "箭头块名称。空为实心闭合",
+      "Nombre del bloque de flecha. Vacío = cerrada rellena",
+      "Nom du bloc de flèche. Vide = pleine fermée",
+      "Ok bloğu adı. Boş = kapalı dolu"
+    };
+
+    public static readonly string[] ArrowEndSymbolId = {
+      "End arrowhead",
+      "Конечная стрелка",
+      "Freccia finale",
+      "Endpfeil",
+      "端点箭头",
+      "Flecha final",
+      "Flèche de fin",
+      "Bitiş oku"
+    };
+
+    public static readonly string[] ArrowEndSymbolIdTip = {
+      "Arrowhead block name. Empty is closed filled",
+      "Имя блока стрелки. Пусто - закрашенная замкнутая",
+      "Nome del blocco freccia. Vuoto = chiusa piena",
+      "Name des Pfeilblocks. Leer = geschlossen gefüllt",
+      "箭头块名称。空为实心闭合",
+      "Nombre del bloque de flecha. Vacío = cerrada rellena",
+      "Nom du bloc de flèche. Vide = pleine fermée",
+      "Ok bloğu adı. Boş = kapalı dolu"
+    };
+
+    public static readonly string[] ArrowSymbolColor = {
+      "Arrowhead color",
+      "Цвет стрелок",
+      "Colore frecce",
+      "Pfeilfarbe",
+      "箭头颜色",
+      "Color de flechas",
+      "Couleur des flèches",
+      "Ok rengi"
+    };
+
+    public static readonly string[] ArrowSymbolSize = {
+      "Arrowhead size",
+      "Размер стрелок",
+      "Dimensione frecce",
+      "Pfeilgröße",
+      "箭头大小",
+      "Tamaño de flechas",
+      "Taille des flèches",
+      "Ok boyutu"
+    };
+
+    public static readonly string[] ArrowSymbolExtensionLength = {
+      "Arrow extension length",
+      "Длина хвоста стрелки",
+      "Lunghezza estensione freccia",
+      "Länge der Pfeilverlängerung",
+      "箭头延伸长度",
+      "Longitud de extensión de flecha",
+      "Longueur du prolongement de flèche",
+      "Ok uzantı uzunluğu"
+    };
+
+    public static readonly string[] ArrowPosition = {
+      "Arrow direction",
+      "Направление стрелок",
+      "Direzione frecce",
+      "Pfeilrichtung",
+      "箭头方向",
+      "Dirección de flechas",
+      "Direction des flèches",
+      "Ok yönü"
+    };
+
+    public static readonly string[] PlaneLineColor = {
+      "Plane line color",
+      "Линия сечения: цвет",
+      "Linea piano: colore",
+      "Ebenenlinie: Farbe",
+      "平面线颜色",
+      "Línea de plano: color",
+      "Ligne de plan : couleur",
+      "Düzlem çizgisi: renk"
+    };
+
+    public static readonly string[] PlaneLineTypeId = {
+      "Plane line linetype",
+      "Линия сечения: тип линий",
+      "Linea piano: tipo di linea",
+      "Ebenenlinie: Linientyp",
+      "平面线线型",
+      "Línea de plano: tipo de línea",
+      "Ligne de plan : type de ligne",
+      "Düzlem çizgisi: çizgi tipi"
+    };
+
+    public static readonly string[] PlaneLineWeight = {
+      "Plane line lineweight",
+      "Линия сечения: вес линий",
+      "Linea piano: spessore",
+      "Ebenenlinie: Linienstärke",
+      "平面线线宽",
+      "Línea de plano: grosor de línea",
+      "Ligne de plan : épaisseur",
+      "Düzlem çizgisi: çizgi kalınlığı"
+    };
+
+    public static readonly string[] ShowAllPlaneLines = {
+      "Show all plane lines",
+      "Показывать всю линию сечения",
+      "Mostra tutte le linee piano",
+      "Alle Ebenenlinien anzeigen",
+      "显示所有平面线",
+      "Mostrar todas las líneas de plano",
+      "Afficher toutes les lignes de plan",
+      "Tüm düzlem çizgilerini göster"
+    };
+
+    public static readonly string[] ShowEndAndBendLines = {
+      "Show end and bend lines",
+      "Показывать концевые линии и изломы",
+      "Mostra linee finali e di piega",
+      "End- und Knicklinien anzeigen",
+      "显示端点线和折弯线",
+      "Mostrar líneas finales y de quiebre",
+      "Afficher les lignes d'extrémité et de coude",
+      "Uç ve kırılma çizgilerini göster"
+    };
+
+    public static readonly string[] BendLineColor = {
+      "Bend line color",
+      "Линия излома: цвет",
+      "Linea di piega: colore",
+      "Knicklinie: Farbe",
+      "折弯线颜色",
+      "Línea de quiebre: color",
+      "Ligne de coude : couleur",
+      "Kırılma çizgisi: renk"
+    };
+
+    public static readonly string[] BendLineTypeId = {
+      "Bend line linetype",
+      "Линия излома: тип линий",
+      "Linea di piega: tipo di linea",
+      "Knicklinie: Linientyp",
+      "折弯线线型",
+      "Línea de quiebre: tipo de línea",
+      "Ligne de coude : type de ligne",
+      "Kırılma çizgisi: çizgi tipi"
+    };
+
+    public static readonly string[] BendLineWeight = {
+      "Bend line lineweight",
+      "Линия излома: вес линий",
+      "Linea di piega: spessore",
+      "Knicklinie: Linienstärke",
+      "折弯线线宽",
+      "Línea de quiebre: grosor de línea",
+      "Ligne de coude : épaisseur",
+      "Kırılma çizgisi: çizgi kalınlığı"
+    };
+
+    public static readonly string[] BendLineLength = {
+      "Bend line length",
+      "Длина линии излома",
+      "Lunghezza linea di piega",
+      "Länge der Knicklinie",
+      "折弯线长度",
+      "Longitud de línea de quiebre",
+      "Longueur de ligne de coude",
+      "Kırılma çizgisi uzunluğu"
+    };
+
+    public static readonly string[] EndLineLength = {
+      "End line length",
+      "Длина концевой линии",
+      "Lunghezza linea finale",
+      "Länge der Endlinie",
+      "端点线长度",
+      "Longitud de línea final",
+      "Longueur de ligne d'extrémité",
+      "Uç çizgisi uzunluğu"
+    };
+
+    public static readonly string[] EndLineOvershoot = {
+      "End line overshoot",
+      "Выступ концевой линии",
+      "Sporgenza linea finale",
+      "Überstand der Endlinie",
+      "端点线超出量",
+      "Prolongación de línea final",
+      "Dépassement de ligne d'extrémité",
+      "Uç çizgisi taşması"
+    };
+
+    public static readonly string[] BoundaryLineColor = {
+      "Boundary color",
+      "Граница: цвет",
+      "Contorno: colore",
+      "Begrenzung: Farbe",
+      "边界颜色",
+      "Contorno: color",
+      "Contour : couleur",
+      "Sınır: renk"
+    };
+
+    public static readonly string[] BoundaryLineTypeId = {
+      "Boundary linetype",
+      "Граница: тип линий",
+      "Contorno: tipo di linea",
+      "Begrenzung: Linientyp",
+      "边界线型",
+      "Contorno: tipo de línea",
+      "Contour : type de ligne",
+      "Sınır: çizgi tipi"
+    };
+
+    public static readonly string[] BoundaryLineWeight = {
+      "Boundary lineweight",
+      "Граница: вес линий",
+      "Contorno: spessore",
+      "Begrenzung: Linienstärke",
+      "边界线宽",
+      "Contorno: grosor de línea",
+      "Contour : épaisseur",
+      "Sınır: çizgi kalınlığı"
+    };
+
+    public static readonly string[] ConnectionLineColor = {
+      "Connection line color",
+      "Линия связи: цвет",
+      "Linea di connessione: colore",
+      "Verbindungslinie: Farbe",
+      "连接线颜色",
+      "Línea de conexión: color",
+      "Ligne de connexion : couleur",
+      "Bağlantı çizgisi: renk"
+    };
+
+    public static readonly string[] ConnectionLineTypeId = {
+      "Connection line linetype",
+      "Линия связи: тип линий",
+      "Linea di connessione: tipo di linea",
+      "Verbindungslinie: Linientyp",
+      "连接线线型",
+      "Línea de conexión: tipo de línea",
+      "Ligne de connexion : type de ligne",
+      "Bağlantı çizgisi: çizgi tipi"
+    };
+
+    public static readonly string[] ConnectionLineWeight = {
+      "Connection line lineweight",
+      "Линия связи: вес линий",
+      "Linea di connessione: spessore",
+      "Verbindungslinie: Linienstärke",
+      "连接线线宽",
+      "Línea de conexión: grosor de línea",
+      "Ligne de connexion : épaisseur",
+      "Bağlantı çizgisi: çizgi kalınlığı"
+    };
+
+    public static readonly string[] ModelEdge = {
+      "Model edge",
+      "Кромка модели",
+      "Bordo modello",
+      "Modellkante",
+      "模型边",
+      "Borde del modelo",
+      "Bord du modèle",
+      "Model kenarı"
+    };
+
+    public static readonly string[] ModelEdgeTip = {
+      "Detail view boundary: smooth, smooth with border, smooth with connection line or jagged",
+      "Граница выносного вида: гладкая, гладкая с рамкой, гладкая с линией связи или рваная",
+      "Contorno della vista di dettaglio: uniforme, con bordo, con linea di connessione o frastagliato",
+      "Begrenzung der Detailansicht: glatt, glatt mit Rahmen, glatt mit Verbindungslinie oder gezackt",
+      "局部视图边界：平滑、带边框平滑、带连接线平滑或锯齿状",
+      "Contorno de la vista de detalle: suave, suave con borde, suave con línea de conexión o dentado",
+      "Contour de la vue de détail : lisse, lisse avec bordure, lisse avec ligne de connexion ou dentelé",
+      "Ayrıntı görünümü sınırı: düzgün, çerçeveli, bağlantı çizgili veya tırtıklı"
+    };
+
+    public static readonly string[] BorderLineColor = {
+      "Border color",
+      "Рамка: цвет",
+      "Bordo: colore",
+      "Rahmen: Farbe",
+      "边框颜色",
+      "Borde: color",
+      "Bordure : couleur",
+      "Çerçeve: renk"
+    };
+
+    public static readonly string[] BorderLineTypeId = {
+      "Border linetype",
+      "Рамка: тип линий",
+      "Bordo: tipo di linea",
+      "Rahmen: Linientyp",
+      "边框线型",
+      "Borde: tipo de línea",
+      "Bordure : type de ligne",
+      "Çerçeve: çizgi tipi"
+    };
+
+    public static readonly string[] BorderLineWeight = {
+      "Border lineweight",
+      "Рамка: вес линий",
+      "Bordo: spessore",
+      "Rahmen: Linienstärke",
+      "边框线宽",
+      "Borde: grosor de línea",
+      "Bordure : épaisseur",
+      "Çerçeve: çizgi kalınlığı"
+    };
+
+    public static readonly string[] ShowViewLabel = {
+      "Show view label",
+      "Показывать метку вида",
+      "Mostra etichetta vista",
+      "Ansichtsbeschriftung anzeigen",
+      "显示视图标签",
+      "Mostrar etiqueta de vista",
+      "Afficher l'étiquette de vue",
+      "Görünüm etiketini göster"
+    };
+
+    public static readonly string[] ViewLabelTextStyleId = {
+      "Label text style",
+      "Текстовый стиль метки",
+      "Stile testo etichetta",
+      "Textstil der Beschriftung",
+      "标签文字样式",
+      "Estilo de texto de etiqueta",
+      "Style de texte de l'étiquette",
+      "Etiket metin stili"
+    };
+
+    public static readonly string[] ViewLabelTextColor = {
+      "Label text color",
+      "Цвет текста метки",
+      "Colore testo etichetta",
+      "Textfarbe der Beschriftung",
+      "标签文字颜色",
+      "Color de texto de etiqueta",
+      "Couleur du texte de l'étiquette",
+      "Etiket metin rengi"
+    };
+
+    public static readonly string[] ViewLabelTextHeight = {
+      "Label text height",
+      "Высота текста метки",
+      "Altezza testo etichetta",
+      "Texthöhe der Beschriftung",
+      "标签文字高度",
+      "Altura de texto de etiqueta",
+      "Hauteur du texte de l'étiquette",
+      "Etiket metin yüksekliği"
+    };
+
+    public static readonly string[] ViewLabelOffset = {
+      "Label offset",
+      "Отступ метки",
+      "Offset etichetta",
+      "Abstand der Beschriftung",
+      "标签偏移",
+      "Desfase de etiqueta",
+      "Décalage de l'étiquette",
+      "Etiket ofseti"
+    };
+
+    public static readonly string[] ViewLabelOffsetTip = {
+      "Distance from the view to the label",
+      "Расстояние от вида до метки",
+      "Distanza dalla vista all'etichetta",
+      "Abstand von der Ansicht zur Beschriftung",
+      "视图到标签的距离",
+      "Distancia de la vista a la etiqueta",
+      "Distance de la vue à l'étiquette",
+      "Görünümden etikete uzaklık"
+    };
+
+    public static readonly string[] ViewLabelAttachment = {
+      "Label attachment",
+      "Положение метки",
+      "Posizione etichetta",
+      "Position der Beschriftung",
+      "标签附着",
+      "Enlace de etiqueta",
+      "Attache de l'étiquette",
+      "Etiket ekleme"
+    };
+
+    public static readonly string[] ViewLabelAttachmentTip = {
+      "Above or below the view",
+      "Над или под видом",
+      "Sopra o sotto la vista",
+      "Über oder unter der Ansicht",
+      "在视图上方或下方",
+      "Encima o debajo de la vista",
+      "Au-dessus ou au-dessous de la vue",
+      "Görünümün üstünde veya altında"
+    };
+
+    public static readonly string[] ViewLabelAlignment = {
+      "Label alignment",
+      "Выравнивание метки",
+      "Allineamento etichetta",
+      "Ausrichtung der Beschriftung",
+      "标签对齐",
+      "Alineación de etiqueta",
+      "Alignement de l'étiquette",
+      "Etiket hizalama"
+    };
+
+    public static readonly string[] ViewLabelPattern = {
+      "Label pattern",
+      "Шаблон метки",
+      "Modello etichetta",
+      "Beschriftungsmuster",
+      "标签模式",
+      "Patrón de etiqueta",
+      "Modèle d'étiquette",
+      "Etiket deseni"
+    };
+
+    public static readonly string[] ViewLabelPatternTip = {
+      "Label text with fields, e.g. identifier and scale",
+      "Текст метки с полями, например обозначение и масштаб",
+      "Testo dell'etichetta con campi, ad es. identificatore e scala",
+      "Beschriftungstext mit Feldern, z. B. Kennung und Maßstab",
+      "带字段的标签文字，例如标识符和比例",
+      "Texto de etiqueta con campos, p. ej. identificador y escala",
+      "Texte de l'étiquette avec champs, par ex. identifiant et échelle",
+      "Alanlı etiket metni, örn. tanımlayıcı ve ölçek"
+    };
+
+    public static readonly string[] ShowHatching = {
+      "Show hatching",
+      "Показывать штриховку",
+      "Mostra tratteggio",
+      "Schraffur anzeigen",
+      "显示填充",
+      "Mostrar sombreado",
+      "Afficher les hachures",
+      "Taramayı göster"
+    };
+
+    public static readonly string[] HatchPattern = {
+      "Hatch pattern",
+      "Образец штриховки",
+      "Modello tratteggio",
+      "Schraffurmuster",
+      "填充图案",
+      "Patrón de sombreado",
+      "Motif de hachures",
+      "Tarama deseni"
+    };
+
+    public static readonly string[] HatchColor = {
+      "Hatch color",
+      "Цвет штриховки",
+      "Colore tratteggio",
+      "Schraffurfarbe",
+      "填充颜色",
+      "Color de sombreado",
+      "Couleur des hachures",
+      "Tarama rengi"
+    };
+
+    public static readonly string[] HatchBackgroundColor = {
+      "Hatch background",
+      "Фон штриховки",
+      "Sfondo tratteggio",
+      "Schraffurhintergrund",
+      "填充背景",
+      "Fondo de sombreado",
+      "Arrière-plan des hachures",
+      "Tarama arka planı"
+    };
+
+    public static readonly string[] HatchScale = {
+      "Hatch scale",
+      "Масштаб штриховки",
+      "Scala tratteggio",
+      "Schraffurmaßstab",
+      "填充比例",
+      "Escala de sombreado",
+      "Échelle des hachures",
+      "Tarama ölçeği"
+    };
+
+    public static readonly string[] HatchAngles = {
+      "Hatch angles",
+      "Углы штриховки",
+      "Angoli tratteggio",
+      "Schraffurwinkel",
+      "填充角度",
+      "Ángulos de sombreado",
+      "Angles des hachures",
+      "Tarama açıları"
+    };
+
+    public static readonly string[] HatchAnglesTip = {
+      "Angles in degrees separated by ';'. Used in turn for adjacent sections",
+      "Углы в градусах через ';'. Применяются по очереди для соседних сечений",
+      "Angoli in gradi separati da ';'. Usati a turno per sezioni adiacenti",
+      "Winkel in Grad, durch ';' getrennt. Abwechselnd für benachbarte Schnitte verwendet",
+      "以度为单位的角度，用';'分隔。依次用于相邻截面",
+      "Ángulos en grados separados por ';'. Se usan por turnos en secciones adyacentes",
+      "Angles en degrés séparés par ';'. Utilisés à tour de rôle pour les coupes adjacentes",
+      "';' ile ayrılmış derece cinsinden açılar. Bitişik kesitler için sırayla kullanılır"
+    };
+
+    public static readonly string[] HatchTransparency = {
+      "Hatch transparency",
+      "Прозрачность штриховки",
+      "Trasparenza tratteggio",
+      "Schraffurtransparenz",
+      "填充透明度",
+      "Transparencia de sombreado",
+      "Transparence des hachures",
+      "Tarama saydamlığı"
+    };
+
+    public static readonly string[] StyleAnnotativeTip = {
+      "Objects of this style are annotative: their size depends on the annotation scale",
+      "Объекты этого стиля аннотативные: их размер зависит от масштаба аннотаций",
+      "Gli oggetti di questo stile sono annotativi: la loro dimensione dipende dalla scala di annotazione",
+      "Objekte dieses Stils sind beschriftungsabhängig: ihre Größe hängt vom Beschriftungsmaßstab ab",
+      "此样式的对象为注释性对象：其大小取决于注释比例",
+      "Los objetos de este estilo son anotativos: su tamaño depende de la escala de anotación",
+      "Les objets de ce style sont annotatifs : leur taille dépend de l'échelle d'annotation",
+      "Bu stildeki nesneler açıklayıcıdır: boyutları açıklama ölçeğine bağlıdır"
+    };
+
+    public static readonly string[] MLeaderScaleTip = {
+      "Overall scale of the multileader. Not used for annotative styles",
+      "Общий масштаб мультивыноски. Не используется для аннотативных стилей",
+      "Scala globale della multidirettrice. Non usata per gli stili annotativi",
+      "Gesamtmaßstab der Multiführungslinie. Nicht für beschriftungsabhängige Stile verwendet",
+      "多重引线的全局比例。不用于注释性样式",
+      "Escala global de la directriz múltiple. No se usa en estilos anotativos",
+      "Échelle globale de la ligne de repère multiple. Non utilisée pour les styles annotatifs",
+      "Çoklu kılavuzun genel ölçeği. Açıklayıcı stiller için kullanılmaz"
+    };
+
+    public static readonly string[] AnnoScaleTip = {
+      "Annotation scale ratio: paper units / drawing units",
+      "Масштаб аннотаций: единицы листа / единицы чертежа",
+      "Rapporto della scala di annotazione: unità carta / unità disegno",
+      "Beschriftungsmaßstab: Papiereinheiten / Zeichnungseinheiten",
+      "注释比例：图纸单位 / 图形单位",
+      "Relación de escala de anotación: unidades de papel / unidades de dibujo",
+      "Rapport de l'échelle d'annotation : unités papier / unités de dessin",
+      "Açıklama ölçeği oranı: kağıt birimleri / çizim birimleri"
+    };
+
+    public static readonly string[] LinetypeCommentsTip = {
+      "Linetype description, usually an ASCII picture of the pattern",
+      "Описание типа линий, обычно ASCII-изображение шаблона",
+      "Descrizione del tipo di linea, di solito un'immagine ASCII del motivo",
+      "Beschreibung des Linientyps, meist ein ASCII-Bild des Musters",
+      "线型说明，通常是图案的 ASCII 图示",
+      "Descripción del tipo de línea, normalmente una imagen ASCII del patrón",
+      "Description du type de ligne, généralement une image ASCII du motif",
+      "Çizgi tipi açıklaması, genellikle desenin ASCII resmi"
+    };
+
+    //=========== Свойства объектов (Hatch, Dimension, Leader, Table, Layout, Viewport, ViewBorder, Wipeout) ===========
+
+    public static readonly string[] Hatch = {
+      "Hatch",
+      "Штриховка",
+      "Tratteggio",
+      "Schraffur",
+      "图案填充",
+      "Sombreado",
+      "Hachure",
+      "Tarama"
+    };
+
+    public static readonly string[] Wipeout = {
+      "Wipeout",
+      "Маскировка",
+      "Copertura",
+      "Abdeckung",
+      "区域覆盖",
+      "Cobertura",
+      "Nettoyage",
+      "Silme"
+    };
+
+    public static readonly string[] ViewBorder = {
+      "Drawing view",
+      "Вид чертежа",
+      "Vista del disegno",
+      "Zeichnungsansicht",
+      "工程视图",
+      "Vista de dibujo",
+      "Vue de dessin",
+      "Çizim görünüşü"
+    };
+
+    public static readonly string[] ViewBorderTip = {
+      "Model documentation drawing view (VIEWBASE)",
+      "Вид чертежа, созданный по модели (ВИДБАЗ)",
+      "Vista del disegno della documentazione del modello (VISTABASE)",
+      "Zeichnungsansicht der Modelldokumentation (ANSICHTBASIS)",
+      "模型文档工程视图 (VIEWBASE)",
+      "Vista de dibujo de documentación de modelo (VISTABASE)",
+      "Vue de dessin de la documentation de modèle (VUEBASE)",
+      "Model dokümantasyonu çizim görünüşü (VIEWBASE)"
+    };
+
+    public static readonly string[] LegacyLeader = {
+      "Leader (legacy)",
+      "Выноска (старая)",
+      "Direttrice (precedente)",
+      "Führung (alt)",
+      "引线 (旧版)",
+      "Directriz (antigua)",
+      "Ligne de repère (ancienne)",
+      "Kılavuz (eski)"
+    };
+
+    public static readonly string[] LegacyLeaderTip = {
+      "Leader created with LEADER or QLEADER (not a multileader)",
+      "Выноска, созданная командой ВЫНОСКА или БВЫНОСКА (не мультивыноска)",
+      "Direttrice creata con DIRETTRICE o DIRETTRICEV (non multidirettrice)",
+      "Mit FÜHRUNG oder SFÜHRUNG erstellte Führung (keine Multiführung)",
+      "用 LEADER 或 QLEADER 创建的引线（非多重引线）",
+      "Directriz creada con DIRECTRIZ o DIRECTRIZR (no multidirectriz)",
+      "Ligne de repère créée par LIGNEREP ou QLEADER (pas une ligne de repère multiple)",
+      "LEADER veya QLEADER ile oluşturulan kılavuz (çoklu kılavuz değil)"
+    };
+
+    public static readonly string[] HatchObjectType = {
+      "Hatch object type",
+      "Тип объекта штриховки",
+      "Tipo oggetto tratteggio",
+      "Schraffurobjekttyp",
+      "填充对象类型",
+      "Tipo de objeto de sombreado",
+      "Type d'objet hachure",
+      "Tarama nesne tipi"
+    };
+
+    public static readonly string[] HatchObjectTypeTip = {
+      "Hatch pattern or gradient fill",
+      "Образец штриховки или градиентная заливка",
+      "Modello di tratteggio o riempimento sfumato",
+      "Schraffurmuster oder Verlaufsfüllung",
+      "图案填充或渐变色填充",
+      "Patrón de sombreado o relleno degradado",
+      "Motif de hachures ou remplissage dégradé",
+      "Tarama deseni veya gradyan dolgu"
+    };
+
+    public static readonly string[] PatternType = {
+      "Pattern type",
+      "Тип образца",
+      "Tipo di modello",
+      "Mustertyp",
+      "图案类型",
+      "Tipo de patrón",
+      "Type de motif",
+      "Desen tipi"
+    };
+
+    public static readonly string[] PatternTypeTip = {
+      "Predefined, user defined or custom pattern",
+      "Стандартный, из линий (пользовательский) или другой образец",
+      "Modello predefinito, definito dall'utente o personalizzato",
+      "Vordefiniertes, benutzerdefiniertes oder angepasstes Muster",
+      "预定义、用户定义或自定义图案",
+      "Patrón predefinido, definido por el usuario o personalizado",
+      "Motif prédéfini, défini par l'utilisateur ou personnalisé",
+      "Önceden tanımlı, kullanıcı tanımlı veya özel desen"
+    };
+
+    public static readonly string[] PatternName = {
+      "Pattern name",
+      "Имя образца",
+      "Nome modello",
+      "Mustername",
+      "图案名",
+      "Nombre de patrón",
+      "Nom du motif",
+      "Desen adı"
+    };
+
+    public static readonly string[] PatternNameTip = {
+      "Name of the hatch pattern from the PAT file",
+      "Имя образца штриховки из PAT-файла",
+      "Nome del modello di tratteggio dal file PAT",
+      "Name des Schraffurmusters aus der PAT-Datei",
+      "PAT 文件中的填充图案名称",
+      "Nombre del patrón de sombreado del archivo PAT",
+      "Nom du motif de hachures du fichier PAT",
+      "PAT dosyasındaki tarama deseni adı"
+    };
+
+    public static readonly string[] IsHatch = {
+      "Is pattern",
+      "Образец штриховки",
+      "È un modello",
+      "Ist Muster",
+      "是图案",
+      "Es patrón",
+      "Est un motif",
+      "Desen mi"
+    };
+
+    public static readonly string[] IsHatchTip = {
+      "Object is a pattern hatch (not a gradient)",
+      "Объект - штриховка образцом (не градиент)",
+      "L'oggetto è un tratteggio a modello (non sfumato)",
+      "Objekt ist eine Musterschraffur (kein Verlauf)",
+      "对象是图案填充（非渐变）",
+      "El objeto es un sombreado de patrón (no degradado)",
+      "L'objet est une hachure à motif (pas un dégradé)",
+      "Nesne desen taramasıdır (gradyan değil)"
+    };
+
+    public static readonly string[] IsGradient = {
+      "Is gradient",
+      "Градиент",
+      "È sfumato",
+      "Ist Verlauf",
+      "是渐变",
+      "Es degradado",
+      "Est un dégradé",
+      "Gradyan mı"
+    };
+
+    public static readonly string[] IsGradientTip = {
+      "Object is a gradient fill",
+      "Объект - градиентная заливка",
+      "L'oggetto è un riempimento sfumato",
+      "Objekt ist eine Verlaufsfüllung",
+      "对象是渐变色填充",
+      "El objeto es un relleno degradado",
+      "L'objet est un remplissage dégradé",
+      "Nesne gradyan dolgudur"
+    };
+
+    public static readonly string[] IsSolidFill = {
+      "Is solid fill",
+      "Сплошная заливка",
+      "È riempimento solido",
+      "Ist Volltonfüllung",
+      "是实体填充",
+      "Es relleno sólido",
+      "Est un remplissage plein",
+      "Düz dolgu mu"
+    };
+
+    public static readonly string[] IsSolidFillTip = {
+      "Object is a SOLID fill",
+      "Объект - сплошная заливка SOLID",
+      "L'oggetto è un riempimento SOLID",
+      "Objekt ist eine SOLID-Füllung",
+      "对象是 SOLID 实体填充",
+      "El objeto es un relleno SOLID",
+      "L'objet est un remplissage SOLID",
+      "Nesne SOLID dolgudur"
+    };
+
+    public static readonly string[] PatternAngle = {
+      "Pattern angle",
+      "Угол образца",
+      "Angolo modello",
+      "Musterwinkel",
+      "图案角度",
+      "Ángulo de patrón",
+      "Angle du motif",
+      "Desen açısı"
+    };
+
+    public static readonly string[] PatternAngleTip = {
+      "Hatch pattern angle (HPANG)",
+      "Угол поворота образца штриховки (HPANG)",
+      "Angolo del modello di tratteggio (HPANG)",
+      "Winkel des Schraffurmusters (HPANG)",
+      "填充图案角度 (HPANG)",
+      "Ángulo del patrón de sombreado (HPANG)",
+      "Angle du motif de hachures (HPANG)",
+      "Tarama deseni açısı (HPANG)"
+    };
+
+    public static readonly string[] PatternScale = {
+      "Pattern scale",
+      "Масштаб образца",
+      "Scala modello",
+      "Musterskalierung",
+      "图案比例",
+      "Escala de patrón",
+      "Echelle du motif",
+      "Desen ölçeği"
+    };
+
+    public static readonly string[] PatternScaleTip = {
+      "Scale of a predefined or custom pattern (HPSCALE)",
+      "Масштаб стандартного или другого образца (HPSCALE)",
+      "Scala del modello predefinito o personalizzato (HPSCALE)",
+      "Skalierung eines vordefinierten oder angepassten Musters (HPSCALE)",
+      "预定义或自定义图案的比例 (HPSCALE)",
+      "Escala del patrón predefinido o personalizado (HPSCALE)",
+      "Echelle d'un motif prédéfini ou personnalisé (HPSCALE)",
+      "Önceden tanımlı veya özel desen ölçeği (HPSCALE)"
+    };
+
+    public static readonly string[] PatternSpace = {
+      "Spacing",
+      "Интервал",
+      "Spaziatura",
+      "Abstand",
+      "间距",
+      "Espaciado",
+      "Espacement",
+      "Aralık"
+    };
+
+    public static readonly string[] PatternSpaceTip = {
+      "Line spacing of a user-defined pattern (HPSPACE)",
+      "Расстояние между линиями пользовательского образца (HPSPACE)",
+      "Spaziatura delle linee del modello definito dall'utente (HPSPACE)",
+      "Linienabstand eines benutzerdefinierten Musters (HPSPACE)",
+      "用户定义图案的线间距 (HPSPACE)",
+      "Espaciado de líneas del patrón definido por el usuario (HPSPACE)",
+      "Espacement des lignes du motif défini par l'utilisateur (HPSPACE)",
+      "Kullanıcı tanımlı desenin çizgi aralığı (HPSPACE)"
+    };
+
+    public static readonly string[] PatternDouble = {
+      "Double",
+      "Двойная",
+      "Doppio",
+      "Doppelt",
+      "双向",
+      "Doble",
+      "Double",
+      "Çift"
+    };
+
+    public static readonly string[] PatternDoubleTip = {
+      "Crossed lines for a user-defined pattern (HPDOUBLE)",
+      "Перекрестные линии для пользовательского образца (HPDOUBLE)",
+      "Linee incrociate per il modello definito dall'utente (HPDOUBLE)",
+      "Gekreuzte Linien für benutzerdefiniertes Muster (HPDOUBLE)",
+      "用户定义图案的交叉线 (HPDOUBLE)",
+      "Líneas cruzadas para patrón definido por el usuario (HPDOUBLE)",
+      "Lignes croisées pour motif défini par l'utilisateur (HPDOUBLE)",
+      "Kullanıcı tanımlı desen için çapraz çizgiler (HPDOUBLE)"
+    };
+
+    public static readonly string[] BackgroundColor = {
+      "Background color",
+      "Цвет фона",
+      "Colore di sfondo",
+      "Hintergrundfarbe",
+      "背景色",
+      "Color de fondo",
+      "Couleur d'arrière-plan",
+      "Arka plan rengi"
+    };
+
+    public static readonly string[] BackgroundColorTip = {
+      "Hatch background color. ByBlock or None - no background (HPBACKGROUNDCOLOR)",
+      "Цвет фона штриховки. ПоБлоку или Нет - без фона (HPBACKGROUNDCOLOR)",
+      "Colore di sfondo del tratteggio. DaBlocco o Nessuno - senza sfondo (HPBACKGROUNDCOLOR)",
+      "Hintergrundfarbe der Schraffur. VonBlock oder Keine - kein Hintergrund (HPBACKGROUNDCOLOR)",
+      "填充背景色。ByBlock 或 无 - 无背景 (HPBACKGROUNDCOLOR)",
+      "Color de fondo del sombreado. PorBloque o Ninguno - sin fondo (HPBACKGROUNDCOLOR)",
+      "Couleur d'arrière-plan de la hachure. DuBloc ou Aucune - sans fond (HPBACKGROUNDCOLOR)",
+      "Tarama arka plan rengi. BlokRengi veya Yok - arka plan yok (HPBACKGROUNDCOLOR)"
+    };
+
+    public static readonly string[] GradientType = {
+      "Gradient type",
+      "Тип градиента",
+      "Tipo di sfumatura",
+      "Verlaufstyp",
+      "渐变类型",
+      "Tipo de degradado",
+      "Type de dégradé",
+      "Gradyan tipi"
+    };
+
+    public static readonly string[] GradientTypeTip = {
+      "Predefined or user-defined gradient",
+      "Стандартный или пользовательский градиент",
+      "Sfumatura predefinita o definita dall'utente",
+      "Vordefinierter oder benutzerdefinierter Verlauf",
+      "预定义或用户定义的渐变",
+      "Degradado predefinido o definido por el usuario",
+      "Dégradé prédéfini ou défini par l'utilisateur",
+      "Önceden tanımlı veya kullanıcı tanımlı gradyan"
+    };
+
+    public static readonly string[] GradientName = {
+      "Gradient name",
+      "Имя градиента",
+      "Nome sfumatura",
+      "Verlaufsname",
+      "渐变名称",
+      "Nombre de degradado",
+      "Nom du dégradé",
+      "Gradyan adı"
+    };
+
+    public static readonly string[] GradientNameTip = {
+      "LINEAR, CYLINDER, INVCYLINDER, SPHERICAL, HEMISPHERICAL, CURVED and INV* variants",
+      "LINEAR, CYLINDER, INVCYLINDER, SPHERICAL, HEMISPHERICAL, CURVED и варианты INV*",
+      "LINEAR, CYLINDER, INVCYLINDER, SPHERICAL, HEMISPHERICAL, CURVED e varianti INV*",
+      "LINEAR, CYLINDER, INVCYLINDER, SPHERICAL, HEMISPHERICAL, CURVED und INV*-Varianten",
+      "LINEAR、CYLINDER、INVCYLINDER、SPHERICAL、HEMISPHERICAL、CURVED 及 INV* 变体",
+      "LINEAR, CYLINDER, INVCYLINDER, SPHERICAL, HEMISPHERICAL, CURVED y variantes INV*",
+      "LINEAR, CYLINDER, INVCYLINDER, SPHERICAL, HEMISPHERICAL, CURVED et variantes INV*",
+      "LINEAR, CYLINDER, INVCYLINDER, SPHERICAL, HEMISPHERICAL, CURVED ve INV* varyantları"
+    };
+
+    public static readonly string[] GradientAngle = {
+      "Gradient angle",
+      "Угол градиента",
+      "Angolo sfumatura",
+      "Verlaufswinkel",
+      "渐变角度",
+      "Ángulo de degradado",
+      "Angle du dégradé",
+      "Gradyan açısı"
+    };
+
+    public static readonly string[] GradientAngleTip = {
+      "Gradient fill angle (HPANG)",
+      "Угол градиентной заливки (HPANG)",
+      "Angolo del riempimento sfumato (HPANG)",
+      "Winkel der Verlaufsfüllung (HPANG)",
+      "渐变填充角度 (HPANG)",
+      "Ángulo del relleno degradado (HPANG)",
+      "Angle du remplissage dégradé (HPANG)",
+      "Gradyan dolgu açısı (HPANG)"
+    };
+
+    public static readonly string[] GradientShift = {
+      "Gradient shift",
+      "Смещение градиента",
+      "Spostamento sfumatura",
+      "Verlaufsverschiebung",
+      "渐变偏移",
+      "Desplazamiento de degradado",
+      "Décalage du dégradé",
+      "Gradyan kayması"
+    };
+
+    public static readonly string[] GradientShiftTip = {
+      "0 - centered gradient, up to 1 - shifted (Centered = No)",
+      "0 - центрированный градиент, до 1 - смещенный (Центрированный = Нет)",
+      "0 - sfumatura centrata, fino a 1 - spostata (Centrata = No)",
+      "0 - zentrierter Verlauf, bis 1 - verschoben (Zentriert = Nein)",
+      "0 - 居中渐变，最大 1 - 偏移（居中 = 否）",
+      "0 - degradado centrado, hasta 1 - desplazado (Centrado = No)",
+      "0 - dégradé centré, jusqu'à 1 - décalé (Centré = Non)",
+      "0 - ortalanmış gradyan, 1'e kadar - kaydırılmış (Ortalanmış = Hayır)"
+    };
+
+    public static readonly string[] GradientOneColorMode = {
+      "One color",
+      "Одноцветный",
+      "Un colore",
+      "Einfarbig",
+      "单色",
+      "Un color",
+      "Une couleur",
+      "Tek renk"
+    };
+
+    public static readonly string[] GradientOneColorModeTip = {
+      "One-color gradient with tint instead of two colors",
+      "Одноцветный градиент с оттенком вместо двух цветов",
+      "Sfumatura a un colore con tinta invece di due colori",
+      "Einfarbiger Verlauf mit Tönung statt zweier Farben",
+      "使用色调的单色渐变，而不是双色",
+      "Degradado de un color con matiz en lugar de dos colores",
+      "Dégradé à une couleur avec teinte au lieu de deux couleurs",
+      "İki renk yerine tonlu tek renkli gradyan"
+    };
+
+    public static readonly string[] ShadeTintValue = {
+      "Tint",
+      "Оттенок",
+      "Tinta",
+      "Tönung",
+      "色调",
+      "Matiz",
+      "Teinte",
+      "Ton"
+    };
+
+    public static readonly string[] ShadeTintValueTip = {
+      "Tint of a one-color gradient: 0 - dark, 1 - light (GFCLRLUM)",
+      "Оттенок одноцветного градиента: 0 - темный, 1 - светлый (GFCLRLUM)",
+      "Tinta della sfumatura a un colore: 0 - scura, 1 - chiara (GFCLRLUM)",
+      "Tönung des einfarbigen Verlaufs: 0 - dunkel, 1 - hell (GFCLRLUM)",
+      "单色渐变的色调：0 - 暗，1 - 明 (GFCLRLUM)",
+      "Matiz del degradado de un color: 0 - oscuro, 1 - claro (GFCLRLUM)",
+      "Teinte du dégradé à une couleur : 0 - sombre, 1 - clair (GFCLRLUM)",
+      "Tek renkli gradyan tonu: 0 - koyu, 1 - açık (GFCLRLUM)"
+    };
+
+    public static readonly string[] Associative = {
+      "Associative",
+      "Ассоциативная",
+      "Associativo",
+      "Assoziativ",
+      "关联",
+      "Asociativo",
+      "Associative",
+      "İlişkili"
+    };
+
+    public static readonly string[] AssociativeTip = {
+      "Hatch is updated when its boundary changes",
+      "Штриховка обновляется при изменении контура",
+      "Il tratteggio si aggiorna al variare del contorno",
+      "Schraffur wird bei Änderung der Umgrenzung aktualisiert",
+      "边界改变时更新填充",
+      "El sombreado se actualiza al cambiar el contorno",
+      "La hachure est mise à jour lorsque son contour change",
+      "Sınır değiştiğinde tarama güncellenir"
+    };
+
+    public static readonly string[] HatchStyle = {
+      "Island detection style",
+      "Стиль обнаружения островков",
+      "Stile rilevamento isole",
+      "Inselerkennungsstil",
+      "孤岛检测样式",
+      "Estilo de detección de islas",
+      "Style de détection des îlots",
+      "Ada algılama stili"
+    };
+
+    public static readonly string[] HatchStyleTip = {
+      "Normal, Outer or Ignore (HPISLANDDETECTION)",
+      "Нормальный, Внешний или Игнорировать (HPISLANDDETECTION)",
+      "Normale, Esterno o Ignora (HPISLANDDETECTION)",
+      "Normal, Außen oder Ignorieren (HPISLANDDETECTION)",
+      "普通、外部或忽略 (HPISLANDDETECTION)",
+      "Normal, Exterior u Omitir (HPISLANDDETECTION)",
+      "Normal, Extérieur ou Ignorer (HPISLANDDETECTION)",
+      "Normal, Dış veya Yoksay (HPISLANDDETECTION)"
+    };
+
+    public static readonly string[] Origin = {
+      "Origin",
+      "Исходная точка",
+      "Origine",
+      "Ursprung",
+      "原点",
+      "Origen",
+      "Origine",
+      "Başlangıç noktası"
+    };
+
+    public static readonly string[] OriginTip = {
+      "Hatch pattern origin (HPORIGIN)",
+      "Исходная точка образца штриховки (HPORIGIN)",
+      "Origine del modello di tratteggio (HPORIGIN)",
+      "Ursprung des Schraffurmusters (HPORIGIN)",
+      "填充图案原点 (HPORIGIN)",
+      "Origen del patrón de sombreado (HPORIGIN)",
+      "Origine du motif de hachures (HPORIGIN)",
+      "Tarama deseni başlangıç noktası (HPORIGIN)"
+    };
+
+    public static readonly string[] Elevation = {
+      "Elevation",
+      "Уровень",
+      "Elevazione",
+      "Erhebung",
+      "标高",
+      "Elevación",
+      "Elévation",
+      "Yükseklik"
+    };
+
+    public static readonly string[] ElevationTip = {
+      "Z coordinate of the object plane",
+      "Координата Z плоскости объекта",
+      "Coordinata Z del piano dell'oggetto",
+      "Z-Koordinate der Objektebene",
+      "对象平面的 Z 坐标",
+      "Coordenada Z del plano del objeto",
+      "Coordonnée Z du plan de l'objet",
+      "Nesne düzleminin Z koordinatı"
+    };
+
+    public static readonly string[] NumberOfLoops = {
+      "Number of loops",
+      "Число контуров",
+      "Numero di contorni",
+      "Anzahl der Umgrenzungen",
+      "边界数",
+      "Número de contornos",
+      "Nombre de contours",
+      "Sınır sayısı"
+    };
+
+    public static readonly string[] NumberOfLoopsTip = {
+      "Number of boundary loops including islands",
+      "Число контуров, включая островки",
+      "Numero di contorni incluse le isole",
+      "Anzahl der Umgrenzungen einschließlich Inseln",
+      "包括孤岛在内的边界数",
+      "Número de contornos incluidas las islas",
+      "Nombre de contours, îlots compris",
+      "Adalar dahil sınır sayısı"
+    };
+
+    public static readonly string[] NumberOfHatchLines = {
+      "Number of hatch lines",
+      "Число линий штриховки",
+      "Numero di linee di tratteggio",
+      "Anzahl der Schraffurlinien",
+      "填充线数",
+      "Número de líneas de sombreado",
+      "Nombre de lignes de hachure",
+      "Tarama çizgisi sayısı"
+    };
+
+    public static readonly string[] NumberOfHatchLinesTip = {
+      "Number of computed pattern line segments. Large values slow down the drawing",
+      "Число вычисленных отрезков образца. Большие значения замедляют работу с чертежом",
+      "Numero di segmenti calcolati del modello. Valori elevati rallentano il disegno",
+      "Anzahl berechneter Mustersegmente. Große Werte verlangsamen die Zeichnung",
+      "计算出的图案线段数。数值大会降低图形速度",
+      "Número de segmentos de patrón calculados. Valores grandes ralentizan el dibujo",
+      "Nombre de segments de motif calculés. Les grandes valeurs ralentissent le dessin",
+      "Hesaplanan desen çizgi parçası sayısı. Büyük değerler çizimi yavaşlatır"
+    };
+
+    public static readonly string[] NumberOfPatternDefinitions = {
+      "Pattern definitions",
+      "Строк в образце",
+      "Definizioni del modello",
+      "Musterdefinitionen",
+      "图案定义数",
+      "Definiciones de patrón",
+      "Définitions du motif",
+      "Desen tanımları"
+    };
+
+    public static readonly string[] NumberOfPatternDefinitionsTip = {
+      "Number of line families in the pattern definition",
+      "Число семейств линий в описании образца",
+      "Numero di famiglie di linee nella definizione del modello",
+      "Anzahl der Linienfamilien in der Musterdefinition",
+      "图案定义中的线族数",
+      "Número de familias de líneas en la definición del patrón",
+      "Nombre de familles de lignes dans la définition du motif",
+      "Desen tanımındaki çizgi ailesi sayısı"
+    };
+
+    public static readonly string[] HasFrame = {
+      "Frame",
+      "Рамка",
+      "Cornice",
+      "Rahmen",
+      "边框",
+      "Marco",
+      "Cadre",
+      "Çerçeve"
+    };
+
+    public static readonly string[] HasFrameTip = {
+      "Wipeout frame is displayed (WIPEOUTFRAME)",
+      "Отображается рамка маскировки (WIPEOUTFRAME)",
+      "La cornice della copertura è visualizzata (WIPEOUTFRAME)",
+      "Rahmen der Abdeckung wird angezeigt (WIPEOUTFRAME)",
+      "显示区域覆盖边框 (WIPEOUTFRAME)",
+      "Se muestra el marco de la cobertura (WIPEOUTFRAME)",
+      "Le cadre du nettoyage est affiché (WIPEOUTFRAME)",
+      "Silme çerçevesi görüntülenir (WIPEOUTFRAME)"
+    };
+
+    public static readonly string[] DimensionStyleName = {
+      "Dim style",
+      "Размерный стиль",
+      "Stile di quota",
+      "Bemaßungsstil",
+      "标注样式",
+      "Estilo de cota",
+      "Style de cote",
+      "Ölçü stili"
+    };
+
+    public static readonly string[] DimensionStyleNameTip = {
+      "Dimension style name that controls the leader appearance",
+      "Имя размерного стиля, определяющего вид выноски",
+      "Nome dello stile di quota che controlla l'aspetto della direttrice",
+      "Name des Bemaßungsstils, der das Aussehen der Führung steuert",
+      "控制引线外观的标注样式名称",
+      "Nombre del estilo de cota que controla el aspecto de la directriz",
+      "Nom du style de cote qui contrôle l'aspect de la ligne de repère",
+      "Kılavuz görünümünü belirleyen ölçü stili adı"
+    };
+
+    public static readonly string[] HasArrowHead = {
+      "Arrowhead",
+      "Стрелка",
+      "Punta di freccia",
+      "Pfeilspitze",
+      "箭头",
+      "Punta de flecha",
+      "Pointe de flèche",
+      "Ok ucu"
+    };
+
+    public static readonly string[] HasArrowHeadTip = {
+      "Leader has an arrowhead",
+      "Выноска имеет стрелку",
+      "La direttrice ha la punta di freccia",
+      "Führung hat eine Pfeilspitze",
+      "引线带箭头",
+      "La directriz tiene punta de flecha",
+      "La ligne de repère a une pointe de flèche",
+      "Kılavuzun ok ucu var"
+    };
+
+    public static readonly string[] IsSplined = {
+      "Spline",
+      "Сплайн",
+      "Spline",
+      "Spline",
+      "样条曲线",
+      "Spline",
+      "Spline",
+      "Spline"
+    };
+
+    public static readonly string[] IsSplinedTip = {
+      "Leader line is a spline (otherwise straight segments)",
+      "Линия выноски - сплайн (иначе прямые отрезки)",
+      "La linea della direttrice è una spline (altrimenti segmenti retti)",
+      "Führungslinie ist ein Spline (sonst gerade Segmente)",
+      "引线为样条曲线（否则为直线段）",
+      "La línea de directriz es spline (si no, segmentos rectos)",
+      "La ligne de repère est une spline (sinon segments droits)",
+      "Kılavuz çizgisi spline (aksi halde düz parçalar)"
+    };
+
+    public static readonly string[] HasHookLine = {
+      "Hook line",
+      "Полка",
+      "Linea di aggancio",
+      "Hakenlinie",
+      "钩线",
+      "Línea de conexión",
+      "Ligne d'attache",
+      "Kanca çizgisi"
+    };
+
+    public static readonly string[] HasHookLineTip = {
+      "Leader has a horizontal hook line before the annotation",
+      "Выноска имеет горизонтальную полку перед пояснением",
+      "La direttrice ha una linea di aggancio orizzontale prima dell'annotazione",
+      "Führung hat eine horizontale Hakenlinie vor der Beschriftung",
+      "引线在注释前有水平钩线",
+      "La directriz tiene una línea de conexión horizontal antes de la anotación",
+      "La ligne de repère a une ligne d'attache horizontale avant l'annotation",
+      "Kılavuzun açıklamadan önce yatay kanca çizgisi var"
+    };
+
+    public static readonly string[] NumVertices = {
+      "Number of vertices",
+      "Число вершин",
+      "Numero di vertici",
+      "Anzahl der Scheitelpunkte",
+      "顶点数",
+      "Número de vértices",
+      "Nombre de sommets",
+      "Köşe sayısı"
+    };
+
+    public static readonly string[] NumVerticesTip = {
+      "Number of leader line vertices",
+      "Число вершин линии выноски",
+      "Numero di vertici della linea di direttrice",
+      "Anzahl der Scheitelpunkte der Führungslinie",
+      "引线顶点数",
+      "Número de vértices de la línea de directriz",
+      "Nombre de sommets de la ligne de repère",
+      "Kılavuz çizgisi köşe sayısı"
+    };
+
+    public static readonly string[] FirstVertex = {
+      "First vertex",
+      "Первая вершина",
+      "Primo vertice",
+      "Erster Scheitelpunkt",
+      "第一个顶点",
+      "Primer vértice",
+      "Premier sommet",
+      "İlk köşe"
+    };
+
+    public static readonly string[] FirstVertexTip = {
+      "Leader start point (arrowhead)",
+      "Начальная точка выноски (стрелка)",
+      "Punto iniziale della direttrice (freccia)",
+      "Startpunkt der Führung (Pfeilspitze)",
+      "引线起点（箭头）",
+      "Punto inicial de la directriz (flecha)",
+      "Point de départ de la ligne de repère (flèche)",
+      "Kılavuz başlangıç noktası (ok ucu)"
+    };
+
+    public static readonly string[] LastVertex = {
+      "Last vertex",
+      "Последняя вершина",
+      "Ultimo vertice",
+      "Letzter Scheitelpunkt",
+      "最后一个顶点",
+      "Último vértice",
+      "Dernier sommet",
+      "Son köşe"
+    };
+
+    public static readonly string[] LastVertexTip = {
+      "Leader end point (near the annotation)",
+      "Конечная точка выноски (у пояснения)",
+      "Punto finale della direttrice (vicino all'annotazione)",
+      "Endpunkt der Führung (bei der Beschriftung)",
+      "引线终点（靠近注释）",
+      "Punto final de la directriz (junto a la anotación)",
+      "Point final de la ligne de repère (près de l'annotation)",
+      "Kılavuz bitiş noktası (açıklamanın yanında)"
+    };
+
+    public static readonly string[] Annotation = {
+      "Annotation",
+      "Пояснение",
+      "Annotazione",
+      "Beschriftung",
+      "注释",
+      "Anotación",
+      "Annotation",
+      "Açıklama"
+    };
+
+    public static readonly string[] AnnotationTip = {
+      "Handle of the associated annotation object (text, block or tolerance)",
+      "Handle связанного объекта пояснения (текст, блок или допуск)",
+      "Handle dell'oggetto di annotazione associato (testo, blocco o tolleranza)",
+      "Handle des zugehörigen Beschriftungsobjekts (Text, Block oder Toleranz)",
+      "关联注释对象（文字、块或公差）的句柄",
+      "Handle del objeto de anotación asociado (texto, bloque o tolerancia)",
+      "Handle de l'objet d'annotation associé (texte, bloc ou tolérance)",
+      "İlişkili açıklama nesnesinin tanıtıcısı (metin, blok veya tolerans)"
+    };
+
+    public static readonly string[] AnnoType = {
+      "Annotation type",
+      "Тип пояснения",
+      "Tipo di annotazione",
+      "Beschriftungstyp",
+      "注释类型",
+      "Tipo de anotación",
+      "Type d'annotation",
+      "Açıklama tipi"
+    };
+
+    public static readonly string[] AnnoTypeTip = {
+      "MText, Tolerance, BlockReference or NoAnnotation",
+      "Мтекст, допуск, блок или без пояснения",
+      "Testo multilinea, tolleranza, blocco o nessuna annotazione",
+      "MText, Toleranz, Block oder keine Beschriftung",
+      "多行文字、公差、块或无注释",
+      "Texto de líneas múltiples, tolerancia, bloque o sin anotación",
+      "Texte multiligne, tolérance, bloc ou aucune annotation",
+      "Çok satırlı metin, tolerans, blok veya açıklama yok"
+    };
+
+    public static readonly string[] AnnoHeight = {
+      "Annotation height",
+      "Высота пояснения",
+      "Altezza annotazione",
+      "Beschriftungshöhe",
+      "注释高度",
+      "Altura de anotación",
+      "Hauteur d'annotation",
+      "Açıklama yüksekliği"
+    };
+
+    public static readonly string[] AnnoWidth = {
+      "Annotation width",
+      "Ширина пояснения",
+      "Larghezza annotazione",
+      "Beschriftungsbreite",
+      "注释宽度",
+      "Anchura de anotación",
+      "Largeur d'annotation",
+      "Açıklama genişliği"
+    };
+
+    public static readonly string[] AnnotationOffset = {
+      "Annotation offset",
+      "Смещение пояснения",
+      "Offset annotazione",
+      "Beschriftungsversatz",
+      "注释偏移",
+      "Desfase de anotación",
+      "Décalage d'annotation",
+      "Açıklama ötelemesi"
+    };
+
+    public static readonly string[] AnnotationOffsetTip = {
+      "Offset of the annotation from the leader end point",
+      "Смещение пояснения от конечной точки выноски",
+      "Offset dell'annotazione dal punto finale della direttrice",
+      "Versatz der Beschriftung vom Endpunkt der Führung",
+      "注释相对引线终点的偏移",
+      "Desfase de la anotación desde el punto final de la directriz",
+      "Décalage de l'annotation par rapport au point final de la ligne de repère",
+      "Açıklamanın kılavuz bitiş noktasından ötelemesi"
+    };
+
+    public static readonly string[] NumRows = {
+      "Rows",
+      "Строки",
+      "Righe",
+      "Zeilen",
+      "行数",
+      "Filas",
+      "Lignes",
+      "Satırlar"
+    };
+
+    public static readonly string[] NumRowsTip = {
+      "Number of table rows",
+      "Число строк таблицы",
+      "Numero di righe della tabella",
+      "Anzahl der Tabellenzeilen",
+      "表格行数",
+      "Número de filas de la tabla",
+      "Nombre de lignes du tableau",
+      "Tablo satır sayısı"
+    };
+
+    public static readonly string[] NumColumns = {
+      "Columns",
+      "Столбцы",
+      "Colonne",
+      "Spalten",
+      "列数",
+      "Columnas",
+      "Colonnes",
+      "Sütunlar"
+    };
+
+    public static readonly string[] NumColumnsTip = {
+      "Number of table columns",
+      "Число столбцов таблицы",
+      "Numero di colonne della tabella",
+      "Anzahl der Tabellenspalten",
+      "表格列数",
+      "Número de columnas de la tabla",
+      "Nombre de colonnes du tableau",
+      "Tablo sütun sayısı"
+    };
+
+    public static readonly string[] MinimumTableWidth = {
+      "Minimum table width",
+      "Минимальная ширина таблицы",
+      "Larghezza minima tabella",
+      "Minimale Tabellenbreite",
+      "最小表格宽度",
+      "Anchura mínima de tabla",
+      "Largeur minimale du tableau",
+      "En küçük tablo genişliği"
+    };
+
+    public static readonly string[] MinimumTableHeight = {
+      "Minimum table height",
+      "Минимальная высота таблицы",
+      "Altezza minima tabella",
+      "Minimale Tabellenhöhe",
+      "最小表格高度",
+      "Altura mínima de tabla",
+      "Hauteur minimale du tableau",
+      "En küçük tablo yüksekliği"
+    };
+
+    public static readonly string[] Direction = {
+      "Horizontal direction",
+      "Горизонтальное направление",
+      "Direzione orizzontale",
+      "Horizontale Richtung",
+      "水平方向",
+      "Dirección horizontal",
+      "Direction horizontale",
+      "Yatay yön"
+    };
+
+    public static readonly string[] DirectionTip = {
+      "Direction vector of the table X axis",
+      "Вектор направления оси X таблицы",
+      "Vettore di direzione dell'asse X della tabella",
+      "Richtungsvektor der X-Achse der Tabelle",
+      "表格 X 轴方向向量",
+      "Vector de dirección del eje X de la tabla",
+      "Vecteur de direction de l'axe X du tableau",
+      "Tablo X ekseni yön vektörü"
+    };
+
+    public static readonly string[] BreakEnabled = {
+      "Table breaks enabled",
+      "Разрывы таблицы",
+      "Interruzioni tabella attivate",
+      "Tabellenumbrüche aktiviert",
+      "启用表格打断",
+      "Cortes de tabla activados",
+      "Coupures de tableau activées",
+      "Tablo kesmeleri etkin"
+    };
+
+    public static readonly string[] BreakEnabledTip = {
+      "Table can be broken into several parts",
+      "Таблицу можно разбить на несколько частей",
+      "La tabella può essere divisa in più parti",
+      "Tabelle kann in mehrere Teile umbrochen werden",
+      "表格可以打断为多个部分",
+      "La tabla se puede cortar en varias partes",
+      "Le tableau peut être coupé en plusieurs parties",
+      "Tablo birkaç parçaya bölünebilir"
+    };
+
+    public static readonly string[] BreakFlowDirection = {
+      "Break direction",
+      "Направление разрыва",
+      "Direzione interruzione",
+      "Umbruchrichtung",
+      "打断方向",
+      "Dirección de corte",
+      "Direction de coupure",
+      "Kesme yönü"
+    };
+
+    public static readonly string[] BreakFlowDirectionTip = {
+      "Direction in which table parts are placed: right, left or down",
+      "Направление размещения частей таблицы: вправо, влево или вниз",
+      "Direzione in cui vengono disposte le parti della tabella: destra, sinistra o giù",
+      "Richtung, in der Tabellenteile angeordnet werden: rechts, links oder unten",
+      "表格各部分放置方向：右、左或下",
+      "Dirección de colocación de las partes de la tabla: derecha, izquierda o abajo",
+      "Direction de placement des parties du tableau : droite, gauche ou bas",
+      "Tablo parçalarının yerleştirme yönü: sağ, sol veya aşağı"
+    };
+
+    public static readonly string[] BreakOptions = {
+      "Break options",
+      "Параметры разрыва",
+      "Opzioni di interruzione",
+      "Umbruchoptionen",
+      "打断选项",
+      "Opciones de corte",
+      "Options de coupure",
+      "Kesme seçenekleri"
+    };
+
+    public static readonly string[] BreakOptionsTip = {
+      "Flags: 1 - enable breaks, 2 - repeat top labels, 4 - repeat bottom labels, 8 - allow manual positions, 16 - allow manual heights",
+      "Флаги: 1 - разрешить разрывы, 2 - повторять заголовки сверху, 4 - повторять снизу, 8 - ручное положение частей, 16 - ручная высота частей",
+      "Flag: 1 - interruzioni, 2 - ripeti etichette superiori, 4 - ripeti etichette inferiori, 8 - posizioni manuali, 16 - altezze manuali",
+      "Flags: 1 - Umbrüche, 2 - obere Beschriftungen wiederholen, 4 - untere wiederholen, 8 - manuelle Positionen, 16 - manuelle Höhen",
+      "标志：1 - 启用打断，2 - 重复上部标签，4 - 重复底部标签，8 - 允许手动位置，16 - 允许手动高度",
+      "Indicadores: 1 - cortes, 2 - repetir etiquetas superiores, 4 - repetir inferiores, 8 - posiciones manuales, 16 - alturas manuales",
+      "Indicateurs : 1 - coupures, 2 - répéter les étiquettes du haut, 4 - répéter celles du bas, 8 - positions manuelles, 16 - hauteurs manuelles",
+      "Bayraklar: 1 - kesmeler, 2 - üst etiketleri tekrarla, 4 - alt etiketleri tekrarla, 8 - el ile konum, 16 - el ile yükseklik"
+    };
+
+    public static readonly string[] AnnoAllVisible = {
+      "Show annotative objects",
+      "Показать аннотативные объекты",
+      "Mostra oggetti annotativi",
+      "Beschriftungsobjekte anzeigen",
+      "显示注释性对象",
+      "Mostrar objetos anotativos",
+      "Afficher les objets annotatifs",
+      "Açıklayıcı nesneleri göster"
+    };
+
+    public static readonly string[] AnnoAllVisibleTip = {
+      "Show annotative objects of all scales on the layout (ANNOALLVISIBLE)",
+      "Показывать на листе аннотативные объекты всех масштабов (ANNOALLVISIBLE)",
+      "Mostra nel layout gli oggetti annotativi di tutte le scale (ANNOALLVISIBLE)",
+      "Beschriftungsobjekte aller Maßstäbe im Layout anzeigen (ANNOALLVISIBLE)",
+      "在布局中显示所有比例的注释性对象 (ANNOALLVISIBLE)",
+      "Mostrar en la presentación los objetos anotativos de todas las escalas (ANNOALLVISIBLE)",
+      "Afficher dans la présentation les objets annotatifs de toutes les échelles (ANNOALLVISIBLE)",
+      "Düzende tüm ölçeklerdeki açıklayıcı nesneleri göster (ANNOALLVISIBLE)"
+    };
+
+    public static readonly string[] CurrentViewport = {
+      "Current viewport",
+      "Текущий видовой экран",
+      "Finestra corrente",
+      "Aktuelles Ansichtsfenster",
+      "当前视口",
+      "Ventana gráfica actual",
+      "Fenêtre courante",
+      "Geçerli görünüm penceresi"
+    };
+
+    public static readonly string[] CurrentViewportTip = {
+      "Handle of the active viewport of the layout",
+      "Handle активного видового экрана листа",
+      "Handle della finestra attiva del layout",
+      "Handle des aktiven Ansichtsfensters des Layouts",
+      "布局中活动视口的句柄",
+      "Handle de la ventana gráfica activa de la presentación",
+      "Handle de la fenêtre active de la présentation",
+      "Düzenin etkin görünüm penceresi tanıtıcısı"
+    };
+
+    public static readonly string[] SourceType = {
+      "Source",
+      "Источник",
+      "Origine",
+      "Quelle",
+      "源",
+      "Origen",
+      "Source",
+      "Kaynak"
+    };
+
+    public static readonly string[] SourceTypeTip = {
+      "Drawing view source: model space or Inventor model",
+      "Источник вида: пространство модели или модель Inventor",
+      "Origine della vista: spazio modello o modello Inventor",
+      "Quelle der Ansicht: Modellbereich oder Inventor-Modell",
+      "视图源：模型空间或 Inventor 模型",
+      "Origen de la vista: espacio modelo o modelo de Inventor",
+      "Source de la vue : espace objet ou modèle Inventor",
+      "Görünüş kaynağı: model alanı veya Inventor modeli"
+    };
+
+    public static readonly string[] ViewStyle = {
+      "Display style",
+      "Стиль отображения",
+      "Stile di visualizzazione",
+      "Anzeigestil",
+      "显示样式",
+      "Estilo de visualización",
+      "Style d'affichage",
+      "Görüntü stili"
+    };
+
+    public static readonly string[] ViewStyleTip = {
+      "Visible lines, visible and hidden lines, shaded",
+      "Видимые линии, видимые и скрытые линии, тонирование",
+      "Linee visibili, visibili e nascoste, ombreggiato",
+      "Sichtbare Linien, sichtbare und verdeckte Linien, schattiert",
+      "可见线、可见线和隐藏线、着色",
+      "Líneas visibles, visibles y ocultas, sombreado",
+      "Lignes visibles, visibles et cachées, ombré",
+      "Görünür çizgiler, görünür ve gizli çizgiler, gölgeli"
+    };
+
+    public static readonly string[] InventorFileReference = {
+      "Inventor file",
+      "Файл Inventor",
+      "File Inventor",
+      "Inventor-Datei",
+      "Inventor 文件",
+      "Archivo de Inventor",
+      "Fichier Inventor",
+      "Inventor dosyası"
+    };
+
+    public static readonly string[] RotationAngle = {
+      "Rotation",
+      "Поворот",
+      "Rotazione",
+      "Drehung",
+      "旋转",
+      "Rotación",
+      "Rotation",
+      "Döndürme"
+    };
+
+    public static readonly string[] RotationAngleTip = {
+      "Rotation angle of the drawing view",
+      "Угол поворота вида",
+      "Angolo di rotazione della vista",
+      "Drehwinkel der Ansicht",
+      "视图的旋转角度",
+      "Ángulo de rotación de la vista",
+      "Angle de rotation de la vue",
+      "Görünüşün döndürme açısı"
+    };
+
+    public static readonly string[] InsertionPoint = {
+      "Insertion point",
+      "Точка вставки",
+      "Punto di inserimento",
+      "Einfügepunkt",
+      "插入点",
+      "Punto de inserción",
+      "Point d'insertion",
+      "Ekleme noktası"
+    };
+
+    public static readonly string[] IsFirstAngleProjection = {
+      "First angle projection",
+      "Проекция первого угла",
+      "Proiezione primo diedro",
+      "Projektion erster Winkel",
+      "第一角投影",
+      "Proyección del primer ángulo",
+      "Projection du premier dièdre",
+      "Birinci açı izdüşümü"
+    };
+
+    public static readonly string[] IsFirstAngleProjectionTip = {
+      "First angle (ISO, European) or third angle (ANSI) projection",
+      "Проекция первого угла (ISO, ЕСКД) или третьего угла (ANSI)",
+      "Proiezione primo diedro (ISO, europea) o terzo diedro (ANSI)",
+      "Projektion erster Winkel (ISO, europäisch) oder dritter Winkel (ANSI)",
+      "第一角投影（ISO，欧洲）或第三角投影（ANSI）",
+      "Proyección del primer ángulo (ISO, europea) o tercer ángulo (ANSI)",
+      "Projection du premier dièdre (ISO, européenne) ou troisième dièdre (ANSI)",
+      "Birinci açı (ISO, Avrupa) veya üçüncü açı (ANSI) izdüşümü"
+    };
+
+    public static readonly string[] ShadedDPI = {
+      "Shaded DPI",
+      "Разрешение тонирования, dpi",
+      "DPI ombreggiato",
+      "Schattierungs-DPI",
+      "着色 DPI",
+      "PPP de sombreado",
+      "PPP ombré",
+      "Gölgeli DPI"
+    };
+
+    public static readonly string[] ShadedDPITip = {
+      "Resolution of shaded drawing views",
+      "Разрешение тонированных видов",
+      "Risoluzione delle viste ombreggiate",
+      "Auflösung schattierter Ansichten",
+      "着色视图的分辨率",
+      "Resolución de las vistas sombreadas",
+      "Résolution des vues ombrées",
+      "Gölgeli görünüşlerin çözünürlüğü"
+    };
+
+    public static readonly string[] DynamicDimension = {
+      "Dynamic dimension",
+      "Динамический размер",
+      "Quota dinamica",
+      "Dynamische Bemaßung",
+      "动态标注",
+      "Cota dinámica",
+      "Cote dynamique",
+      "Dinamik ölçü"
+    };
+
+    public static readonly string[] DynamicDimensionTip = {
+      "Temporary dimension used for dynamic input and grip editing",
+      "Временный размер для динамического ввода и редактирования ручками",
+      "Quota temporanea per l'input dinamico e la modifica con grip",
+      "Temporäre Bemaßung für dynamische Eingabe und Griffbearbeitung",
+      "用于动态输入和夹点编辑的临时标注",
+      "Cota temporal para entrada dinámica y edición con pinzamientos",
+      "Cote temporaire pour la saisie dynamique et l'édition par poignées",
+      "Dinamik giriş ve tutamaç düzenleme için geçici ölçü"
+    };
+
+    public static readonly string[] DimBlock = {
+      "Dimension block",
+      "Блок размера",
+      "Blocco quota",
+      "Bemaßungsblock",
+      "标注块",
+      "Bloque de cota",
+      "Bloc de cote",
+      "Ölçü bloğu"
+    };
+
+    public static readonly string[] DimBlockTip = {
+      "Handle of the anonymous block with dimension graphics",
+      "Handle анонимного блока с графикой размера",
+      "Handle del blocco anonimo con la grafica della quota",
+      "Handle des anonymen Blocks mit der Bemaßungsgrafik",
+      "包含标注图形的匿名块句柄",
+      "Handle del bloque anónimo con los gráficos de la cota",
+      "Handle du bloc anonyme contenant les graphismes de la cote",
+      "Ölçü grafiklerini içeren anonim blok tanıtıcısı"
+    };
+
+    public static readonly string[] DimBlockPosition = {
+      "Dimension block position",
+      "Положение блока размера",
+      "Posizione blocco quota",
+      "Position des Bemaßungsblocks",
+      "标注块位置",
+      "Posición del bloque de cota",
+      "Position du bloc de cote",
+      "Ölçü bloğu konumu"
+    };
+
+    public static readonly string[] CenterMarkType = {
+      "Center mark type",
+      "Тип маркера центра",
+      "Tipo contrassegno centro",
+      "Mittelpunktmarkierungstyp",
+      "圆心标记类型",
+      "Tipo de marca de centro",
+      "Type de marque de centre",
+      "Merkez işareti tipi"
+    };
+
+    public static readonly string[] CenterMarkTypeTip = {
+      "Mark, line or none (DIMCEN sign)",
+      "Маркер, линия или нет (знак DIMCEN)",
+      "Contrassegno, linea o nessuno (segno di DIMCEN)",
+      "Markierung, Linie oder keine (Vorzeichen von DIMCEN)",
+      "标记、直线或无（DIMCEN 的符号）",
+      "Marca, línea o ninguna (signo de DIMCEN)",
+      "Marque, ligne ou aucune (signe de DIMCEN)",
+      "İşaret, çizgi veya yok (DIMCEN işareti)"
+    };
+
+    public static readonly string[] CenterMarkSize = {
+      "Center mark size",
+      "Размер маркера центра",
+      "Dimensione contrassegno centro",
+      "Größe der Mittelpunktmarkierung",
+      "圆心标记大小",
+      "Tamaño de marca de centro",
+      "Taille de la marque de centre",
+      "Merkez işareti boyutu"
+    };
+
+    public static readonly string[] CurrentMeasurement = {
+      "Current measurement",
+      "Текущее измерение",
+      "Misura corrente",
+      "Aktuelle Messung",
+      "当前测量值",
+      "Medición actual",
+      "Mesure courante",
+      "Geçerli ölçüm"
+    };
+
+    public static readonly string[] CurrentMeasurementTip = {
+      "Measured value calculated from the current geometry (BricsCAD)",
+      "Измеренное значение, вычисленное по текущей геометрии (BricsCAD)",
+      "Valore misurato calcolato dalla geometria corrente (BricsCAD)",
+      "Aus der aktuellen Geometrie berechneter Messwert (BricsCAD)",
+      "根据当前几何图形计算的测量值 (BricsCAD)",
+      "Valor medido calculado a partir de la geometría actual (BricsCAD)",
+      "Valeur mesurée calculée à partir de la géométrie courante (BricsCAD)",
+      "Geçerli geometriden hesaplanan ölçüm değeri (BricsCAD)"
+    };
+
+    public static readonly string[] Dimblks = {
+      "Arrow block name",
+      "Имя блока стрелок",
+      "Nome blocco freccia",
+      "Pfeilblockname",
+      "箭头块名",
+      "Nombre de bloque de flecha",
+      "Nom du bloc de flèche",
+      "Ok bloğu adı"
+    };
+
+    public static readonly string[] DimblksTip = {
+      "Name of the arrowhead block (DIMBLK)",
+      "Имя блока стрелок (DIMBLK)",
+      "Nome del blocco della punta di freccia (DIMBLK)",
+      "Name des Pfeilspitzenblocks (DIMBLK)",
+      "箭头块的名称 (DIMBLK)",
+      "Nombre del bloque de punta de flecha (DIMBLK)",
+      "Nom du bloc de pointe de flèche (DIMBLK)",
+      "Ok ucu bloğunun adı (DIMBLK)"
+    };
+
+    public static readonly string[] Dimblk1s = {
+      "Arrow 1 block name",
+      "Имя блока стрелки 1",
+      "Nome blocco freccia 1",
+      "Pfeil-1-Blockname",
+      "箭头 1 块名",
+      "Nombre de bloque de flecha 1",
+      "Nom du bloc de flèche 1",
+      "Ok 1 bloğu adı"
+    };
+
+    public static readonly string[] Dimblk1sTip = {
+      "Name of the first arrowhead block (DIMBLK1)",
+      "Имя блока первой стрелки (DIMBLK1)",
+      "Nome del blocco della prima freccia (DIMBLK1)",
+      "Name des ersten Pfeilspitzenblocks (DIMBLK1)",
+      "第一个箭头块的名称 (DIMBLK1)",
+      "Nombre del bloque de la primera flecha (DIMBLK1)",
+      "Nom du bloc de la première flèche (DIMBLK1)",
+      "Birinci ok ucu bloğunun adı (DIMBLK1)"
+    };
+
+    public static readonly string[] Dimblk2s = {
+      "Arrow 2 block name",
+      "Имя блока стрелки 2",
+      "Nome blocco freccia 2",
+      "Pfeil-2-Blockname",
+      "箭头 2 块名",
+      "Nombre de bloque de flecha 2",
+      "Nom du bloc de flèche 2",
+      "Ok 2 bloğu adı"
+    };
+
+    public static readonly string[] Dimblk2sTip = {
+      "Name of the second arrowhead block (DIMBLK2)",
+      "Имя блока второй стрелки (DIMBLK2)",
+      "Nome del blocco della seconda freccia (DIMBLK2)",
+      "Name des zweiten Pfeilspitzenblocks (DIMBLK2)",
+      "第二个箭头块的名称 (DIMBLK2)",
+      "Nombre del bloque de la segunda flecha (DIMBLK2)",
+      "Nom du bloc de la deuxième flèche (DIMBLK2)",
+      "İkinci ok ucu bloğunun adı (DIMBLK2)"
+    };
+
+    public static readonly string[] Dimldrblks = {
+      "Leader arrow block name",
+      "Имя блока стрелки выноски",
+      "Nome blocco freccia direttrice",
+      "Führungspfeil-Blockname",
+      "引线箭头块名",
+      "Nombre de bloque de flecha de directriz",
+      "Nom du bloc de flèche de repère",
+      "Kılavuz oku bloğu adı"
+    };
+
+    public static readonly string[] DimldrblksTip = {
+      "Name of the leader arrowhead block (DIMLDRBLK)",
+      "Имя блока стрелки выноски (DIMLDRBLK)",
+      "Nome del blocco della freccia della direttrice (DIMLDRBLK)",
+      "Name des Führungspfeilblocks (DIMLDRBLK)",
+      "引线箭头块的名称 (DIMLDRBLK)",
+      "Nombre del bloque de flecha de directriz (DIMLDRBLK)",
+      "Nom du bloc de flèche de ligne de repère (DIMLDRBLK)",
+      "Kılavuz ok ucu bloğunun adı (DIMLDRBLK)"
+    };
+
+    public static readonly string[] TextPosition = {
+      "Text position",
+      "Положение текста",
+      "Posizione testo",
+      "Textposition",
+      "文字位置",
+      "Posición de texto",
+      "Position du texte",
+      "Metin konumu"
+    };
+
+    public static readonly string[] TextPositionTip = {
+      "Middle point of the dimension text",
+      "Средняя точка размерного текста",
+      "Punto medio del testo di quota",
+      "Mittelpunkt des Bemaßungstexts",
+      "标注文字的中点",
+      "Punto medio del texto de cota",
+      "Point milieu du texte de cote",
+      "Ölçü metninin orta noktası"
+    };
+
+    public static readonly string[] UsingDefaultTextPosition = {
+      "Default text position",
+      "Положение текста по умолчанию",
+      "Posizione testo predefinita",
+      "Standard-Textposition",
+      "默认文字位置",
+      "Posición de texto por defecto",
+      "Position de texte par défaut",
+      "Varsayılan metin konumu"
+    };
+
+    public static readonly string[] UsingDefaultTextPositionTip = {
+      "Text was not moved by the user and is placed by the dimension style",
+      "Текст не перемещался пользователем и размещается по размерному стилю",
+      "Il testo non è stato spostato dall'utente ed è posizionato dallo stile di quota",
+      "Text wurde nicht verschoben und wird durch den Bemaßungsstil platziert",
+      "文字未被用户移动，由标注样式放置",
+      "El texto no fue movido por el usuario y lo coloca el estilo de cota",
+      "Le texte n'a pas été déplacé par l'utilisateur et est placé par le style de cote",
+      "Metin kullanıcı tarafından taşınmadı, ölçü stiline göre yerleştirilir"
+    };
+
+    public static readonly string[] TextRotation = {
+      "Text rotation",
+      "Поворот текста",
+      "Rotazione testo",
+      "Textdrehung",
+      "文字旋转",
+      "Rotación de texto",
+      "Rotation du texte",
+      "Metin döndürme"
+    };
+
+    public static readonly string[] TextRotationTip = {
+      "Rotation angle of the dimension text",
+      "Угол поворота размерного текста",
+      "Angolo di rotazione del testo di quota",
+      "Drehwinkel des Bemaßungstexts",
+      "标注文字的旋转角度",
+      "Ángulo de rotación del texto de cota",
+      "Angle de rotation du texte de cote",
+      "Ölçü metninin döndürme açısı"
+    };
+
+    public static readonly string[] HorizontalRotation = {
+      "Horizontal rotation",
+      "Горизонтальный поворот",
+      "Rotazione orizzontale",
+      "Horizontale Drehung",
+      "水平旋转",
+      "Rotación horizontal",
+      "Rotation horizontale",
+      "Yatay döndürme"
+    };
+
+    public static readonly string[] HorizontalRotationTip = {
+      "Angle of the horizontal direction used for the dimension text",
+      "Угол горизонтального направления для размерного текста",
+      "Angolo della direzione orizzontale per il testo di quota",
+      "Winkel der horizontalen Richtung für den Bemaßungstext",
+      "用于标注文字的水平方向角度",
+      "Ángulo de la dirección horizontal para el texto de cota",
+      "Angle de la direction horizontale pour le texte de cote",
+      "Ölçü metni için yatay yön açısı"
+    };
+
+    public static readonly string[] TextAttachment = {
+      "Text attachment",
+      "Привязка текста",
+      "Collegamento testo",
+      "Textausrichtung",
+      "文字附着",
+      "Enlace de texto",
+      "Attache du texte",
+      "Metin bağlantısı"
+    };
+
+    public static readonly string[] TextAttachmentTip = {
+      "Attachment point of the multiline dimension text",
+      "Точка привязки многострочного размерного текста",
+      "Punto di collegamento del testo di quota multilinea",
+      "Ausrichtungspunkt des mehrzeiligen Bemaßungstexts",
+      "多行标注文字的附着点",
+      "Punto de enlace del texto de cota de líneas múltiples",
+      "Point d'attache du texte de cote multiligne",
+      "Çok satırlı ölçü metninin bağlantı noktası"
+    };
+
+    public static readonly string[] TextLineSpacingStyle = {
+      "Text line spacing style",
+      "Стиль межстрочного интервала",
+      "Stile interlinea testo",
+      "Zeilenabstandsstil",
+      "文字行距样式",
+      "Estilo de interlineado",
+      "Style d'interligne",
+      "Satır aralığı stili"
+    };
+
+    public static readonly string[] TextLineSpacingStyleTip = {
+      "At least or exactly",
+      "Не менее или точно",
+      "Almeno o esattamente",
+      "Mindestens oder genau",
+      "至少或精确",
+      "Al menos o exactamente",
+      "Au moins ou exactement",
+      "En az veya tam"
+    };
+
+    public static readonly string[] TextLineSpacingFactor = {
+      "Text line spacing factor",
+      "Коэффициент межстрочного интервала",
+      "Fattore interlinea testo",
+      "Zeilenabstandsfaktor",
+      "文字行距比例",
+      "Factor de interlineado",
+      "Facteur d'interligne",
+      "Satır aralığı katsayısı"
+    };
+
+    public static readonly string[] TextLineSpacingFactorTip = {
+      "Line spacing factor of the dimension text (0.25..4)",
+      "Коэффициент межстрочного интервала размерного текста (0.25..4)",
+      "Fattore di interlinea del testo di quota (0.25..4)",
+      "Zeilenabstandsfaktor des Bemaßungstexts (0.25..4)",
+      "标注文字的行距比例 (0.25..4)",
+      "Factor de interlineado del texto de cota (0.25..4)",
+      "Facteur d'interligne du texte de cote (0.25..4)",
+      "Ölçü metninin satır aralığı katsayısı (0.25..4)"
+    };
+
+    public static readonly string[] TextDefinedSize = {
+      "Text defined size",
+      "Заданный размер текста",
+      "Dimensione testo definita",
+      "Definierte Textgröße",
+      "文字定义尺寸",
+      "Tamaño de texto definido",
+      "Taille de texte définie",
+      "Tanımlı metin boyutu"
+    };
+
+    public static readonly string[] TextDefinedSizeTip = {
+      "Width and height of the dimension text frame (AutoCAD 2025+)",
+      "Ширина и высота рамки размерного текста (AutoCAD 2025+)",
+      "Larghezza e altezza della cornice del testo di quota (AutoCAD 2025+)",
+      "Breite und Höhe des Bemaßungstextrahmens (AutoCAD 2025+)",
+      "标注文字框的宽度和高度 (AutoCAD 2025+)",
+      "Anchura y altura del marco del texto de cota (AutoCAD 2025+)",
+      "Largeur et hauteur du cadre du texte de cote (AutoCAD 2025+)",
+      "Ölçü metni çerçevesinin genişliği ve yüksekliği (AutoCAD 2025+)"
+    };
+
+    public static readonly string[] Prefix = {
+      "Prefix",
+      "Префикс",
+      "Prefisso",
+      "Präfix",
+      "前缀",
+      "Prefijo",
+      "Préfixe",
+      "Önek"
+    };
+
+    public static readonly string[] PrefixTip = {
+      "Text before the measured value",
+      "Текст перед измеренным значением",
+      "Testo prima del valore misurato",
+      "Text vor dem Messwert",
+      "测量值前的文字",
+      "Texto antes del valor medido",
+      "Texte avant la valeur mesurée",
+      "Ölçülen değerden önceki metin"
+    };
+
+    public static readonly string[] Suffix = {
+      "Suffix",
+      "Суффикс",
+      "Suffisso",
+      "Suffix",
+      "后缀",
+      "Sufijo",
+      "Suffixe",
+      "Sonek"
+    };
+
+    public static readonly string[] SuffixTip = {
+      "Text after the measured value",
+      "Текст после измеренного значения",
+      "Testo dopo il valore misurato",
+      "Text nach dem Messwert",
+      "测量值后的文字",
+      "Texto después del valor medido",
+      "Texte après la valeur mesurée",
+      "Ölçülen değerden sonraki metin"
+    };
+
+    public static readonly string[] SuppressLeadingZeros = {
+      "Suppress leading zeros",
+      "Подавлять ведущие нули",
+      "Sopprimi zeri iniziali",
+      "Führende Nullen unterdrücken",
+      "消除前导零",
+      "Suprimir ceros iniciales",
+      "Supprimer les zéros de tête",
+      "Baştaki sıfırları gizle"
+    };
+
+    public static readonly string[] SuppressTrailingZeros = {
+      "Suppress trailing zeros",
+      "Подавлять хвостовые нули",
+      "Sopprimi zeri finali",
+      "Nachkommanullen unterdrücken",
+      "消除后续零",
+      "Suprimir ceros finales",
+      "Supprimer les zéros de fin",
+      "Sondaki sıfırları gizle"
+    };
+
+    public static readonly string[] SuppressZeroFeet = {
+      "Suppress zero feet",
+      "Подавлять нулевые футы",
+      "Sopprimi zero piedi",
+      "Null Fuß unterdrücken",
+      "消除零英尺",
+      "Suprimir cero pies",
+      "Supprimer zéro pied",
+      "Sıfır fit gizle"
+    };
+
+    public static readonly string[] SuppressZeroInches = {
+      "Suppress zero inches",
+      "Подавлять нулевые дюймы",
+      "Sopprimi zero pollici",
+      "Null Zoll unterdrücken",
+      "消除零英寸",
+      "Suprimir cero pulgadas",
+      "Supprimer zéro pouce",
+      "Sıfır inç gizle"
+    };
+
+    public static readonly string[] Dimmzf = {
+      "Sub-units factor",
+      "Коэффициент дополнительных единиц",
+      "Fattore sottounità",
+      "Untereinheitenfaktor",
+      "辅单位因子",
+      "Factor de subunidades",
+      "Facteur de sous-unités",
+      "Alt birim çarpanı"
+    };
+
+    public static readonly string[] DimmzfTip = {
+      "Multiplier for values below one unit, e.g. 100 for m to cm (DIMMZF)",
+      "Множитель для значений меньше единицы, например 100 для м в см (DIMMZF)",
+      "Moltiplicatore per valori inferiori a un'unità, ad es. 100 da m a cm (DIMMZF)",
+      "Multiplikator für Werte unter einer Einheit, z. B. 100 für m in cm (DIMMZF)",
+      "小于一个单位的值的乘数，例如米转厘米为 100 (DIMMZF)",
+      "Multiplicador para valores menores que una unidad, p. ej. 100 de m a cm (DIMMZF)",
+      "Multiplicateur pour les valeurs inférieures à une unité, p. ex. 100 de m en cm (DIMMZF)",
+      "Bir birimden küçük değerler için çarpan, ör. m'den cm'ye 100 (DIMMZF)"
+    };
+
+    public static readonly string[] Dimmzs = {
+      "Sub-unit suffix",
+      "Суффикс дополнительных единиц",
+      "Suffisso sottounità",
+      "Untereinheitensuffix",
+      "辅单位后缀",
+      "Sufijo de subunidades",
+      "Suffixe de sous-unités",
+      "Alt birim soneki"
+    };
+
+    public static readonly string[] DimmzsTip = {
+      "Suffix for values below one unit (DIMMZS)",
+      "Суффикс для значений меньше единицы (DIMMZS)",
+      "Suffisso per valori inferiori a un'unità (DIMMZS)",
+      "Suffix für Werte unter einer Einheit (DIMMZS)",
+      "小于一个单位的值的后缀 (DIMMZS)",
+      "Sufijo para valores menores que una unidad (DIMMZS)",
+      "Suffixe pour les valeurs inférieures à une unité (DIMMZS)",
+      "Bir birimden küçük değerler için sonek (DIMMZS)"
+    };
+
+    public static readonly string[] SuppressAngularLeadingZeros = {
+      "Angular suppress leading zeros",
+      "Углы: подавлять ведущие нули",
+      "Angoli: sopprimi zeri iniziali",
+      "Winkel: führende Nullen unterdrücken",
+      "角度：消除前导零",
+      "Ángulos: suprimir ceros iniciales",
+      "Angles : supprimer les zéros de tête",
+      "Açı: baştaki sıfırları gizle"
+    };
+
+    public static readonly string[] SuppressAngularTrailingZeros = {
+      "Angular suppress trailing zeros",
+      "Углы: подавлять хвостовые нули",
+      "Angoli: sopprimi zeri finali",
+      "Winkel: Nachkommanullen unterdrücken",
+      "角度：消除后续零",
+      "Ángulos: suprimir ceros finales",
+      "Angles : supprimer les zéros de fin",
+      "Açı: sondaki sıfırları gizle"
+    };
+
+    public static readonly string[] Dimalt = {
+      "Alt enabled",
+      "Альтернативные единицы",
+      "Unità alternative",
+      "Alternativeinheiten",
+      "启用换算单位",
+      "Unidades alternativas",
+      "Unités alternatives",
+      "Alternatif birimler"
+    };
+
+    public static readonly string[] DimaltTip = {
+      "Show alternate units (DIMALT)",
+      "Показывать альтернативные единицы (DIMALT)",
+      "Mostra unità alternative (DIMALT)",
+      "Alternativeinheiten anzeigen (DIMALT)",
+      "显示换算单位 (DIMALT)",
+      "Mostrar unidades alternativas (DIMALT)",
+      "Afficher les unités alternatives (DIMALT)",
+      "Alternatif birimleri göster (DIMALT)"
+    };
+
+    public static readonly string[] Dimaltu = {
+      "Alt format",
+      "Альт. формат",
+      "Formato alternativo",
+      "Alternativformat",
+      "换算单位格式",
+      "Formato alternativo",
+      "Format alternatif",
+      "Alternatif biçim"
+    };
+
+    public static readonly string[] DimaltuTip = {
+      "Alternate units format: 1 scientific, 2 decimal, 3 engineering, 4 architectural stacked, 5 fractional stacked, 6 architectural, 7 fractional, 8 Windows (DIMALTU)",
+      "Формат альтернативных единиц: 1 научный, 2 десятичный, 3 инженерный, 4 архитектурный в столбик, 5 дробный в столбик, 6 архитектурный, 7 дробный, 8 Windows (DIMALTU)",
+      "Formato unità alternative: 1 scientifico, 2 decimale, 3 ingegneristico, 4 architettonico impilato, 5 frazionario impilato, 6 architettonico, 7 frazionario, 8 Windows (DIMALTU)",
+      "Alternativeinheitenformat: 1 wissenschaftlich, 2 dezimal, 3 technisch, 4 architektonisch gestapelt, 5 Bruch gestapelt, 6 architektonisch, 7 Bruch, 8 Windows (DIMALTU)",
+      "换算单位格式：1 科学，2 小数，3 工程，4 建筑堆叠，5 分数堆叠，6 建筑，7 分数，8 Windows (DIMALTU)",
+      "Formato de unidades alternativas: 1 científico, 2 decimal, 3 ingeniería, 4 arquitectónico apilado, 5 fraccionario apilado, 6 arquitectónico, 7 fraccionario, 8 Windows (DIMALTU)",
+      "Format des unités alternatives : 1 scientifique, 2 décimal, 3 ingénierie, 4 architectural empilé, 5 fractionnaire empilé, 6 architectural, 7 fractionnaire, 8 Windows (DIMALTU)",
+      "Alternatif birim biçimi: 1 bilimsel, 2 ondalık, 3 mühendislik, 4 mimari yığılmış, 5 kesirli yığılmış, 6 mimari, 7 kesirli, 8 Windows (DIMALTU)"
+    };
+
+    public static readonly string[] Dimaltd = {
+      "Alt precision",
+      "Альт. точность",
+      "Precisione alternativa",
+      "Alternativgenauigkeit",
+      "换算单位精度",
+      "Precisión alternativa",
+      "Précision alternative",
+      "Alternatif hassasiyet"
+    };
+
+    public static readonly string[] DimaltdTip = {
+      "Number of decimal places of alternate units (DIMALTD)",
+      "Число знаков после запятой альтернативных единиц (DIMALTD)",
+      "Numero di decimali delle unità alternative (DIMALTD)",
+      "Anzahl der Dezimalstellen der Alternativeinheiten (DIMALTD)",
+      "换算单位的小数位数 (DIMALTD)",
+      "Número de decimales de las unidades alternativas (DIMALTD)",
+      "Nombre de décimales des unités alternatives (DIMALTD)",
+      "Alternatif birimlerin ondalık basamak sayısı (DIMALTD)"
+    };
+
+    public static readonly string[] Dimaltf = {
+      "Alt multiplier",
+      "Альт. множитель",
+      "Moltiplicatore alternativo",
+      "Alternativmultiplikator",
+      "换算单位乘数",
+      "Multiplicador alternativo",
+      "Multiplicateur alternatif",
+      "Alternatif çarpan"
+    };
+
+    public static readonly string[] DimaltfTip = {
+      "Multiplier for alternate units, 25.4 for inches to mm (DIMALTF)",
+      "Множитель альтернативных единиц, 25.4 для дюймов в мм (DIMALTF)",
+      "Moltiplicatore delle unità alternative, 25.4 da pollici a mm (DIMALTF)",
+      "Multiplikator der Alternativeinheiten, 25.4 für Zoll in mm (DIMALTF)",
+      "换算单位乘数，英寸转毫米为 25.4 (DIMALTF)",
+      "Multiplicador de unidades alternativas, 25.4 de pulgadas a mm (DIMALTF)",
+      "Multiplicateur des unités alternatives, 25.4 de pouces en mm (DIMALTF)",
+      "Alternatif birim çarpanı, inçten mm'ye 25.4 (DIMALTF)"
+    };
+
+    public static readonly string[] Dimaltrnd = {
+      "Alt round",
+      "Альт. округление",
+      "Arrotondamento alternativo",
+      "Alternativrundung",
+      "换算单位舍入",
+      "Redondeo alternativo",
+      "Arrondi alternatif",
+      "Alternatif yuvarlama"
+    };
+
+    public static readonly string[] DimaltrndTip = {
+      "Rounding of alternate units (DIMALTRND)",
+      "Округление альтернативных единиц (DIMALTRND)",
+      "Arrotondamento delle unità alternative (DIMALTRND)",
+      "Rundung der Alternativeinheiten (DIMALTRND)",
+      "换算单位的舍入 (DIMALTRND)",
+      "Redondeo de las unidades alternativas (DIMALTRND)",
+      "Arrondi des unités alternatives (DIMALTRND)",
+      "Alternatif birimlerin yuvarlanması (DIMALTRND)"
+    };
+
+    public static readonly string[] Dimapost = {
+      "Alt prefix and suffix",
+      "Альт. префикс и суффикс",
+      "Prefisso e suffisso alternativi",
+      "Alternativpräfix und -suffix",
+      "换算单位前后缀",
+      "Prefijo y sufijo alternativos",
+      "Préfixe et suffixe alternatifs",
+      "Alternatif önek ve sonek"
+    };
+
+    public static readonly string[] DimapostTip = {
+      "Prefix and suffix of alternate units, <> marks the value (DIMAPOST)",
+      "Префикс и суффикс альтернативных единиц, [] обозначает значение (DIMAPOST)",
+      "Prefisso e suffisso delle unità alternative, [] indica il valore (DIMAPOST)",
+      "Präfix und Suffix der Alternativeinheiten, [] markiert den Wert (DIMAPOST)",
+      "换算单位的前缀和后缀，[] 表示数值 (DIMAPOST)",
+      "Prefijo y sufijo de unidades alternativas, [] indica el valor (DIMAPOST)",
+      "Préfixe et suffixe des unités alternatives, [] indique la valeur (DIMAPOST)",
+      "Alternatif birimlerin önek ve soneki, [] değeri gösterir (DIMAPOST)"
+    };
+
+    public static readonly string[] AlternatePrefix = {
+      "Alt prefix",
+      "Альт. префикс",
+      "Prefisso alternativo",
+      "Alternativpräfix",
+      "换算单位前缀",
+      "Prefijo alternativo",
+      "Préfixe alternatif",
+      "Alternatif önek"
+    };
+
+    public static readonly string[] AlternateSuffix = {
+      "Alt suffix",
+      "Альт. суффикс",
+      "Suffisso alternativo",
+      "Alternativsuffix",
+      "换算单位后缀",
+      "Sufijo alternativo",
+      "Suffixe alternatif",
+      "Alternatif sonek"
+    };
+
+    public static readonly string[] Dimaltz = {
+      "Alt zero suppression",
+      "Альт. подавление нулей",
+      "Soppressione zeri alternativa",
+      "Alternative Nullunterdrückung",
+      "换算单位消零",
+      "Supresión de ceros alternativa",
+      "Suppression des zéros alternative",
+      "Alternatif sıfır gizleme"
+    };
+
+    public static readonly string[] DimaltzTip = {
+      "Flags of zero suppression for alternate units (DIMALTZ)",
+      "Флаги подавления нулей альтернативных единиц (DIMALTZ)",
+      "Flag di soppressione degli zeri delle unità alternative (DIMALTZ)",
+      "Flags der Nullunterdrückung für Alternativeinheiten (DIMALTZ)",
+      "换算单位消零标志 (DIMALTZ)",
+      "Indicadores de supresión de ceros de unidades alternativas (DIMALTZ)",
+      "Indicateurs de suppression des zéros des unités alternatives (DIMALTZ)",
+      "Alternatif birimler için sıfır gizleme bayrakları (DIMALTZ)"
+    };
+
+    public static readonly string[] AltSuppressLeadingZeros = {
+      "Alt suppress leading zeros",
+      "Альт. подавлять ведущие нули",
+      "Alt. sopprimi zeri iniziali",
+      "Alt. führende Nullen unterdrücken",
+      "换算单位消除前导零",
+      "Alt. suprimir ceros iniciales",
+      "Alt. supprimer les zéros de tête",
+      "Alt. baştaki sıfırları gizle"
+    };
+
+    public static readonly string[] AltSuppressTrailingZeros = {
+      "Alt suppress trailing zeros",
+      "Альт. подавлять хвостовые нули",
+      "Alt. sopprimi zeri finali",
+      "Alt. Nachkommanullen unterdrücken",
+      "换算单位消除后续零",
+      "Alt. suprimir ceros finales",
+      "Alt. supprimer les zéros de fin",
+      "Alt. sondaki sıfırları gizle"
+    };
+
+    public static readonly string[] AltSuppressZeroFeet = {
+      "Alt suppress zero feet",
+      "Альт. подавлять нулевые футы",
+      "Alt. sopprimi zero piedi",
+      "Alt. Null Fuß unterdrücken",
+      "换算单位消除零英尺",
+      "Alt. suprimir cero pies",
+      "Alt. supprimer zéro pied",
+      "Alt. sıfır fit gizle"
+    };
+
+    public static readonly string[] AltSuppressZeroInches = {
+      "Alt suppress zero inches",
+      "Альт. подавлять нулевые дюймы",
+      "Alt. sopprimi zero pollici",
+      "Alt. Null Zoll unterdrücken",
+      "换算单位消除零英寸",
+      "Alt. suprimir cero pulgadas",
+      "Alt. supprimer zéro pouce",
+      "Alt. sıfır inç gizle"
+    };
+
+    public static readonly string[] Dimaltmzf = {
+      "Alt sub-units factor",
+      "Альт. коэффициент доп. единиц",
+      "Fattore sottounità alternativo",
+      "Alternativer Untereinheitenfaktor",
+      "换算辅单位因子",
+      "Factor de subunidades alternativo",
+      "Facteur de sous-unités alternatif",
+      "Alternatif alt birim çarpanı"
+    };
+
+    public static readonly string[] DimaltmzfTip = {
+      "Multiplier of alternate units for values below one unit (DIMALTMZF)",
+      "Множитель альтернативных единиц для значений меньше единицы (DIMALTMZF)",
+      "Moltiplicatore delle unità alternative per valori inferiori a un'unità (DIMALTMZF)",
+      "Multiplikator der Alternativeinheiten für Werte unter einer Einheit (DIMALTMZF)",
+      "小于一个单位的换算单位乘数 (DIMALTMZF)",
+      "Multiplicador de unidades alternativas para valores menores que una unidad (DIMALTMZF)",
+      "Multiplicateur des unités alternatives pour les valeurs inférieures à une unité (DIMALTMZF)",
+      "Bir birimden küçük değerler için alternatif birim çarpanı (DIMALTMZF)"
+    };
+
+    public static readonly string[] Dimaltmzs = {
+      "Alt sub-unit suffix",
+      "Альт. суффикс доп. единиц",
+      "Suffisso sottounità alternativo",
+      "Alternatives Untereinheitensuffix",
+      "换算辅单位后缀",
+      "Sufijo de subunidades alternativo",
+      "Suffixe de sous-unités alternatif",
+      "Alternatif alt birim soneki"
+    };
+
+    public static readonly string[] DimaltmzsTip = {
+      "Suffix of alternate units for values below one unit (DIMALTMZS)",
+      "Суффикс альтернативных единиц для значений меньше единицы (DIMALTMZS)",
+      "Suffisso delle unità alternative per valori inferiori a un'unità (DIMALTMZS)",
+      "Suffix der Alternativeinheiten für Werte unter einer Einheit (DIMALTMZS)",
+      "小于一个单位的换算单位后缀 (DIMALTMZS)",
+      "Sufijo de unidades alternativas para valores menores que una unidad (DIMALTMZS)",
+      "Suffixe des unités alternatives pour les valeurs inférieures à une unité (DIMALTMZS)",
+      "Bir birimden küçük değerler için alternatif birim soneki (DIMALTMZS)"
+    };
+
+    public static readonly string[] Dimtolj = {
+      "Tolerance pos vert",
+      "Выравнивание допуска",
+      "Posizione verticale tolleranza",
+      "Toleranz vertikale Position",
+      "公差垂直位置",
+      "Posición vertical de tolerancia",
+      "Position verticale de la tolérance",
+      "Tolerans dikey konumu"
+    };
+
+    public static readonly string[] DimtoljTip = {
+      "Vertical justification of tolerances: 0 bottom, 1 middle, 2 top (DIMTOLJ)",
+      "Вертикальное выравнивание допусков: 0 вниз, 1 по центру, 2 вверх (DIMTOLJ)",
+      "Giustificazione verticale delle tolleranze: 0 basso, 1 centro, 2 alto (DIMTOLJ)",
+      "Vertikale Ausrichtung der Toleranzen: 0 unten, 1 Mitte, 2 oben (DIMTOLJ)",
+      "公差垂直对齐：0 下，1 中，2 上 (DIMTOLJ)",
+      "Justificación vertical de tolerancias: 0 abajo, 1 centro, 2 arriba (DIMTOLJ)",
+      "Justification verticale des tolérances : 0 bas, 1 milieu, 2 haut (DIMTOLJ)",
+      "Toleransların dikey hizalanması: 0 alt, 1 orta, 2 üst (DIMTOLJ)"
+    };
+
+    public static readonly string[] Dimtdec = {
+      "Tolerance precision",
+      "Точность допуска",
+      "Precisione tolleranza",
+      "Toleranzgenauigkeit",
+      "公差精度",
+      "Precisión de tolerancia",
+      "Précision de la tolérance",
+      "Tolerans hassasiyeti"
+    };
+
+    public static readonly string[] DimtdecTip = {
+      "Number of decimal places in tolerance values (DIMTDEC)",
+      "Число знаков после запятой в значениях допуска (DIMTDEC)",
+      "Numero di decimali nei valori di tolleranza (DIMTDEC)",
+      "Anzahl der Dezimalstellen in Toleranzwerten (DIMTDEC)",
+      "公差值的小数位数 (DIMTDEC)",
+      "Número de decimales en los valores de tolerancia (DIMTDEC)",
+      "Nombre de décimales des valeurs de tolérance (DIMTDEC)",
+      "Tolerans değerlerindeki ondalık basamak sayısı (DIMTDEC)"
+    };
+
+    public static readonly string[] Dimtzin = {
+      "Tolerance zero suppression",
+      "Подавление нулей допуска",
+      "Soppressione zeri tolleranza",
+      "Toleranz-Nullunterdrückung",
+      "公差消零",
+      "Supresión de ceros de tolerancia",
+      "Suppression des zéros de tolérance",
+      "Tolerans sıfır gizleme"
+    };
+
+    public static readonly string[] DimtzinTip = {
+      "Flags of zero suppression for tolerance values (DIMTZIN)",
+      "Флаги подавления нулей в значениях допуска (DIMTZIN)",
+      "Flag di soppressione degli zeri nei valori di tolleranza (DIMTZIN)",
+      "Flags der Nullunterdrückung für Toleranzwerte (DIMTZIN)",
+      "公差值消零标志 (DIMTZIN)",
+      "Indicadores de supresión de ceros en valores de tolerancia (DIMTZIN)",
+      "Indicateurs de suppression des zéros des valeurs de tolérance (DIMTZIN)",
+      "Tolerans değerleri için sıfır gizleme bayrakları (DIMTZIN)"
+    };
+
+    public static readonly string[] ToleranceSuppressLeadingZeros = {
+      "Tolerance suppress leading zeros",
+      "Допуск: подавлять ведущие нули",
+      "Tolleranza: sopprimi zeri iniziali",
+      "Toleranz: führende Nullen unterdrücken",
+      "公差消除前导零",
+      "Tolerancia: suprimir ceros iniciales",
+      "Tolérance : supprimer les zéros de tête",
+      "Tolerans: baştaki sıfırları gizle"
+    };
+
+    public static readonly string[] ToleranceSuppressTrailingZeros = {
+      "Tolerance suppress trailing zeros",
+      "Допуск: подавлять хвостовые нули",
+      "Tolleranza: sopprimi zeri finali",
+      "Toleranz: Nachkommanullen unterdrücken",
+      "公差消除后续零",
+      "Tolerancia: suprimir ceros finales",
+      "Tolérance : supprimer les zéros de fin",
+      "Tolerans: sondaki sıfırları gizle"
+    };
+
+    public static readonly string[] ToleranceSuppressZeroFeet = {
+      "Tolerance suppress zero feet",
+      "Допуск: подавлять нулевые футы",
+      "Tolleranza: sopprimi zero piedi",
+      "Toleranz: Null Fuß unterdrücken",
+      "公差消除零英尺",
+      "Tolerancia: suprimir cero pies",
+      "Tolérance : supprimer zéro pied",
+      "Tolerans: sıfır fit gizle"
+    };
+
+    public static readonly string[] ToleranceSuppressZeroInches = {
+      "Tolerance suppress zero inches",
+      "Допуск: подавлять нулевые дюймы",
+      "Tolleranza: sopprimi zero pollici",
+      "Toleranz: Null Zoll unterdrücken",
+      "公差消除零英寸",
+      "Tolerancia: suprimir cero pulgadas",
+      "Tolérance : supprimer zéro pouce",
+      "Tolerans: sıfır inç gizle"
+    };
+
+    public static readonly string[] Dimalttd = {
+      "Alt tolerance precision",
+      "Альт. точность допуска",
+      "Precisione tolleranza alternativa",
+      "Alternative Toleranzgenauigkeit",
+      "换算公差精度",
+      "Precisión de tolerancia alternativa",
+      "Précision de tolérance alternative",
+      "Alternatif tolerans hassasiyeti"
+    };
+
+    public static readonly string[] DimalttdTip = {
+      "Number of decimal places in alternate tolerance values (DIMALTTD)",
+      "Число знаков после запятой в альтернативных значениях допуска (DIMALTTD)",
+      "Numero di decimali nei valori di tolleranza alternativi (DIMALTTD)",
+      "Anzahl der Dezimalstellen in alternativen Toleranzwerten (DIMALTTD)",
+      "换算公差值的小数位数 (DIMALTTD)",
+      "Número de decimales en los valores de tolerancia alternativos (DIMALTTD)",
+      "Nombre de décimales des valeurs de tolérance alternatives (DIMALTTD)",
+      "Alternatif tolerans değerlerindeki ondalık basamak sayısı (DIMALTTD)"
+    };
+
+    public static readonly string[] Dimalttz = {
+      "Alt tolerance zero suppression",
+      "Альт. подавление нулей допуска",
+      "Soppressione zeri tolleranza alternativa",
+      "Alternative Toleranz-Nullunterdrückung",
+      "换算公差消零",
+      "Supresión de ceros de tolerancia alternativa",
+      "Suppression des zéros de tolérance alternative",
+      "Alternatif tolerans sıfır gizleme"
+    };
+
+    public static readonly string[] DimalttzTip = {
+      "Flags of zero suppression for alternate tolerance values (DIMALTTZ)",
+      "Флаги подавления нулей альтернативных значений допуска (DIMALTTZ)",
+      "Flag di soppressione degli zeri dei valori di tolleranza alternativi (DIMALTTZ)",
+      "Flags der Nullunterdrückung für alternative Toleranzwerte (DIMALTTZ)",
+      "换算公差值消零标志 (DIMALTTZ)",
+      "Indicadores de supresión de ceros de valores de tolerancia alternativos (DIMALTTZ)",
+      "Indicateurs de suppression des zéros des valeurs de tolérance alternatives (DIMALTTZ)",
+      "Alternatif tolerans değerleri için sıfır gizleme bayrakları (DIMALTTZ)"
+    };
+
+    public static readonly string[] AltToleranceSuppressLeadingZeros = {
+      "Alt tolerance suppress leading zeros",
+      "Альт. допуск: подавлять ведущие нули",
+      "Alt. tolleranza: sopprimi zeri iniziali",
+      "Alt. Toleranz: führende Nullen unterdrücken",
+      "换算公差消除前导零",
+      "Alt. tolerancia: suprimir ceros iniciales",
+      "Alt. tolérance : supprimer les zéros de tête",
+      "Alt. tolerans: baştaki sıfırları gizle"
+    };
+
+    public static readonly string[] AltToleranceSuppressTrailingZeros = {
+      "Alt tolerance suppress trailing zeros",
+      "Альт. допуск: подавлять хвостовые нули",
+      "Alt. tolleranza: sopprimi zeri finali",
+      "Alt. Toleranz: Nachkommanullen unterdrücken",
+      "换算公差消除后续零",
+      "Alt. tolerancia: suprimir ceros finales",
+      "Alt. tolérance : supprimer les zéros de fin",
+      "Alt. tolerans: sondaki sıfırları gizle"
+    };
+
+    public static readonly string[] AltToleranceSuppressZeroFeet = {
+      "Alt tolerance suppress zero feet",
+      "Альт. допуск: подавлять нулевые футы",
+      "Alt. tolleranza: sopprimi zero piedi",
+      "Alt. Toleranz: Null Fuß unterdrücken",
+      "换算公差消除零英尺",
+      "Alt. tolerancia: suprimir cero pies",
+      "Alt. tolérance : supprimer zéro pied",
+      "Alt. tolerans: sıfır fit gizle"
+    };
+
+    public static readonly string[] AltToleranceSuppressZeroInches = {
+      "Alt tolerance suppress zero inches",
+      "Альт. допуск: подавлять нулевые дюймы",
+      "Alt. tolleranza: sopprimi zero pollici",
+      "Alt. Toleranz: Null Zoll unterdrücken",
+      "换算公差消除零英寸",
+      "Alt. tolerancia: suprimir cero pulgadas",
+      "Alt. tolérance : supprimer zéro pouce",
+      "Alt. tolerans: sıfır inç gizle"
+    };
+
+    public static readonly string[] CenterPoint = {
+      "Center",
+      "Центр",
+      "Centro",
+      "Mittelpunkt",
+      "中心",
+      "Centro",
+      "Centre",
+      "Merkez"
+    };
+
+    public static readonly string[] CenterPointTip = {
+      "Viewport center point in paper space",
+      "Центр видового экрана в пространстве листа",
+      "Centro della finestra nello spazio carta",
+      "Mittelpunkt des Ansichtsfensters im Papierbereich",
+      "视口在图纸空间中的中心点",
+      "Centro de la ventana gráfica en el espacio papel",
+      "Centre de la fenêtre dans l'espace papier",
+      "Görünüm penceresinin kağıt alanındaki merkezi"
+    };
+
+    public static readonly string[] AnnotationScale = {
+      "Annotation scale",
+      "Масштаб аннотаций",
+      "Scala annotativa",
+      "Beschriftungsmaßstab",
+      "注释比例",
+      "Escala de anotación",
+      "Echelle d'annotation",
+      "Açıklama ölçeği"
+    };
+
+    public static readonly string[] AnnotationScaleTip = {
+      "Annotation scale of the viewport",
+      "Масштаб аннотаций видового экрана",
+      "Scala annotativa della finestra",
+      "Beschriftungsmaßstab des Ansichtsfensters",
+      "视口的注释比例",
+      "Escala de anotación de la ventana gráfica",
+      "Echelle d'annotation de la fenêtre",
+      "Görünüm penceresinin açıklama ölçeği"
+    };
+
+    public static readonly string[] Transparent = {
+      "Transparent",
+      "Прозрачный",
+      "Trasparente",
+      "Transparent",
+      "透明",
+      "Transparente",
+      "Transparent",
+      "Saydam"
+    };
+
+    public static readonly string[] TransparentTip = {
+      "Viewport background is transparent",
+      "Фон видового экрана прозрачный",
+      "Lo sfondo della finestra è trasparente",
+      "Hintergrund des Ansichtsfensters ist transparent",
+      "视口背景透明",
+      "El fondo de la ventana gráfica es transparente",
+      "L'arrière-plan de la fenêtre est transparent",
+      "Görünüm penceresi arka planı saydam"
+    };
+
+    public static readonly string[] NonRectClipOn = {
+      "Clipped",
+      "Подрезан",
+      "Ritagliata",
+      "Zugeschnitten",
+      "已剪裁",
+      "Delimitada",
+      "Découpée",
+      "Kırpılmış"
+    };
+
+    public static readonly string[] NonRectClipOnTip = {
+      "Viewport is clipped by a non-rectangular boundary",
+      "Видовой экран подрезан непрямоугольным контуром",
+      "La finestra è ritagliata da un contorno non rettangolare",
+      "Ansichtsfenster ist durch eine nicht rechteckige Umgrenzung zugeschnitten",
+      "视口由非矩形边界剪裁",
+      "La ventana gráfica está delimitada por un contorno no rectangular",
+      "La fenêtre est découpée par un contour non rectangulaire",
+      "Görünüm penceresi dikdörtgen olmayan sınırla kırpılmış"
+    };
+
+    public static readonly string[] LinkedToSheetView = {
+      "Linked to Sheet Set Mgr",
+      "Связан с диспетчером подшивок",
+      "Collegata a Gestione gruppo di fogli",
+      "Mit Planungsmanager verknüpft",
+      "链接到图纸集管理器",
+      "Vinculada al Administrador de conjuntos de planos",
+      "Liée au Gestionnaire du jeu de feuilles",
+      "Sayfa Seti Yöneticisine bağlı"
+    };
+
+    public static readonly string[] FrontClipAtEyeOn = {
+      "Front clip at eye",
+      "Передняя секущая у глаза",
+      "Ritaglio anteriore all'occhio",
+      "Vordere Schnittebene am Auge",
+      "前向剪裁在视点",
+      "Delimitación frontal en el ojo",
+      "Découpage avant à l'œil",
+      "Ön kırpma gözde"
+    };
+
+    public static readonly string[] FrontClipAtEyeOnTip = {
+      "Front clipping plane passes through the camera",
+      "Передняя секущая плоскость проходит через камеру",
+      "Il piano di ritaglio anteriore passa per la camera",
+      "Vordere Schnittebene verläuft durch die Kamera",
+      "前向剪裁平面通过相机",
+      "El plano de delimitación frontal pasa por la cámara",
+      "Le plan de découpage avant passe par la caméra",
+      "Ön kırpma düzlemi kameradan geçer"
+    };
+
+    public static readonly string[] HiddenLinesRemoved = {
+      "Hidden lines removed",
+      "Скрытие линий",
+      "Linee nascoste rimosse",
+      "Verdeckte Linien entfernt",
+      "消隐",
+      "Líneas ocultas eliminadas",
+      "Lignes cachées supprimées",
+      "Gizli çizgiler kaldırıldı"
+    };
+
+    public static readonly string[] HiddenLinesRemovedTip = {
+      "Hide hidden lines when plotting (legacy hide)",
+      "Скрывать невидимые линии при печати (старый режим скрытия)",
+      "Nascondi le linee nascoste in stampa (nascondi precedente)",
+      "Verdeckte Linien beim Plotten ausblenden (altes Verdecken)",
+      "打印时消隐（旧版消隐）",
+      "Ocultar líneas ocultas al trazar (ocultación antigua)",
+      "Masquer les lignes cachées au tracé (ancien masquage)",
+      "Çizdirirken gizli çizgileri sakla (eski gizleme)"
+    };
+
+    public static readonly string[] RenderMode = {
+      "Render mode",
+      "Режим визуализации",
+      "Modalità di rendering",
+      "Rendermodus",
+      "渲染模式",
+      "Modo de render",
+      "Mode de rendu",
+      "Görselleştirme modu"
+    };
+
+    public static readonly string[] RenderModeTip = {
+      "Legacy shading mode of the viewport (not in AutoCAD 2025+)",
+      "Старый режим раскрашивания видового экрана (нет в AutoCAD 2025+)",
+      "Modalità di ombreggiatura precedente della finestra (assente in AutoCAD 2025+)",
+      "Alter Schattierungsmodus des Ansichtsfensters (nicht in AutoCAD 2025+)",
+      "视口的旧版着色模式（AutoCAD 2025+ 中没有）",
+      "Modo de sombreado antiguo de la ventana gráfica (no en AutoCAD 2025+)",
+      "Ancien mode d'ombrage de la fenêtre (absent dans AutoCAD 2025+)",
+      "Görünüm penceresinin eski gölgelendirme modu (AutoCAD 2025+ sürümünde yok)"
+    };
+
+    public static readonly string[] FastZoomOn = {
+      "Fast zoom",
+      "Быстрое зумирование",
+      "Zoom rapido",
+      "Schnellzoom",
+      "快速缩放",
+      "Zoom rápido",
+      "Zoom rapide",
+      "Hızlı yakınlaştırma"
+    };
+
+    public static readonly string[] CircleSides = {
+      "Circle sides",
+      "Число сторон окружности",
+      "Lati del cerchio",
+      "Kreisseiten",
+      "圆的边数",
+      "Lados del círculo",
+      "Côtés du cercle",
+      "Daire kenarları"
+    };
+
+    public static readonly string[] CircleSidesTip = {
+      "Display resolution of circles and arcs in the viewport (VIEWRES)",
+      "Точность отображения окружностей и дуг в видовом экране (VIEWRES)",
+      "Risoluzione di visualizzazione di cerchi e archi nella finestra (VIEWRES)",
+      "Anzeigeauflösung von Kreisen und Bögen im Ansichtsfenster (VIEWRES)",
+      "视口中圆和圆弧的显示分辨率 (VIEWRES)",
+      "Resolución de visualización de círculos y arcos en la ventana gráfica (VIEWRES)",
+      "Résolution d'affichage des cercles et arcs dans la fenêtre (VIEWRES)",
+      "Görünüm penceresinde daire ve yayların görüntü çözünürlüğü (VIEWRES)"
+    };
+
+    public static readonly string[] Brightness = {
+      "Brightness",
+      "Яркость",
+      "Luminosità",
+      "Helligkeit",
+      "亮度",
+      "Brillo",
+      "Luminosité",
+      "Parlaklık"
+    };
+
+    public static readonly string[] Contrast = {
+      "Contrast",
+      "Контраст",
+      "Contrasto",
+      "Kontrast",
+      "对比度",
+      "Contraste",
+      "Contraste",
+      "Kontrast"
+    };
+
+    public static readonly string[] AmbientLightColor = {
+      "Ambient light color",
+      "Цвет фонового освещения",
+      "Colore luce ambiente",
+      "Umgebungslichtfarbe",
+      "环境光颜色",
+      "Color de luz ambiental",
+      "Couleur de lumière ambiante",
+      "Ortam ışığı rengi"
+    };
+
+    public static readonly string[] DefaultLightingOn = {
+      "Default lighting",
+      "Освещение по умолчанию",
+      "Illuminazione di default",
+      "Standardbeleuchtung",
+      "默认光源",
+      "Iluminación por defecto",
+      "Eclairage par défaut",
+      "Varsayılan aydınlatma"
+    };
+
+    public static readonly string[] DefaultLightingType = {
+      "Default lighting type",
+      "Тип освещения по умолчанию",
+      "Tipo illuminazione di default",
+      "Standardbeleuchtungstyp",
+      "默认光源类型",
+      "Tipo de iluminación por defecto",
+      "Type d'éclairage par défaut",
+      "Varsayılan aydınlatma tipi"
+    };
+
+    public static readonly string[] DefaultLightingTypeTip = {
+      "One distant light, two distant lights or back lighting",
+      "Один удаленный источник, два удаленных источника или подсветка сзади",
+      "Una luce distante, due luci distanti o retroilluminazione",
+      "Ein entferntes Licht, zwei entfernte Lichter oder Hintergrundbeleuchtung",
+      "一个平行光、两个平行光或背光",
+      "Una luz distante, dos luces distantes o iluminación posterior",
+      "Une lumière distante, deux lumières distantes ou éclairage arrière",
+      "Bir uzak ışık, iki uzak ışık veya arka aydınlatma"
+    };
+
+    public static readonly string[] Background = {
+      "Background",
+      "Фон",
+      "Sfondo",
+      "Hintergrund",
+      "背景",
+      "Fondo",
+      "Arrière-plan",
+      "Arka plan"
+    };
+
+    public static readonly string[] BackgroundTip = {
+      "Handle of the viewport background object",
+      "Handle объекта фона видового экрана",
+      "Handle dell'oggetto sfondo della finestra",
+      "Handle des Hintergrundobjekts des Ansichtsfensters",
+      "视口背景对象的句柄",
+      "Handle del objeto de fondo de la ventana gráfica",
+      "Handle de l'objet arrière-plan de la fenêtre",
+      "Görünüm penceresi arka plan nesnesinin tanıtıcısı"
+    };
+
+    public static readonly string[] Sun = {
+      "Sun",
+      "Солнце",
+      "Sole",
+      "Sonne",
+      "阳光",
+      "Sol",
+      "Soleil",
+      "Güneş"
+    };
+
+    public static readonly string[] SunTip = {
+      "Handle of the sun light object of the viewport",
+      "Handle объекта солнечного света видового экрана",
+      "Handle dell'oggetto luce solare della finestra",
+      "Handle des Sonnenlichtobjekts des Ansichtsfensters",
+      "视口阳光对象的句柄",
+      "Handle del objeto de luz solar de la ventana gráfica",
+      "Handle de l'objet lumière solaire de la fenêtre",
+      "Görünüm penceresi güneş ışığı nesnesinin tanıtıcısı"
+    };
+
+    public static readonly string[] PlotStyleSheet = {
+      "Plot style table",
+      "Таблица стилей печати",
+      "Tabella stili di stampa",
+      "Plotstiltabelle",
+      "打印样式表",
+      "Tabla de estilos de trazado",
+      "Table des styles de tracé",
+      "Çizim stili tablosu"
+    };
+
+    public static readonly string[] PlotStyleSheetTip = {
+      "Plot style table assigned to the viewport",
+      "Таблица стилей печати, назначенная видовому экрану",
+      "Tabella stili di stampa assegnata alla finestra",
+      "Dem Ansichtsfenster zugewiesene Plotstiltabelle",
+      "指定给视口的打印样式表",
+      "Tabla de estilos de trazado asignada a la ventana gráfica",
+      "Table des styles de tracé affectée à la fenêtre",
+      "Görünüm penceresine atanan çizim stili tablosu"
+    };
+
+    public static readonly string[] EffectivePlotStyleSheet = {
+      "Effective plot style table",
+      "Действующая таблица стилей печати",
+      "Tabella stili di stampa effettiva",
+      "Wirksame Plotstiltabelle",
+      "有效打印样式表",
+      "Tabla de estilos de trazado efectiva",
+      "Table des styles de tracé effective",
+      "Geçerli çizim stili tablosu"
+    };
+
+    public static readonly string[] EffectivePlotStyleSheetTip = {
+      "Plot style table of the viewport or of the layout",
+      "Таблица стилей печати видового экрана или листа",
+      "Tabella stili di stampa della finestra o del layout",
+      "Plotstiltabelle des Ansichtsfensters oder des Layouts",
+      "视口或布局的打印样式表",
+      "Tabla de estilos de trazado de la ventana gráfica o de la presentación",
+      "Table des styles de tracé de la fenêtre ou de la présentation",
+      "Görünüm penceresinin veya düzenin çizim stili tablosu"
+    };
+
+    public static readonly string[] PlotAsRaster = {
+      "Plot as raster",
+      "Печать растром",
+      "Stampa come raster",
+      "Als Raster plotten",
+      "按光栅打印",
+      "Trazar como ráster",
+      "Tracer en raster",
+      "Raster olarak çizdir"
+    };
+
+    public static readonly string[] PlotWireframe = {
+      "Plot wireframe",
+      "Печать каркаса",
+      "Stampa reticolo",
+      "Drahtmodell plotten",
+      "按线框打印",
+      "Trazar alámbrico",
+      "Tracer en filaire",
+      "Tel kafes çizdir"
+    };
+
+    public static readonly string[] GridOn = {
+      "Grid",
+      "Сетка",
+      "Griglia",
+      "Raster",
+      "栅格",
+      "Rejilla",
+      "Grille",
+      "Izgara"
+    };
+
+    public static readonly string[] GridIncrement = {
+      "Grid spacing",
+      "Шаг сетки",
+      "Spaziatura griglia",
+      "Rasterabstand",
+      "栅格间距",
+      "Espaciado de rejilla",
+      "Espacement de la grille",
+      "Izgara aralığı"
+    };
+
+    public static readonly string[] GridMajor = {
+      "Major line every",
+      "Основная линия через",
+      "Linea principale ogni",
+      "Hauptlinie alle",
+      "主线间隔",
+      "Línea principal cada",
+      "Ligne principale toutes les",
+      "Ana çizgi her"
+    };
+
+    public static readonly string[] GridMajorTip = {
+      "Frequency of major grid lines (GRIDMAJOR)",
+      "Частота основных линий сетки (GRIDMAJOR)",
+      "Frequenza delle linee principali della griglia (GRIDMAJOR)",
+      "Häufigkeit der Hauptrasterlinien (GRIDMAJOR)",
+      "主栅格线频率 (GRIDMAJOR)",
+      "Frecuencia de las líneas principales de la rejilla (GRIDMAJOR)",
+      "Fréquence des lignes principales de la grille (GRIDMAJOR)",
+      "Ana ızgara çizgilerinin sıklığı (GRIDMAJOR)"
+    };
+
+    public static readonly string[] GridAdaptive = {
+      "Adaptive grid",
+      "Адаптивная сетка",
+      "Griglia adattiva",
+      "Adaptives Raster",
+      "自适应栅格",
+      "Rejilla adaptable",
+      "Grille adaptative",
+      "Uyarlanabilir ızgara"
+    };
+
+    public static readonly string[] GridSubdivisionRestricted = {
+      "Restrict grid subdivision",
+      "Ограничить деление сетки",
+      "Limita suddivisione griglia",
+      "Rasterunterteilung begrenzen",
+      "限制栅格细分",
+      "Restringir subdivisión de rejilla",
+      "Restreindre la subdivision de la grille",
+      "Izgara alt bölümünü sınırla"
+    };
+
+    public static readonly string[] GridBoundToLimits = {
+      "Grid within limits",
+      "Сетка в пределах лимитов",
+      "Griglia entro i limiti",
+      "Raster innerhalb der Limiten",
+      "栅格在界限内",
+      "Rejilla dentro de límites",
+      "Grille dans les limites",
+      "Izgara sınırlar içinde"
+    };
+
+    public static readonly string[] GridFollow = {
+      "Grid follows dynamic UCS",
+      "Сетка следует за динамической ПСК",
+      "La griglia segue l'UCS dinamico",
+      "Raster folgt dynamischem BKS",
+      "栅格跟随动态 UCS",
+      "La rejilla sigue al SCP dinámico",
+      "La grille suit le SCU dynamique",
+      "Izgara dinamik KKS'yi izler"
+    };
+
+    public static readonly string[] SnapOn = {
+      "Snap",
+      "Шаговая привязка",
+      "Snap",
+      "Fang",
+      "捕捉",
+      "Forzcursor",
+      "Accrochage",
+      "Kenetleme"
+    };
+
+    public static readonly string[] SnapIncrement = {
+      "Snap spacing",
+      "Шаг привязки",
+      "Spaziatura snap",
+      "Fangabstand",
+      "捕捉间距",
+      "Espaciado de forzcursor",
+      "Espacement d'accrochage",
+      "Kenetleme aralığı"
+    };
+
+    public static readonly string[] SnapBasePoint = {
+      "Snap base point",
+      "Базовая точка привязки",
+      "Punto base snap",
+      "Fangbasispunkt",
+      "捕捉基点",
+      "Punto base de forzcursor",
+      "Point de base d'accrochage",
+      "Kenetleme temel noktası"
+    };
+
+    public static readonly string[] SnapAngle = {
+      "Snap angle",
+      "Угол привязки",
+      "Angolo snap",
+      "Fangwinkel",
+      "捕捉角度",
+      "Ángulo de forzcursor",
+      "Angle d'accrochage",
+      "Kenetleme açısı"
+    };
+
+    public static readonly string[] SnapIsometric = {
+      "Isometric snap",
+      "Изометрическая привязка",
+      "Snap isometrico",
+      "Isometrischer Fang",
+      "等轴测捕捉",
+      "Forzcursor isométrico",
+      "Accrochage isométrique",
+      "İzometrik kenetleme"
+    };
+
+    public static readonly string[] SnapIsoPair = {
+      "Isoplane",
+      "Изоплоскость",
+      "Piano isometrico",
+      "Isoebene",
+      "等轴测平面",
+      "Isoplano",
+      "Plan isométrique",
+      "İzodüzlem"
+    };
+
+    public static readonly string[] SnapIsoPairTip = {
+      "Current isometric plane: 0 left, 1 top, 2 right (ISOPLANE)",
+      "Текущая изометрическая плоскость: 0 левая, 1 верхняя, 2 правая (ISOPLANE)",
+      "Piano isometrico corrente: 0 sinistra, 1 superiore, 2 destra (ISOPLANE)",
+      "Aktuelle Isoebene: 0 links, 1 oben, 2 rechts (ISOPLANE)",
+      "当前等轴测平面：0 左，1 上，2 右 (ISOPLANE)",
+      "Isoplano actual: 0 izquierdo, 1 superior, 2 derecho (ISOPLANE)",
+      "Plan isométrique courant : 0 gauche, 1 dessus, 2 droit (ISOPLANE)",
+      "Geçerli izodüzlem: 0 sol, 1 üst, 2 sağ (ISOPLANE)"
+    };
+
+    public static readonly string[] UcsName = {
+      "UCS name",
+      "Имя ПСК",
+      "Nome UCS",
+      "BKS-Name",
+      "UCS 名称",
+      "Nombre de SCP",
+      "Nom du SCU",
+      "KKS adı"
+    };
+
+    public static readonly string[] UcsNameTip = {
+      "Named UCS of the viewport",
+      "Именованная ПСК видового экрана",
+      "UCS con nome della finestra",
+      "Benanntes BKS des Ansichtsfensters",
+      "视口的命名 UCS",
+      "SCP guardado de la ventana gráfica",
+      "SCU nommé de la fenêtre",
+      "Görünüm penceresinin adlandırılmış KKS'si"
+    };
+
+    public static readonly string[] UcsOrthographic = {
+      "UCS orthographic",
+      "Ортогональная ПСК",
+      "UCS ortogonale",
+      "Orthogonales BKS",
+      "正交 UCS",
+      "SCP ortogonal",
+      "SCU orthogonal",
+      "Ortogonal KKS"
+    };
+
+    public static readonly string[] ViewOrthographic = {
+      "View orthographic",
+      "Ортогональный вид",
+      "Vista ortogonale",
+      "Orthogonale Ansicht",
+      "正交视图",
+      "Vista ortogonal",
+      "Vue orthogonale",
+      "Ortogonal görünüş"
+    };
+
+    public static readonly string[] ViewOrthographicTip = {
+      "Standard orthographic view of the viewport or NonOrthoView",
+      "Стандартный ортогональный вид видового экрана или NonOrthoView",
+      "Vista ortogonale standard della finestra o NonOrthoView",
+      "Orthogonale Standardansicht des Ansichtsfensters oder NonOrthoView",
+      "视口的标准正交视图或 NonOrthoView",
+      "Vista ortogonal estándar de la ventana gráfica o NonOrthoView",
+      "Vue orthogonale standard de la fenêtre ou NonOrthoView",
+      "Görünüm penceresinin standart ortogonal görünüşü veya NonOrthoView"
+    };
+
+    public static readonly string[] UcsPerViewport = {
+      "UCS per viewport",
+      "ПСК для видового экрана",
+      "UCS per finestra",
+      "BKS pro Ansichtsfenster",
+      "每个视口都显示 UCS",
+      "SCP por ventana",
+      "SCU par fenêtre",
+      "Görünüm penceresi başına KKS"
+    };
+
+    public static readonly string[] UcsPerViewportTip = {
+      "UCS is saved with the viewport (UCSVP)",
+      "ПСК сохраняется вместе с видовым экраном (UCSVP)",
+      "L'UCS viene salvato con la finestra (UCSVP)",
+      "BKS wird mit dem Ansichtsfenster gespeichert (UCSVP)",
+      "UCS 与视口一起保存 (UCSVP)",
+      "El SCP se guarda con la ventana gráfica (UCSVP)",
+      "Le SCU est enregistré avec la fenêtre (UCSVP)",
+      "KKS görünüm penceresiyle kaydedilir (UCSVP)"
+    };
+
+    public static readonly string[] UcsFollowModeOn = {
+      "UCS follow",
+      "Следование ПСК",
+      "UCS segue",
+      "BKS folgen",
+      "UCS 跟随",
+      "Seguir SCP",
+      "Suivi du SCU",
+      "KKS izleme"
+    };
+
+    public static readonly string[] UcsFollowModeOnTip = {
+      "Plan view is generated when the UCS changes (UCSFOLLOW)",
+      "При смене ПСК показывается вид в плане (UCSFOLLOW)",
+      "Al cambio dell'UCS viene generata la vista in pianta (UCSFOLLOW)",
+      "Bei BKS-Wechsel wird die Draufsicht erzeugt (UCSFOLLOW)",
+      "UCS 改变时生成平面视图 (UCSFOLLOW)",
+      "Al cambiar el SCP se genera la vista en planta (UCSFOLLOW)",
+      "Une vue en plan est générée lorsque le SCU change (UCSFOLLOW)",
+      "KKS değiştiğinde plan görünüşü oluşturulur (UCSFOLLOW)"
+    };
+
+    public static readonly string[] UcsIconVisible = {
+      "UCS icon on",
+      "Знак ПСК",
+      "Icona UCS attiva",
+      "BKS-Symbol ein",
+      "UCS 图标开",
+      "Icono SCP activado",
+      "Icône SCU activée",
+      "KKS simgesi açık"
+    };
+
+    public static readonly string[] UcsIconAtOrigin = {
+      "UCS icon at origin",
+      "Знак ПСК в начале координат",
+      "Icona UCS sull'origine",
+      "BKS-Symbol im Ursprung",
+      "UCS 图标位于原点",
+      "Icono SCP en el origen",
+      "Icône SCU à l'origine",
+      "KKS simgesi başlangıçta"
+    };
 
     //=============================================================================================================================
     //============================================================================================================================

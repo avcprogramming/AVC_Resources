@@ -74,14 +74,14 @@ namespace AVC
       "Bu listeye bir özellik/nitelik ekleyin."};
 
     public static readonly string[] FieldParsingErr = {
-      "Error parsing field '{0}' : {1}",
-      "Ошибка в поле '{0}' : {1}",
-      "Errore durante l'analisi del campo '{0}' : {1}",
-      "Fehler beim Parsen von Feld '{0}' : {1}",
-      "解析字段'{0}'时出错：{1}",
-      "Error al analizar el campo '{0}': {1}",
-      "Erreur lors de l'analyse du champ '{0}': {1}",
-      "'{0}' alanı ayrıştırılırken hata: {1}"};
+      "⚠️ Error parsing field '{0}' : {1}",
+      "⚠️ Ошибка в поле '{0}' : {1}",
+      "⚠️ Errore durante l'analisi del campo '{0}' : {1}",
+      "⚠️ Fehler beim Parsen von Feld '{0}' : {1}",
+      "⚠️ 解析字段'{0}'时出错：{1}",
+      "⚠️ Error al analizar el campo '{0}': {1}",
+      "⚠️ Erreur lors de l'analyse du champ '{0}': {1}",
+      "⚠️ '{0}' alanı ayrıştırılırken hata: {1}"};
 
     public static readonly string[] ReadingProperties = {
       "  Reading drawing object properties",
