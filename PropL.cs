@@ -5340,14 +5340,14 @@ namespace AVC
       "Hacim"};           // TR
 
     public static readonly string[] VolumeTip = {
-      "Real volume of solid. Not product dimensions",
-      "Объем тела в текущих единицах чертежа",
-      "Volume reale di solido. Non dimensioni del prodotto",
-      "Reales Volumen von 3D-Körper. Nicht Produktabmessungen",
-      "三维实体的实际体积。 不是产品尺寸",
-      "Volumen real del sólido. No dimensiones del producto",
-      "Volume réel du solide. Pas de dimensions du produit",
-      "Katının gerçek hacmi. Ürün boyutları değil"};
+      "Real volume of solid, not product dimensions.\r\nIn a millimeter drawing, the volume will be converted to cubic meters.",
+      "Реальный объем тела, а не габариты изделия.\r\nВ миллиметровом чертеже объем будет пересчитан в кубические метры.",
+      "Volume reale del solido, non dimensioni del prodotto.\r\nIn un disegno millimetrico, il volume verrà convertito in metri cubi.",
+      "Reales Volumen des Volumenkörpers, nicht Produktabmessungen.\r\nBei einer Millimeterzeichnung wird das Volumen in Kubikmeter umgerechnet.",
+      "实体的实际体积，不是产品尺寸。\r\n在毫米图形中，体积将换算为立方米。",
+      "Volumen real del sólido, no dimensiones del producto.\r\nEn un dibujo en milímetros, el volumen se convertirá a metros cúbicos.",
+      "Volume réel du solide, pas les dimensions du produit.\r\nDans un dessin en millimètres, le volume sera converti en mètres cubes.",
+      "Katının gerçek hacmi, ürün boyutları değil.\r\nMilimetre çiziminde hacim metreküpe dönüştürülür."};
 
     public static readonly string[] WeightTip = {
       "If a material is assigned to the part and the density is set for the material,\r\n" +
@@ -7094,6 +7094,28 @@ namespace AVC
       "Standart veya sistem stili: yeniden adlandırılamaz"
     };
 
+    public static readonly string[] LayerIsBuiltInTip = {
+      "System layer (0, Defpoints): it cannot be renamed or deleted",
+      "Системный слой (0, Defpoints): его нельзя переименовать и удалить",
+      "Layer di sistema (0, Defpoints): non può essere rinominato o eliminato",
+      "Systemlayer (0, Defpoints): er kann nicht umbenannt oder gelöscht werden",
+      "系统图层 (0, Defpoints)：不能重命名或删除",
+      "Capa del sistema (0, Defpoints): no se puede cambiar el nombre ni eliminar",
+      "Calque système (0, Defpoints) : il ne peut pas être renommé ni supprimé",
+      "Sistem katmanı (0, Defpoints): yeniden adlandırılamaz veya silinemez"
+    };
+
+    public static readonly string[] MaterialIsBuiltInTip = {
+      "System material (Global, ByLayer, ByBlock): it cannot be renamed or deleted",
+      "Системный материал (Global, ByLayer, ByBlock): его нельзя переименовать и удалить",
+      "Materiale di sistema (Global, ByLayer, ByBlock): non può essere rinominato o eliminato",
+      "Systemmaterial (Global, ByLayer, ByBlock): es kann nicht umbenannt oder gelöscht werden",
+      "系统材质 (Global, ByLayer, ByBlock)：不能重命名或删除",
+      "Material del sistema (Global, ByLayer, ByBlock): no se puede cambiar el nombre ni eliminar",
+      "Matériau système (Global, ByLayer, ByBlock) : il ne peut pas être renommé ni supprimé",
+      "Sistem malzemesi (Global, ByLayer, ByBlock): yeniden adlandırılamaz veya silinemez"
+    };
+
     public static readonly string[] Description = {
       "Description",
       "Описание",
@@ -7414,14 +7436,14 @@ namespace AVC
     };
 
     public static readonly string[] DimarcsymTip = {
-      "Arc length symbol. 0 before, 1 above, 2 none. Dimension variable DIMARCSYM",
-      "Символ длины дуги. 0 перед текстом, 1 над текстом, 2 нет. Размерная переменная DIMARCSYM",
-      "Simbolo lunghezza arco. 0 prima, 1 sopra, 2 nessuno. Variabile di quota DIMARCSYM",
-      "Bogenlängensymbol. 0 davor, 1 darüber, 2 keins. Bemaßungsvariable DIMARCSYM",
-      "弧长符号. 0 前缀，1 上方，2 无。 标注变量 DIMARCSYM",
-      "Símbolo de longitud de arco. 0 delante, 1 encima, 2 ninguno. Variable de cota DIMARCSYM",
-      "Symbole de longueur d'arc. 0 avant, 1 au-dessus, 2 aucun. Variable de cotation DIMARCSYM",
-      "Yay uzunluğu sembolü. 0 önce, 1 üstte, 2 yok. Ölçü değişkeni DIMARCSYM"
+      "Arc length symbol. Dimension variable DIMARCSYM",
+      "Символ длины дуги. Размерная переменная DIMARCSYM",
+      "Simbolo lunghezza arco. Variabile di quota DIMARCSYM",
+      "Bogenlängensymbol. Bemaßungsvariable DIMARCSYM",
+      "弧长符号. 标注变量 DIMARCSYM",
+      "Símbolo de longitud de arco. Variable de cota DIMARCSYM",
+      "Symbole de longueur d'arc. Variable de cotation DIMARCSYM",
+      "Yay uzunluğu sembolü. Ölçü değişkeni DIMARCSYM"
     };
 
     public static readonly string[] Dimasz = {
@@ -7458,14 +7480,14 @@ namespace AVC
     };
 
     public static readonly string[] DimatfitTip = {
-      "Text and arrows fit. 0..3. Dimension variable DIMATFIT",
-      "Размещение текста и стрелок. 0..3. Размерная переменная DIMATFIT",
-      "Adattamento testo e frecce. 0..3. Variabile di quota DIMATFIT",
-      "Text und Pfeile einpassen. 0..3. Bemaßungsvariable DIMATFIT",
-      "文字和箭头调整. 0..3。 标注变量 DIMATFIT",
-      "Ajuste de texto y flechas. 0..3. Variable de cota DIMATFIT",
-      "Ajustement texte et flèches. 0..3. Variable de cotation DIMATFIT",
-      "Metin ve ok sığdırma. 0..3. Ölçü değişkeni DIMATFIT"
+      "Text and arrows fit. Dimension variable DIMATFIT",
+      "Размещение текста и стрелок. Размерная переменная DIMATFIT",
+      "Adattamento testo e frecce. Variabile di quota DIMATFIT",
+      "Text und Pfeile einpassen. Bemaßungsvariable DIMATFIT",
+      "文字和箭头调整. 标注变量 DIMATFIT",
+      "Ajuste de texto y flechas. Variable de cota DIMATFIT",
+      "Ajustement texte et flèches. Variable de cotation DIMATFIT",
+      "Metin ve ok sığdırma. Ölçü değişkeni DIMATFIT"
     };
 
     public static readonly string[] Dimaunit = {
@@ -7480,14 +7502,14 @@ namespace AVC
     };
 
     public static readonly string[] DimaunitTip = {
-      "Angular units. 0 degrees, 1 d/m/s, 2 grads, 3 radians. Dimension variable DIMAUNIT",
-      "Единицы углов. 0 градусы, 1 г/м/с, 2 грады, 3 радианы. Размерная переменная DIMAUNIT",
-      "Unità angolari. 0 gradi, 1 g/m/s, 2 gradi cent., 3 radianti. Variabile di quota DIMAUNIT",
-      "Winkeleinheiten. 0 Grad, 1 G/M/S, 2 Gon, 3 Bogenmaß. Bemaßungsvariable DIMAUNIT",
-      "角度单位. 0 度，1 度/分/秒，2 百分度，3 弧度。 标注变量 DIMAUNIT",
-      "Unidades angulares. 0 grados, 1 g/m/s, 2 grados cent., 3 radianes. Variable de cota DIMAUNIT",
-      "Unités angulaires. 0 degrés, 1 d/m/s, 2 grades, 3 radians. Variable de cotation DIMAUNIT",
-      "Açı birimleri. 0 derece, 1 d/d/s, 2 grad, 3 radyan. Ölçü değişkeni DIMAUNIT"
+      "Angular units. Dimension variable DIMAUNIT",
+      "Единицы углов. Размерная переменная DIMAUNIT",
+      "Unità angolari. Variabile di quota DIMAUNIT",
+      "Winkeleinheiten. Bemaßungsvariable DIMAUNIT",
+      "角度单位. 标注变量 DIMAUNIT",
+      "Unidades angulares. Variable de cota DIMAUNIT",
+      "Unités angulaires. Variable de cotation DIMAUNIT",
+      "Açı birimleri. Ölçü değişkeni DIMAUNIT"
     };
 
     public static readonly string[] Dimazin = {
@@ -7810,14 +7832,14 @@ namespace AVC
     };
 
     public static readonly string[] DimfracTip = {
-      "Fraction format. 0 horizontal, 1 diagonal, 2 not stacked. Dimension variable DIMFRAC",
-      "Формат дробей. 0 горизонтальная, 1 диагональная, 2 в строку. Размерная переменная DIMFRAC",
-      "Formato frazione. 0 orizzontale, 1 diagonale, 2 non impilata. Variabile di quota DIMFRAC",
-      "Bruchformat. 0 horizontal, 1 diagonal, 2 nicht gestapelt. Bemaßungsvariable DIMFRAC",
-      "分数格式. 0 水平，1 对角，2 不堆叠。 标注变量 DIMFRAC",
-      "Formato de fracción. 0 horizontal, 1 diagonal, 2 sin apilar. Variable de cota DIMFRAC",
-      "Format de fraction. 0 horizontale, 1 diagonale, 2 non empilée. Variable de cotation DIMFRAC",
-      "Kesir biçimi. 0 yatay, 1 çapraz, 2 yığılmamış. Ölçü değişkeni DIMFRAC"
+      "Fraction format. Dimension variable DIMFRAC",
+      "Формат дробей. Размерная переменная DIMFRAC",
+      "Formato frazione. Variabile di quota DIMFRAC",
+      "Bruchformat. Bemaßungsvariable DIMFRAC",
+      "分数格式. 标注变量 DIMFRAC",
+      "Formato de fracción. Variable de cota DIMFRAC",
+      "Format de fraction. Variable de cotation DIMFRAC",
+      "Kesir biçimi. Ölçü değişkeni DIMFRAC"
     };
 
     public static readonly string[] Dimfxlen = {
@@ -7920,14 +7942,14 @@ namespace AVC
     };
 
     public static readonly string[] DimjustTip = {
-      "Horizontal text position. 0..4. Dimension variable DIMJUST",
-      "Положение текста по горизонтали. 0..4. Размерная переменная DIMJUST",
-      "Posizione orizzontale testo. 0..4. Variabile di quota DIMJUST",
-      "Horizontale Textposition. 0..4. Bemaßungsvariable DIMJUST",
-      "文字水平位置. 0..4。 标注变量 DIMJUST",
-      "Posición horizontal del texto. 0..4. Variable de cota DIMJUST",
-      "Position horizontale du texte. 0..4. Variable de cotation DIMJUST",
-      "Yatay metin konumu. 0..4. Ölçü değişkeni DIMJUST"
+      "Horizontal text position. Dimension variable DIMJUST",
+      "Положение текста по горизонтали. Размерная переменная DIMJUST",
+      "Posizione orizzontale testo. Variabile di quota DIMJUST",
+      "Horizontale Textposition. Bemaßungsvariable DIMJUST",
+      "文字水平位置. 标注变量 DIMJUST",
+      "Posición horizontal del texto. Variable de cota DIMJUST",
+      "Position horizontale du texte. Variable de cotation DIMJUST",
+      "Yatay metin konumu. Ölçü değişkeni DIMJUST"
     };
 
     public static readonly string[] Dimldrblk = {
@@ -8074,14 +8096,14 @@ namespace AVC
     };
 
     public static readonly string[] DimlunitTip = {
-      "Linear units. 1 scientific, 2 decimal, 3 engineering, 4 architectural, 5 fractional, 6 Windows. Dimension variable DIMLUNIT",
-      "Единицы линейных размеров. 1 научные, 2 десятичные, 3 инженерные, 4 архитектурные, 5 дробные, 6 Windows. Размерная переменная DIMLUNIT",
-      "Unità lineari. 1 scientifiche, 2 decimali, 3 ingegneristiche, 4 architettoniche, 5 frazionarie, 6 Windows. Variabile di quota DIMLUNIT",
-      "Lineare Einheiten. 1 wissenschaftlich, 2 dezimal, 3 technisch, 4 architektonisch, 5 Bruch, 6 Windows. Bemaßungsvariable DIMLUNIT",
-      "线性单位. 1 科学，2 小数，3 工程，4 建筑，5 分数，6 Windows。 标注变量 DIMLUNIT",
-      "Unidades lineales. 1 científicas, 2 decimales, 3 ingeniería, 4 arquitectura, 5 fraccionarias, 6 Windows. Variable de cota DIMLUNIT",
-      "Unités linéaires. 1 scientifiques, 2 décimales, 3 ingénierie, 4 architecturales, 5 fractionnaires, 6 Windows. Variable de cotation DIMLUNIT",
-      "Doğrusal birimler. 1 bilimsel, 2 ondalık, 3 mühendislik, 4 mimari, 5 kesirli, 6 Windows. Ölçü değişkeni DIMLUNIT"
+      "Linear units. Dimension variable DIMLUNIT",
+      "Единицы линейных размеров. Размерная переменная DIMLUNIT",
+      "Unità lineari. Variabile di quota DIMLUNIT",
+      "Lineare Einheiten. Bemaßungsvariable DIMLUNIT",
+      "线性单位. 标注变量 DIMLUNIT",
+      "Unidades lineales. Variable de cota DIMLUNIT",
+      "Unités linéaires. Variable de cotation DIMLUNIT",
+      "Doğrusal birimler. Ölçü değişkeni DIMLUNIT"
     };
 
     public static readonly string[] Dimlwd = {
@@ -8338,14 +8360,14 @@ namespace AVC
     };
 
     public static readonly string[] DimtadTip = {
-      "Vertical text position. 0 centered, 1 above, 2 outside, 3 JIS, 4 below. Dimension variable DIMTAD",
-      "Положение текста по вертикали. 0 по центру, 1 над линией, 2 снаружи, 3 JIS, 4 под линией. Размерная переменная DIMTAD",
-      "Posizione verticale testo. 0 centrato, 1 sopra, 2 esterno, 3 JIS, 4 sotto. Variabile di quota DIMTAD",
-      "Vertikale Textposition. 0 zentriert, 1 darüber, 2 außen, 3 JIS, 4 darunter. Bemaßungsvariable DIMTAD",
-      "文字垂直位置. 0 居中，1 上方，2 外部，3 JIS，4 下方。 标注变量 DIMTAD",
-      "Posición vertical del texto. 0 centrado, 1 encima, 2 exterior, 3 JIS, 4 debajo. Variable de cota DIMTAD",
-      "Position verticale du texte. 0 centré, 1 au-dessus, 2 extérieur, 3 JIS, 4 en dessous. Variable de cotation DIMTAD",
-      "Dikey metin konumu. 0 ortada, 1 üstte, 2 dışarıda, 3 JIS, 4 altta. Ölçü değişkeni DIMTAD"
+      "Vertical text position. Dimension variable DIMTAD",
+      "Положение текста по вертикали. Размерная переменная DIMTAD",
+      "Posizione verticale testo. Variabile di quota DIMTAD",
+      "Vertikale Textposition. Bemaßungsvariable DIMTAD",
+      "文字垂直位置. 标注变量 DIMTAD",
+      "Posición vertical del texto. Variable de cota DIMTAD",
+      "Position verticale du texte. Variable de cotation DIMTAD",
+      "Dikey metin konumu. Ölçü değişkeni DIMTAD"
     };
 
     public static readonly string[] Dimtfac = {
@@ -8382,14 +8404,14 @@ namespace AVC
     };
 
     public static readonly string[] DimtfillTip = {
-      "Text background. 0 none, 1 drawing background, 2 color. Dimension variable DIMTFILL",
-      "Фон текста. 0 нет, 1 фон чертежа, 2 цвет. Размерная переменная DIMTFILL",
-      "Sfondo testo. 0 nessuno, 1 sfondo disegno, 2 colore. Variabile di quota DIMTFILL",
-      "Texthintergrund. 0 keiner, 1 Zeichnungshintergrund, 2 Farbe. Bemaßungsvariable DIMTFILL",
-      "文字背景. 0 无，1 图形背景，2 颜色。 标注变量 DIMTFILL",
-      "Fondo de texto. 0 ninguno, 1 fondo del dibujo, 2 color. Variable de cota DIMTFILL",
-      "Arrière-plan du texte. 0 aucun, 1 arrière-plan du dessin, 2 couleur. Variable de cotation DIMTFILL",
-      "Metin arka planı. 0 yok, 1 çizim arka planı, 2 renk. Ölçü değişkeni DIMTFILL"
+      "Text background. Dimension variable DIMTFILL",
+      "Фон текста. Размерная переменная DIMTFILL",
+      "Sfondo testo. Variabile di quota DIMTFILL",
+      "Texthintergrund. Bemaßungsvariable DIMTFILL",
+      "文字背景. 标注变量 DIMTFILL",
+      "Fondo de texto. Variable de cota DIMTFILL",
+      "Arrière-plan du texte. Variable de cotation DIMTFILL",
+      "Metin arka planı. Ölçü değişkeni DIMTFILL"
     };
 
     public static readonly string[] Dimtfillclr = {
@@ -8492,14 +8514,14 @@ namespace AVC
     };
 
     public static readonly string[] DimtmoveTip = {
-      "Text movement. 0 moves dimension line, 1 adds leader, 2 free. Dimension variable DIMTMOVE",
-      "Перемещение текста. 0 двигает размерную линию, 1 с выноской, 2 свободно. Размерная переменная DIMTMOVE",
-      "Spostamento testo. 0 sposta la linea di quota, 1 aggiunge direttrice, 2 libero. Variabile di quota DIMTMOVE",
-      "Textverschiebung. 0 verschiebt Maßlinie, 1 mit Führung, 2 frei. Bemaßungsvariable DIMTMOVE",
-      "文字移动. 0 移动尺寸线，1 添加引线，2 自由。 标注变量 DIMTMOVE",
-      "Movimiento de texto. 0 mueve la línea de cota, 1 añade directriz, 2 libre. Variable de cota DIMTMOVE",
-      "Déplacement du texte. 0 déplace la ligne de cote, 1 ajoute une ligne de repère, 2 libre. Variable de cotation DIMTMOVE",
-      "Metin taşıma. 0 ölçü çizgisini taşır, 1 kılavuz ekler, 2 serbest. Ölçü değişkeni DIMTMOVE"
+      "Text movement. Dimension variable DIMTMOVE",
+      "Перемещение текста. Размерная переменная DIMTMOVE",
+      "Spostamento testo. Variabile di quota DIMTMOVE",
+      "Textverschiebung. Bemaßungsvariable DIMTMOVE",
+      "文字移动. 标注变量 DIMTMOVE",
+      "Movimiento de texto. Variable de cota DIMTMOVE",
+      "Déplacement du texte. Variable de cotation DIMTMOVE",
+      "Metin taşıma. Ölçü değişkeni DIMTMOVE"
     };
 
     public static readonly string[] Dimtofl = {
@@ -9413,6 +9435,94 @@ namespace AVC
       "Celdas de etiqueta (título, encabezado) o de datos",
       "Cellules d'étiquette (titre, en-tête) ou de données",
       "Etiket (başlık, üst bilgi) veya veri hücreleri"
+    };
+
+    public static readonly string[] CellAlignment = {
+      "Alignment",
+      "Выравнивание",
+      "Allineamento",
+      "Ausrichtung",
+      "对齐",
+      "Alineación",
+      "Alignement",
+      "Hizalama"
+    };
+
+    public static readonly string[] CellAlignmentTip = {
+      "Text alignment in cells. Only for the standard cell styles Title, Header, Data",
+      "Выравнивание текста в ячейках. Только для стандартных стилей ячеек Заголовок, Шапка, Данные",
+      "Allineamento del testo nelle celle. Solo per gli stili di cella standard Titolo, Intestazione, Dati",
+      "Textausrichtung in Zellen. Nur für die Standardzellenstile Titel, Kopf, Daten",
+      "单元格中文字的对齐方式。仅用于标准单元样式 标题、表头、数据",
+      "Alineación del texto en las celdas. Solo para los estilos de celda estándar Título, Encabezado, Datos",
+      "Alignement du texte dans les cellules. Uniquement pour les styles de cellule standard Titre, En-tête, Données",
+      "Hücrelerde metin hizalaması. Yalnızca standart hücre stilleri Başlık, Üst bilgi, Veri için"
+    };
+
+    public static readonly string[] CellTextColor = {
+      "Text color",
+      "Цвет текста",
+      "Colore testo",
+      "Textfarbe",
+      "文字颜色",
+      "Color del texto",
+      "Couleur du texte",
+      "Metin rengi"
+    };
+
+    public static readonly string[] CellTextColorTip = {
+      "Text color in cells. Only for the standard cell styles Title, Header, Data",
+      "Цвет текста в ячейках. Только для стандартных стилей ячеек Заголовок, Шапка, Данные",
+      "Colore del testo nelle celle. Solo per gli stili di cella standard Titolo, Intestazione, Dati",
+      "Textfarbe in Zellen. Nur für die Standardzellenstile Titel, Kopf, Daten",
+      "单元格中文字的颜色。仅用于标准单元样式 标题、表头、数据",
+      "Color del texto en las celdas. Solo para los estilos de celda estándar Título, Encabezado, Datos",
+      "Couleur du texte dans les cellules. Uniquement pour les styles de cellule standard Titre, En-tête, Données",
+      "Hücrelerde metin rengi. Yalnızca standart hücre stilleri Başlık, Üst bilgi, Veri için"
+    };
+
+    public static readonly string[] CellFillNone = {
+      "No fill",
+      "Без заливки",
+      "Nessun riempimento",
+      "Keine Füllung",
+      "无填充",
+      "Sin relleno",
+      "Sans remplissage",
+      "Dolgu yok"
+    };
+
+    public static readonly string[] CellFillNoneTip = {
+      "Cells without background fill. Only for the standard cell styles Title, Header, Data",
+      "Ячейки без заливки фона. Только для стандартных стилей ячеек Заголовок, Шапка, Данные",
+      "Celle senza riempimento dello sfondo. Solo per gli stili di cella standard Titolo, Intestazione, Dati",
+      "Zellen ohne Hintergrundfüllung. Nur für die Standardzellenstile Titel, Kopf, Daten",
+      "单元格无背景填充。仅用于标准单元样式 标题、表头、数据",
+      "Celdas sin relleno de fondo. Solo para los estilos de celda estándar Título, Encabezado, Datos",
+      "Cellules sans remplissage de fond. Uniquement pour les styles de cellule standard Titre, En-tête, Données",
+      "Arka plan dolgusu olmayan hücreler. Yalnızca standart hücre stilleri Başlık, Üst bilgi, Veri için"
+    };
+
+    public static readonly string[] CellFillColor = {
+      "Fill color",
+      "Цвет заливки",
+      "Colore di riempimento",
+      "Füllfarbe",
+      "填充颜色",
+      "Color de relleno",
+      "Couleur de remplissage",
+      "Dolgu rengi"
+    };
+
+    public static readonly string[] CellFillColorTip = {
+      "Background fill color of cells, used if 'No fill' is off. Only for the standard cell styles Title, Header, Data",
+      "Цвет заливки фона ячеек, если выключено 'Без заливки'. Только для стандартных стилей ячеек Заголовок, Шапка, Данные",
+      "Colore di riempimento dello sfondo delle celle, se 'Nessun riempimento' è disattivato. Solo per gli stili di cella standard Titolo, Intestazione, Dati",
+      "Hintergrundfüllfarbe der Zellen, wenn 'Keine Füllung' aus ist. Nur für die Standardzellenstile Titel, Kopf, Daten",
+      "单元格背景填充颜色（未启用“无填充”时）。仅用于标准单元样式 标题、表头、数据",
+      "Color de relleno de fondo de las celdas, si 'Sin relleno' está desactivado. Solo para los estilos de celda estándar Título, Encabezado, Datos",
+      "Couleur de remplissage du fond des cellules, si 'Sans remplissage' est désactivé. Uniquement pour les styles de cellule standard Titre, En-tête, Données",
+      "'Dolgu yok' kapalıysa hücrelerin arka plan dolgu rengi. Yalnızca standart hücre stilleri Başlık, Üst bilgi, Veri için"
     };
 
     public static readonly string[] Filled = {
@@ -12806,14 +12916,14 @@ namespace AVC
     };
 
     public static readonly string[] DimaltuTip = {
-      "Alternate units format: 1 scientific, 2 decimal, 3 engineering, 4 architectural stacked, 5 fractional stacked, 6 architectural, 7 fractional, 8 Windows (DIMALTU)",
-      "Формат альтернативных единиц: 1 научный, 2 десятичный, 3 инженерный, 4 архитектурный в столбик, 5 дробный в столбик, 6 архитектурный, 7 дробный, 8 Windows (DIMALTU)",
-      "Formato unità alternative: 1 scientifico, 2 decimale, 3 ingegneristico, 4 architettonico impilato, 5 frazionario impilato, 6 architettonico, 7 frazionario, 8 Windows (DIMALTU)",
-      "Alternativeinheitenformat: 1 wissenschaftlich, 2 dezimal, 3 technisch, 4 architektonisch gestapelt, 5 Bruch gestapelt, 6 architektonisch, 7 Bruch, 8 Windows (DIMALTU)",
-      "换算单位格式：1 科学，2 小数，3 工程，4 建筑堆叠，5 分数堆叠，6 建筑，7 分数，8 Windows (DIMALTU)",
-      "Formato de unidades alternativas: 1 científico, 2 decimal, 3 ingeniería, 4 arquitectónico apilado, 5 fraccionario apilado, 6 arquitectónico, 7 fraccionario, 8 Windows (DIMALTU)",
-      "Format des unités alternatives : 1 scientifique, 2 décimal, 3 ingénierie, 4 architectural empilé, 5 fractionnaire empilé, 6 architectural, 7 fractionnaire, 8 Windows (DIMALTU)",
-      "Alternatif birim biçimi: 1 bilimsel, 2 ondalık, 3 mühendislik, 4 mimari yığılmış, 5 kesirli yığılmış, 6 mimari, 7 kesirli, 8 Windows (DIMALTU)"
+      "Alternate units format (DIMALTU)",
+      "Формат альтернативных единиц (DIMALTU)",
+      "Formato unità alternative (DIMALTU)",
+      "Alternativeinheitenformat (DIMALTU)",
+      "换算单位格式 (DIMALTU)",
+      "Formato de unidades alternativas (DIMALTU)",
+      "Format des unités alternatives (DIMALTU)",
+      "Alternatif birim biçimi (DIMALTU)"
     };
 
     public static readonly string[] Dimaltd = {
@@ -13048,14 +13158,14 @@ namespace AVC
     };
 
     public static readonly string[] DimtoljTip = {
-      "Vertical justification of tolerances: 0 bottom, 1 middle, 2 top (DIMTOLJ)",
-      "Вертикальное выравнивание допусков: 0 вниз, 1 по центру, 2 вверх (DIMTOLJ)",
-      "Giustificazione verticale delle tolleranze: 0 basso, 1 centro, 2 alto (DIMTOLJ)",
-      "Vertikale Ausrichtung der Toleranzen: 0 unten, 1 Mitte, 2 oben (DIMTOLJ)",
-      "公差垂直对齐：0 下，1 中，2 上 (DIMTOLJ)",
-      "Justificación vertical de tolerancias: 0 abajo, 1 centro, 2 arriba (DIMTOLJ)",
-      "Justification verticale des tolérances : 0 bas, 1 milieu, 2 haut (DIMTOLJ)",
-      "Toleransların dikey hizalanması: 0 alt, 1 orta, 2 üst (DIMTOLJ)"
+      "Vertical justification of tolerances (DIMTOLJ)",
+      "Вертикальное выравнивание допусков (DIMTOLJ)",
+      "Giustificazione verticale delle tolleranze (DIMTOLJ)",
+      "Vertikale Ausrichtung der Toleranzen (DIMTOLJ)",
+      "公差垂直对齐 (DIMTOLJ)",
+      "Justificación vertical de tolerancias (DIMTOLJ)",
+      "Justification verticale des tolérances (DIMTOLJ)",
+      "Toleransların dikey hizalanması (DIMTOLJ)"
     };
 
     public static readonly string[] Dimtdec = {

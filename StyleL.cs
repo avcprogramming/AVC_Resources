@@ -186,5 +186,242 @@ namespace AVC
       "⚠️ Estilo '{0}' modificado: actualice las vistas de dibujo relacionadas con el comando VIEWUPDATE", // ES
       "⚠️ Style '{0}' modifié : mettez à jour les vues de dessin associées avec la commande VIEWUPDATE", // FR
       "⚠️ '{0}' stili değiştirildi: ilgili çizim görünümlerini VIEWUPDATE komutuyla güncelleyin"}; // TR
+
+    //============================================================================ значения размерных переменных (перечисления)
+
+    // Dimtad - вертикальное положение текста
+    public static readonly string[] DimTadCentered = {
+      "Centered on the dimension line", "По центру размерной линии", "Centrato sulla linea di quota", "Zentriert auf der Maßlinie",
+      "居中于尺寸线", "Centrado en la línea de cota", "Centré sur la ligne de cote", "Ölçü çizgisinde ortalanmış"};
+
+    public static readonly string[] DimTadAbove = {
+      "Above the dimension line", "Над размерной линией", "Sopra la linea di quota", "Über der Maßlinie",
+      "尺寸线上方", "Encima de la línea de cota", "Au-dessus de la ligne de cote", "Ölçü çizgisinin üstünde"};
+
+    public static readonly string[] DimTadOutside = {
+      "Outside: on the side farthest from the defining points", "Снаружи: со стороны, дальней от точек определения",
+      "Esterno: sul lato più lontano dai punti di definizione", "Außen: auf der von den Definitionspunkten abgewandten Seite",
+      "外部：远离定义点的一侧", "Fuera: en el lado más alejado de los puntos de definición",
+      "Extérieur : du côté le plus éloigné des points de définition", "Dışarıda: tanım noktalarından uzak tarafta"};
+
+    public static readonly string[] DimTadJis = {
+      "JIS: according to Japanese Industrial Standards", "JIS: по японскому промышленному стандарту",
+      "JIS: secondo gli standard industriali giapponesi", "JIS: nach japanischer Industrienorm", "JIS：按日本工业标准",
+      "JIS: según las normas industriales japonesas", "JIS : selon les normes industrielles japonaises", "JIS: Japon Endüstri Standartlarına göre"};
+
+    public static readonly string[] DimTadBelow = {
+      "Below the dimension line", "Под размерной линией", "Sotto la linea di quota", "Unter der Maßlinie",
+      "尺寸线下方", "Debajo de la línea de cota", "Sous la ligne de cote", "Ölçü çizgisinin altında"};
+
+    // Dimjust - горизонтальное положение текста
+    public static readonly string[] DimJustCentered = {
+      "Centered between the extension lines", "По центру между выносными линиями", "Centrato tra le linee di estensione",
+      "Zentriert zwischen den Hilfslinien", "在尺寸界线之间居中", "Centrado entre las líneas de referencia",
+      "Centré entre les lignes d'attache", "Uzatma çizgileri arasında ortalanmış"};
+
+    public static readonly string[] DimJustNearExt1 = {
+      "Next to the first extension line", "У первой выносной линии", "Vicino alla prima linea di estensione", "Neben der ersten Hilfslinie",
+      "靠近第一条尺寸界线", "Junto a la primera línea de referencia", "Près de la première ligne d'attache", "Birinci uzatma çizgisinin yanında"};
+
+    public static readonly string[] DimJustNearExt2 = {
+      "Next to the second extension line", "У второй выносной линии", "Vicino alla seconda linea di estensione", "Neben der zweiten Hilfslinie",
+      "靠近第二条尺寸界线", "Junto a la segunda línea de referencia", "Près de la seconde ligne d'attache", "İkinci uzatma çizgisinin yanında"};
+
+    public static readonly string[] DimJustOverExt1 = {
+      "Above and along the first extension line", "Над первой выносной линией, вдоль нее", "Sopra e lungo la prima linea di estensione",
+      "Über und entlang der ersten Hilfslinie", "第一条尺寸界线上方并沿其方向", "Sobre y a lo largo de la primera línea de referencia",
+      "Au-dessus et le long de la première ligne d'attache", "Birinci uzatma çizgisinin üstünde ve boyunca"};
+
+    public static readonly string[] DimJustOverExt2 = {
+      "Above and along the second extension line", "Над второй выносной линией, вдоль нее", "Sopra e lungo la seconda linea di estensione",
+      "Über und entlang der zweiten Hilfslinie", "第二条尺寸界线上方并沿其方向", "Sobre y a lo largo de la segunda línea de referencia",
+      "Au-dessus et le long de la seconde ligne d'attache", "İkinci uzatma çizgisinin üstünde ve boyunca"};
+
+    // Dimatfit - что выносить наружу при нехватке места
+    public static readonly string[] DimFitBoth = {
+      "Move text and arrows outside", "Текст и стрелки наружу", "Testo e frecce all'esterno", "Text und Pfeile nach außen",
+      "文字和箭头都移到外部", "Texto y flechas fuera", "Texte et flèches à l'extérieur", "Metin ve oklar dışarıda"};
+
+    public static readonly string[] DimFitArrows = {
+      "Move arrows outside first, then text", "Сначала наружу стрелки, затем текст", "Prima all'esterno le frecce, poi il testo",
+      "Zuerst Pfeile nach außen, dann Text", "先移出箭头，再移出文字", "Primero las flechas fuera, luego el texto",
+      "D'abord les flèches à l'extérieur, puis le texte", "Önce oklar, sonra metin dışarı"};
+
+    public static readonly string[] DimFitText = {
+      "Move text outside first, then arrows", "Сначала наружу текст, затем стрелки", "Prima all'esterno il testo, poi le frecce",
+      "Zuerst Text nach außen, dann Pfeile", "先移出文字，再移出箭头", "Primero el texto fuera, luego las flechas",
+      "D'abord le texte à l'extérieur, puis les flèches", "Önce metin, sonra oklar dışarı"};
+
+    public static readonly string[] DimFitBest = {
+      "Best fit of text or arrows", "Наилучшее размещение текста или стрелок", "Adattamento ottimale di testo o frecce",
+      "Optimale Anpassung von Text oder Pfeilen", "最佳效果：文字或箭头", "Mejor ajuste de texto o flechas",
+      "Meilleur ajustement du texte ou des flèches", "Metin veya okların en iyi yerleşimi"};
+
+    // Dimzin, Dimtzin, Dimaltz, Dimalttz, Dimazin - подавление нулей
+    public static readonly string[] DimZinNoFeetInches = {
+      "Suppress zero feet and zero inches (feet-inch units)", "Подавлять нулевые футы и дюймы (единицы футы-дюймы)",
+      "Sopprimi piedi e pollici zero (unità piedi-pollici)", "Null Fuß und null Zoll unterdrücken (Fuß-Zoll-Einheiten)",
+      "消除零英尺和零英寸（英尺-英寸单位）", "Suprimir cero pies y cero pulgadas (unidades pies-pulgadas)",
+      "Supprimer zéro pied et zéro pouce (unités pieds-pouces)", "Sıfır fit ve sıfır inçi gizle (fit-inç birimleri)"};
+
+    public static readonly string[] DimZinFeetInches = {
+      "Keep zero feet and zero inches", "Показывать нулевые футы и дюймы", "Mostra piedi e pollici zero", "Null Fuß und null Zoll anzeigen",
+      "保留零英尺和零英寸", "Mostrar cero pies y cero pulgadas", "Afficher zéro pied et zéro pouce", "Sıfır fit ve sıfır inçi göster"};
+
+    public static readonly string[] DimZinFeet = {
+      "Keep zero feet, suppress zero inches", "Показывать нулевые футы, подавлять нулевые дюймы", "Mostra piedi zero, sopprimi pollici zero",
+      "Null Fuß anzeigen, null Zoll unterdrücken", "保留零英尺，消除零英寸", "Mostrar cero pies, suprimir cero pulgadas",
+      "Afficher zéro pied, supprimer zéro pouce", "Sıfır fiti göster, sıfır inçi gizle"};
+
+    public static readonly string[] DimZinInches = {
+      "Keep zero inches, suppress zero feet", "Показывать нулевые дюймы, подавлять нулевые футы", "Mostra pollici zero, sopprimi piedi zero",
+      "Null Zoll anzeigen, null Fuß unterdrücken", "保留零英寸，消除零英尺", "Mostrar cero pulgadas, suprimir cero pies",
+      "Afficher zéro pouce, supprimer zéro pied", "Sıfır inçi göster, sıfır fiti gizle"};
+
+    public static readonly string[] DimZinLeading = {
+      "Suppress leading zeros (0.50 → .50)", "Подавлять ведущие нули (0.50 → .50)", "Sopprimi zeri iniziali (0.50 → .50)",
+      "Führende Nullen unterdrücken (0.50 → .50)", "消除前导零 (0.50 → .50)", "Suprimir ceros iniciales (0.50 → .50)",
+      "Supprimer les zéros de tête (0.50 → .50)", "Baştaki sıfırları gizle (0.50 → .50)"};
+
+    public static readonly string[] DimZinTrailing = {
+      "Suppress trailing zeros (12.50 → 12.5)", "Подавлять конечные нули (12.50 → 12.5)", "Sopprimi zeri finali (12.50 → 12.5)",
+      "Nachkommanullen unterdrücken (12.50 → 12.5)", "消除后续零 (12.50 → 12.5)", "Suprimir ceros finales (12.50 → 12.5)",
+      "Supprimer les zéros de fin (12.50 → 12.5)", "Sondaki sıfırları gizle (12.50 → 12.5)"};
+
+    public static readonly string[] DimZinAllZeros = {
+      "Show all zeros", "Показывать все нули", "Mostra tutti gli zeri", "Alle Nullen anzeigen",
+      "显示所有零", "Mostrar todos los ceros", "Afficher tous les zéros", "Tüm sıfırları göster"};
+
+    // Dimarcsym - символ длины дуги
+    public static readonly string[] DimArcBefore = {
+      "Arc length symbol before the text", "Символ дуги перед текстом", "Simbolo dell'arco prima del testo", "Bogensymbol vor dem Text",
+      "弧长符号在文字前", "Símbolo de arco antes del texto", "Symbole d'arc avant le texte", "Yay simgesi metinden önce"};
+
+    public static readonly string[] DimArcAbove = {
+      "Arc length symbol above the text", "Символ дуги над текстом", "Simbolo dell'arco sopra il testo", "Bogensymbol über dem Text",
+      "弧长符号在文字上方", "Símbolo de arco encima del texto", "Symbole d'arc au-dessus du texte", "Yay simgesi metnin üstünde"};
+
+    public static readonly string[] DimArcNone = {
+      "No arc length symbol", "Без символа дуги", "Nessun simbolo dell'arco", "Kein Bogensymbol",
+      "无弧长符号", "Sin símbolo de arco", "Pas de symbole d'arc", "Yay simgesi yok"};
+
+    // Dimtfill - фон текста
+    public static readonly string[] DimFillNone = {
+      "No text background", "Без фона текста", "Nessuno sfondo del testo", "Kein Texthintergrund",
+      "无文字背景", "Sin fondo de texto", "Pas d'arrière-plan du texte", "Metin arka planı yok"};
+
+    public static readonly string[] DimFillBackground = {
+      "Background color of the drawing", "Цвет фона чертежа", "Colore di sfondo del disegno", "Hintergrundfarbe der Zeichnung",
+      "图形背景色", "Color de fondo del dibujo", "Couleur d'arrière-plan du dessin", "Çizimin arka plan rengi"};
+
+    public static readonly string[] DimFillColor = {
+      "Color of Dimtfillclr", "Цвет Dimtfillclr", "Colore Dimtfillclr", "Farbe Dimtfillclr",
+      "Dimtfillclr 颜色", "Color de Dimtfillclr", "Couleur Dimtfillclr", "Dimtfillclr rengi"};
+
+    // Dimtmove - перемещение текста
+    public static readonly string[] DimMoveWithLine = {
+      "Move the dimension line with the text", "Перемещать размерную линию вместе с текстом", "Sposta la linea di quota con il testo",
+      "Maßlinie mit dem Text verschieben", "尺寸线随文字移动", "Mover la línea de cota con el texto",
+      "Déplacer la ligne de cote avec le texte", "Ölçü çizgisini metinle birlikte taşı"};
+
+    public static readonly string[] DimMoveLeader = {
+      "Move the text, add a leader", "Перемещать текст, добавлять выноску", "Sposta il testo, aggiungi una linea direttrice",
+      "Text verschieben, Führungslinie hinzufügen", "移动文字，添加引线", "Mover el texto, añadir una directriz",
+      "Déplacer le texte, ajouter une ligne de repère", "Metni taşı, kılavuz çizgi ekle"};
+
+    public static readonly string[] DimMoveFree = {
+      "Move the text freely without a leader", "Перемещать текст без выноски", "Sposta il testo liberamente senza linea direttrice",
+      "Text frei ohne Führungslinie verschieben", "自由移动文字，不带引线", "Mover el texto libremente sin directriz",
+      "Déplacer le texte librement sans ligne de repère", "Metni kılavuz çizgisiz serbestçe taşı"};
+
+    // Dimlunit, Dimaltu - формат единиц
+    public static readonly string[] DimUnitScientific = {
+      "Scientific (1.55E+01)", "Научные (1.55E+01)", "Scientifiche (1.55E+01)", "Wissenschaftlich (1.55E+01)",
+      "科学 (1.55E+01)", "Científicas (1.55E+01)", "Scientifiques (1.55E+01)", "Bilimsel (1.55E+01)"};
+
+    public static readonly string[] DimUnitDecimal = {
+      "Decimal (15.50)", "Десятичные (15.50)", "Decimali (15.50)", "Dezimal (15.50)",
+      "小数 (15.50)", "Decimales (15.50)", "Décimales (15.50)", "Ondalık (15.50)"};
+
+    public static readonly string[] DimUnitEngineering = {
+      "Engineering (1'-3.50\")", "Инженерные (1'-3.50\")", "Ingegneristiche (1'-3.50\")", "Technisch (1'-3.50\")",
+      "工程 (1'-3.50\")", "Ingeniería (1'-3.50\")", "Ingénierie (1'-3.50\")", "Mühendislik (1'-3.50\")"};
+
+    public static readonly string[] DimUnitArchitectural = {
+      "Architectural (1'-3 1/2\")", "Архитектурные (1'-3 1/2\")", "Architettoniche (1'-3 1/2\")", "Architektonisch (1'-3 1/2\")",
+      "建筑 (1'-3 1/2\")", "Arquitectónicas (1'-3 1/2\")", "Architecturales (1'-3 1/2\")", "Mimari (1'-3 1/2\")"};
+
+    public static readonly string[] DimUnitArchitecturalStacked = {
+      "Architectural with stacked fractions", "Архитектурные с дробями в столбик", "Architettoniche con frazioni impilate",
+      "Architektonisch mit gestapelten Brüchen", "建筑（堆叠分数）", "Arquitectónicas con fracciones apiladas",
+      "Architecturales avec fractions empilées", "Yığılmış kesirli mimari"};
+
+    public static readonly string[] DimUnitFractional = {
+      "Fractional (15 1/2)", "Дробные (15 1/2)", "Frazionarie (15 1/2)", "Bruch (15 1/2)",
+      "分数 (15 1/2)", "Fraccionarias (15 1/2)", "Fractionnaires (15 1/2)", "Kesirli (15 1/2)"};
+
+    public static readonly string[] DimUnitFractionalStacked = {
+      "Fractional with stacked fractions", "Дробные с дробями в столбик", "Frazionarie con frazioni impilate", "Bruch mit gestapelten Brüchen",
+      "分数（堆叠）", "Fraccionarias con fracciones apiladas", "Fractionnaires avec fractions empilées", "Yığılmış kesirli"};
+
+    public static readonly string[] DimUnitWindows = {
+      "Windows desktop (regional settings)", "Рабочий стол Windows (региональные настройки)", "Desktop di Windows (impostazioni internazionali)",
+      "Windows-Desktop (Regionaleinstellungen)", "Windows 桌面（区域设置）", "Escritorio de Windows (configuración regional)",
+      "Bureau Windows (paramètres régionaux)", "Windows masaüstü (bölge ayarları)"};
+
+    // Dimfrac - формат дробей
+    public static readonly string[] DimFracHorizontal = {
+      "Horizontal stacked fraction", "Дробь с горизонтальной чертой", "Frazione impilata orizzontale", "Horizontal gestapelter Bruch",
+      "水平堆叠分数", "Fracción apilada horizontal", "Fraction empilée horizontale", "Yatay yığılmış kesir"};
+
+    public static readonly string[] DimFracDiagonal = {
+      "Diagonal stacked fraction", "Дробь с диагональной чертой", "Frazione impilata diagonale", "Diagonal gestapelter Bruch",
+      "对角堆叠分数", "Fracción apilada diagonal", "Fraction empilée diagonale", "Çapraz yığılmış kesir"};
+
+    public static readonly string[] DimFracNotStacked = {
+      "Not stacked (1/2)", "В строку (1/2)", "Non impilata (1/2)", "Nicht gestapelt (1/2)",
+      "不堆叠 (1/2)", "No apilada (1/2)", "Non empilée (1/2)", "Yığılmamış (1/2)"};
+
+    // Dimaunit - формат углов
+    public static readonly string[] DimAngDegrees = {
+      "Decimal degrees (45.5°)", "Десятичные градусы (45.5°)", "Gradi decimali (45.5°)", "Dezimalgrad (45.5°)",
+      "十进制度数 (45.5°)", "Grados decimales (45.5°)", "Degrés décimaux (45.5°)", "Ondalık derece (45.5°)"};
+
+    public static readonly string[] DimAngDms = {
+      "Degrees minutes seconds (45°30'0\")", "Градусы, минуты, секунды (45°30'0\")", "Gradi primi secondi (45°30'0\")",
+      "Grad Minuten Sekunden (45°30'0\")", "度/分/秒 (45°30'0\")", "Grados minutos segundos (45°30'0\")",
+      "Degrés minutes secondes (45°30'0\")", "Derece dakika saniye (45°30'0\")"};
+
+    public static readonly string[] DimAngGrads = {
+      "Grads (50.5g)", "Грады (50.5g)", "Gradienti (50.5g)", "Neugrad (50.5g)",
+      "百分度 (50.5g)", "Grados centesimales (50.5g)", "Grades (50.5g)", "Grad (50.5g)"};
+
+    public static readonly string[] DimAngRadians = {
+      "Radians (0.79r)", "Радианы (0.79r)", "Radianti (0.79r)", "Bogenmaß (0.79r)",
+      "弧度 (0.79r)", "Radianes (0.79r)", "Radians (0.79r)", "Radyan (0.79r)"};
+
+    public static readonly string[] DimAngSurveyor = {
+      "Surveyor's units (N 45d30' E)", "Топографические единицы (N 45d30' E)", "Unità topografiche (N 45d30' E)",
+      "Vermessungseinheiten (N 45d30' E)", "勘测单位 (N 45d30' E)", "Unidades topográficas (N 45d30' E)",
+      "Unités d'arpentage (N 45d30' E)", "Haritacı birimleri (N 45d30' E)"};
+
+    // Dimtolj - выравнивание допусков
+    public static readonly string[] DimTolBottom = {
+      "Tolerance aligned with the bottom of the main text", "Допуск выровнен по низу основного текста",
+      "Tolleranza allineata alla base del testo principale", "Toleranz am unteren Rand des Haupttextes ausgerichtet",
+      "公差与主文字底部对齐", "Tolerancia alineada con la parte inferior del texto principal",
+      "Tolérance alignée sur le bas du texte principal", "Tolerans ana metnin altına hizalı"};
+
+    public static readonly string[] DimTolMiddle = {
+      "Tolerance aligned with the middle of the main text", "Допуск выровнен по середине основного текста",
+      "Tolleranza allineata al centro del testo principale", "Toleranz an der Mitte des Haupttextes ausgerichtet",
+      "公差与主文字中部对齐", "Tolerancia alineada con el centro del texto principal",
+      "Tolérance alignée sur le milieu du texte principal", "Tolerans ana metnin ortasına hizalı"};
+
+    public static readonly string[] DimTolTop = {
+      "Tolerance aligned with the top of the main text", "Допуск выровнен по верху основного текста",
+      "Tolleranza allineata alla parte superiore del testo principale", "Toleranz am oberen Rand des Haupttextes ausgerichtet",
+      "公差与主文字顶部对齐", "Tolerancia alineada con la parte superior del texto principal",
+      "Tolérance alignée sur le haut du texte principal", "Tolerans ana metnin üstüne hizalı"};
   }
 }
