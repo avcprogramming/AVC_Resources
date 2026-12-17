@@ -1980,16 +1980,16 @@ namespace AVC
       "A>V>C> Program Ayarlarını Yedekle"};
 
     public static readonly string[] McpTip = {
-      "Connecting an AI chat (Cherry Studio and similar) to A>V>C> settings via a local MCP server",
-      "Подключение ИИ-чата (Cherry Studio и аналогов) к настройкам A>V>C> через локальный MCP-сервер",
-      "Collegamento di una chat IA (Cherry Studio e simili) alle impostazioni A>V>C> tramite un server MCP locale",
-      "Verbindung eines KI-Chats (Cherry Studio u. ä.) mit den A>V>C>-Einstellungen über einen lokalen MCP-Server",
-      "通过本地 MCP 服务器将 AI 聊天 (Cherry Studio 等) 连接到 A>V>C> 设置",
-      "Conexión de un chat de IA (Cherry Studio y similares) a la configuración de A>V>C> mediante un servidor MCP local",
-      "Connexion d'un chat IA (Cherry Studio et similaires) aux paramètres A>V>C> via un serveur MCP local",
-      "Bir yapay zekâ sohbetini (Cherry Studio vb.) yerel MCP sunucusu üzerinden A>V>C> ayarlarına bağlama"};
+      "AI assistant in your CAD: describe your task in plain language, and the AI will automatically select and configure the appropriate A>V>C> tools, as well as adjust and fix your drawing.",
+      "ИИ-помощник в вашем CAD: опишите задачу простыми словами — ИИ сам подберет и настроит программы A>V>C>, настроит и исправит чертёж.",
+      "Assistente IA nel tuo CAD: descrivi il compito a parole semplici — l'IA selezionerà e configurerà automaticamente gli strumenti A>V>C> appropriati, oltre a regolare e correggere il disegno.",
+      "KI-Assistent in Ihrem CAD: Beschreiben Sie Ihre Aufgabe in einfacher Sprache, und die KI wählt automatisch die entsprechenden A>V>C>-Werkzeuge aus und konfiguriert sie sowie passt Ihre Zeichnung an und korrigiert sie.",
+      "CAD 中的 AI 助手：用简单的语言描述您的任务，AI 将自动选择和配置适当的 A>V>C> 工具，并调整和修复您的图纸。",
+      "Asistente de IA en su CAD: describa su tarea en lenguaje sencillo, y la IA seleccionará y configurará automáticamente las herramientas A>V>C> apropiadas, así como ajustará y corregirá su dibujo.",
+      "Assistant IA dans votre CAO : décrivez votre tâche en langage clair, et l'IA sélectionnera et configurera automatiquement les outils A>V>C> appropriés, ainsi qu'ajustera et corrigera votre dessin.",
+      "CAD'inizde yapay zekâ asistanı: görevinizi basit bir dille açıklayın, yapay zekâ uygun A>V>C> araçlarını otomatik olarak seçecek ve yapılandıracak, ayrıca çiziminizi ayarlayıp düzeltecektir."};
 
-    // ======================================================================================
+    // ========================================================================================
     // Program Sections =======================================================================
 
     public static readonly string[] Collections = {

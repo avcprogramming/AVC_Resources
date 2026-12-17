@@ -82,6 +82,7 @@
     <Compile Include="Commands\LayL.cs" />
     <Compile Include="Commands\MarkL.cs" />
     <Compile Include="Commands\McpL.cs" />
+    <Compile Include="Commands\McpToolsL.cs" />
     <Compile Include="Commands\MeshCmdL.cs" />
     <Compile Include="Commands\MultiSliceL.cs" />
     <Compile Include="Commands\NumberingL.cs" />
@@ -635,6 +636,9 @@
     <EmbeddedResource Include="Resources\AErase32.png" />
     <EmbeddedResource Include="Resources\AZoom16.png" />
     <EmbeddedResource Include="Resources\AZoom32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Mcp\Update-McpTools.ps1" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

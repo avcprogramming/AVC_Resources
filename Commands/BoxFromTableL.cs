@@ -363,7 +363,7 @@ namespace AVC
 
     public static readonly string[] StyleHint = {
       "Before calling the BoxFromTable command, create an Excel or CSV table with columns:\r\n" +
-        "  ·Shape - solid shape: Box, Cone, Cylinder, Pyramid, Sphere. Another word is the line is ignored.\r\n" +
+        "  ·Shape - solid shape: Box, Cone, Cylinder, Pyramid, Sphere, Wedge, Torus. Another word is the line is ignored.\r\n" +
         "  ·X, Y, Z - insertion coordinates of the minimum point of the box or the center of the base of other shapes.\r\n" +
         "  ·SizeX, SizeY, SizeZ - dimensions of the solid along three axes.\r\n" +
         "  ·RotateX, Y, Z - rotation of the solid around three axes relative to the insertion point. Degrees.\r\n" +
@@ -375,7 +375,7 @@ namespace AVC
         "Instead of creating a solid, you can insert a block, text, or 2D curve into the drawing. Then the columns change their purpose. \r\n" +
         "See the documentation for details.",
       "До вызова команды BoxFromTable создайте таблицу Excel или CSV со столбцами:\r\n" +
-        " ·Shape - форма солида: Box, Cone, Cylinder, Pyramid, Sphere. Другое слово - строка игнорируется.\r\n" +
+        " ·Shape - форма солида: Box, Cone, Cylinder, Pyramid, Sphere, Wedge, Torus. Другое слово - строка игнорируется.\r\n" +
         " ·X, Y, Z - координаты вставки минимальной точки бокса или центра основания других фигур.\r\n" +
         " ·SizeX, SizeY, SizeZ - размеры солида по трем осям.\r\n" +
         " ·RotateX, Y, Z - вращение солида вокруг трех осей относительно точки вставки. Градусы.\r\n" +
@@ -387,7 +387,7 @@ namespace AVC
         "Вместо создания солида можно вставить в чертеж блок, текст, 2D фигуру. Тогда столбцы меняют свое назначение.\r\n" +
         "Подробности смотрите в документации.",
       "Prima di chiamare il comando BoxFromTable, crea una tabella Excel o CSV con colonne:\r\n" +
-        "  ·Forma - forma solida: Box, Cone, Cylinder, Pyramid, Sphere. Un'altra parola è che la linea viene ignorata.\r\n" +
+        "  ·Forma - forma solida: Box, Cone, Cylinder, Pyramid, Sphere, Wedge, Torus. Un'altra parola è che la linea viene ignorata.\r\n" +
         "  ·X, Y, Z - coordinate di inserimento del punto minimo della scatola o del centro della base di altre forme.\r\n" +
         "  ·SizeX, SizeY, SizeZ - dimensioni del solido lungo tre assi.\r\n" +
         "  ·RotateX, Y, Z: rotazione del solido attorno a tre assi rispetto al punto di inserimento. Gradi.\r\n" +
@@ -399,7 +399,7 @@ namespace AVC
         "Invece di creare un solido, puoi inserire un blocco, un testo o una forma 2D nel disegno. Quindi le colonne cambiano il loro scopo. \r\n" +
         "Guarda la documentazione per dettagli.",
       "Erstellen Sie vor dem Aufruf des Befehls BoxFromTable eine Excel- oder CSV-Tabelle mit Spalten:\r\n" +
-        "  ·Shape – feste Form: Box, Cone, Cylinder, Pyramid, Sphere. Ein anderes Wort ist, dass die Zeile ignoriert wird.\r\n" +
+        "  ·Shape – feste Form: Box, Cone, Cylinder, Pyramid, Sphere, Wedge, Torus. Ein anderes Wort ist, dass die Zeile ignoriert wird.\r\n" +
         "  ·X, Y, Z – Einfügekoordinaten des Mindestpunkts des Kastens oder der Mitte der Basis anderer Formen.\r\n" +
         "  ·SizeX, SizeY, SizeZ – Abmessungen des Volumenkörpers entlang dreier Achsen.\r\n" +
         "  ·RotateX, Y, Z – Drehung des Volumenkörpers um drei Achsen relativ zum Einfügepunkt. Abschlüsse.\r\n" +
@@ -411,7 +411,7 @@ namespace AVC
         "Anstatt einen Volumenkörper zu erstellen, können Sie einen Block, Text oder eine 2D-Form in die Zeichnung einfügen. \r\n" +
         "Dann ändern die Säulen ihren Zweck. Einzelheiten finden Sie in der Dokumentation.",
       "在调用 BoxFromTable 命令之前，请创建一个包含列的 Excel 或 CSV 表：\r\n" +
-        "  ·Shape - 实体形状：Box, Cone, Cylinder, Pyramid, Sphere。另一个词是该行被忽略。\r\n" +
+        "  ·Shape - 实体形状：Box, Cone, Cylinder, Pyramid, Sphere, Wedge, Torus。另一个词是该行被忽略。\r\n" +
         "  ·X、Y、Z - 盒子最小点或其他形状底部中心的插入坐标。\r\n" +
         "  ·SizeX、SizeY、SizeZ - 实体沿三个轴的尺寸。\r\n" +
         "  ·RotateX、Y、Z - 实体相对于插入点绕三个轴旋转。度。\r\n" +
@@ -422,7 +422,7 @@ namespace AVC
         "\r\n" +
         "您可以将块、文本或 2D 形状插入到绘图中，而不是创建实体。然后专栏改变了它们的目的。 有关详细信息，请参阅文档。",
       "Antes de llamar al comando BoxFromTable, cree una tabla de Excel o CSV con columnas:\r\n" +  // ES
-        "  ·Shape - forma del sólido: Box, Cone, Cylinder, Pyramid, Sphere. Otra palabra: la línea se ignora.\r\n" +
+        "  ·Shape - forma del sólido: Box, Cone, Cylinder, Pyramid, Sphere, Wedge, Torus. Otra palabra: la línea se ignora.\r\n" +
         "  ·X, Y, Z - coordenadas de inserción del punto mínimo de la caja o del centro de la base de otras formas.\r\n" +
         "  ·SizeX, SizeY, SizeZ - dimensiones del sólido a lo largo de tres ejes.\r\n" +
         "  ·RotateX, Y, Z - rotación del sólido alrededor de tres ejes con respecto al punto de inserción. Grados.\r\n" +
@@ -434,7 +434,7 @@ namespace AVC
         "En lugar de crear un sólido, puede insertar un bloque, texto o curva 2D en el dibujo. Entonces las columnas cambian su propósito. \r\n" +
         "Consulte la documentación para obtener más detalles.",
       "Avant d'appeler la commande BoxFromTable, créez une table Excel ou CSV avec des colonnes :\r\n" +  // FR
-        "  ·Shape - forme solide : Box, Cone, Cylinder, Pyramid, Sphere. Un autre mot : la ligne est ignorée.\r\n" +
+        "  ·Shape - forme solide : Box, Cone, Cylinder, Pyramid, Sphere, Wedge, Torus. Un autre mot : la ligne est ignorée.\r\n" +
         "  ·X, Y, Z - coordonnées d'insertion du point minimum de la boîte ou du centre de la base d'autres formes.\r\n" +
         "  ·SizeX, SizeY, SizeZ - dimensions du solide le long de trois axes.\r\n" +
         "  ·RotateX, Y, Z - rotation du solide autour de trois axes par rapport au point d'insertion. Degrés.\r\n" +
@@ -446,7 +446,7 @@ namespace AVC
         "Au lieu de créer un solide, vous pouvez insérer un bloc, un texte ou une courbe 2D dans le dessin. Ensuite, les colonnes changent de but. \r\n" +
         "Consultez la documentation pour plus de détails.",
       "BoxFromTable komutunu çağırmadan önce, sütunları içeren bir Excel veya CSV tablosu oluşturun:\r\n" +  // TR
-        "  ·Shape - katı şekil: Box, Cone, Cylinder, Pyramid, Sphere. Başka bir kelime: satır yok sayılır.\r\n" +
+        "  ·Shape - katı şekil: Box, Cone, Cylinder, Pyramid, Sphere, Wedge, Torus. Başka bir kelime: satır yok sayılır.\r\n" +
         "  ·X, Y, Z - kutunun minimum noktasının veya diğer şekillerin taban merkezinin ekleme koordinatları.\r\n" +
         "  ·SizeX, SizeY, SizeZ - katının üç eksen boyunca boyutları.\r\n" +
         "  ·RotateX, Y, Z - katının ekleme noktasına göre üç eksen etrafında dönüşü. Derece.\r\n" +

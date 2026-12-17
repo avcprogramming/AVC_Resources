@@ -739,6 +739,60 @@ namespace AVC
       "Prélevez tout ou partie de la somme disponible sur le compte sélectionné et transférez-la à un autre membre de votre équipe projet.",
       "Seçilen hesaptaki bakiyenin tamamını veya bir kısmını alıp proje ekibinizin başka bir üyesine aktarın."};
 
+    public static readonly string[] Dismiss = {
+      "Dismiss",
+      "Уволить",
+      "Licenzia",
+      "Entlassen",
+      "解雇",
+      "Despedir",
+      "Licencier",
+      "İşten çıkar"};
+
+    public static readonly string[] DismissTip = {
+      "Remove the selected employee from your project team. \r\n" +
+        "You will no longer be his manager and will not be able to manage his licenses and balance.\r\n" +
+        "However, the employee will still be able to work with plugins: \r\n" +
+        "his account will be preserved, and his balance and licenses will remain intact.",
+      "Исключить выбранного сотрудника из вашей проектной группы. \r\n" +
+        "Вы перестанете быть его руководителем и не сможете распоряжаться его лицензиями и балансом.\r\n" +
+        "Но сотрудник сохранит возможность работать с плагинами: \r\n" +
+        "его учетная запись сохранится, его баланс и лицензии останутся нетронутыми.",
+      "Rimuovere il dipendente selezionato dal tuo team di progetto. \r\n" +
+        "Non sarai più il suo manager e non potrai gestire le sue licenze e il suo saldo.\r\n" +
+        "Tuttavia, il dipendente sarà ancora in grado di lavorare con i plugin: \r\n" +
+        "il suo account sarà preservato e il suo saldo e le sue licenze rimarranno intatti.",
+      "Entfernen Sie den ausgewählten Mitarbeiter aus Ihrem Projektteam. \r\n" +
+        "Sie werden nicht mehr sein Manager sein und können seine Lizenzen und sein Guthaben nicht verwalten.\r\n" +
+        "Der Mitarbeiter kann jedoch weiterhin mit Plugins arbeiten: \r\n" +
+        "sein Konto wird erhalten bleiben, und sein Guthaben und seine Lizenzen bleiben intakt.",
+      "将所选员工从您的项目团队中移除。 \r\n" +
+         "您将不再是他的经理，并且无法管理他的许可证和余额。\r\n" +
+         "但是，员工仍然可以使用插件工作：\r\n" +
+         "他的帐户将被保留，他的余额和许可证将保持不变。",
+      "Elimine al empleado seleccionado de su equipo de proyecto. \r\n" +
+        "Ya no será su gerente y no podrá administrar sus licencias y saldo.\r\n" +
+        "Sin embargo, el empleado aún podrá trabajar con complementos: \r\n" +
+        "su cuenta se conservará y su saldo y licencias permanecerán intactos.",
+      "Supprimez l'employé sélectionné de votre équipe projet. \r\n" +
+        "Vous ne serez plus son manager et ne pourrez pas gérer ses licences et son solde.\r\n" +
+        "Cependant, l'employé pourra toujours travailler avec les plugins : \r\n" +
+        "son compte sera préservé et son solde et ses licences resteront intacts.",
+      "Seçilen çalışanı proje ekibinizden çıkarın. \r\n" +
+        "Artık onun yöneticisi olmayacaksınız ve lisanslarını ve bakiyesini yönetemeyeceksiniz.\r\n" +
+        "Ancak çalışan, eklentilerle çalışmaya devam edebilecektir: \r\n" +
+        "hesabı korunacak ve bakiyesi ve lisansları sağlam kalacaktır."};
+
+    public static readonly string[] DismissQuery = {
+      "Dismiss {0} from your project team?",
+      "Уволить {0} из вашей проектной группы?",
+      "Licenziare {0} dal tuo team di progetto?",
+      "{0} aus Ihrem Projektteam entlassen?",
+      "将 {0} 从您的项目团队中解雇？",
+      "¿Despedir a {0} de su equipo de proyecto?",
+      "Licencier {0} de votre équipe projet ?",
+      "{0} proje ekibinizden çıkarılsın mı?"};
+
     public static readonly string[] Activation = {
       "Activation",
       "Активация",

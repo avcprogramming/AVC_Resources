@@ -14,6 +14,9 @@ Icons are stored as resources in PNG files. You cannot rename icons - this will 
 # Important note. 
 Do not attempt to run CAD and AVC plugins while Visual Studio or other debuggers are running. Conflicts are possible up to AutoCAD fatalities. Block AVC plugins from loading when you are debugging your plugins.
 
+# MCP tools
+The [Mcp](Mcp/README.md) folder contains the reference of the tools of the MCP server built into the A>V>C> plugin: what an AI assistant can do in CAD and which tools change the drawing. The file is generated from the plugin when the plugins are packed for release, do not edit it by hand.
+
 ----------------------------------------------------------------------------
 # RU
 В данном проекте содержатся строки и иконки для плагинов AVC для AutoCAD и BricsCAD. Проект должен быть скомпилирован для .Net Framework 4.8 (хотя будет использоваться и под AutoCAD 2025 с Net 8.0). Готовую библиотеку следует поместить в папку с основными библиотеками плагина: C:\Users\<user>\AppData\Roaming\Autodesk\ApplicationPlugins\AVC_<plugin>.bundle\Contents\Windows
@@ -30,3 +33,7 @@ Do not attempt to run CAD and AVC plugins while Visual Studio or other debuggers
 
 # Важное примечание. 
 Не пытайтесь запускать CAD и плагины AVC когда работает Visual Studio или другие отладчики. Возможну конфликты вплоть до фаталов AutoCAD. Заблокируйте загрузку плагинов AVC, когда отлаживаете свои плагины.
+
+# Инструменты MCP
+В папке [Mcp](Mcp/README.md) — справочник инструментов MCP-сервера, встроенного в плагин A>V>C>: что ИИ-ассистент может делать в CAD и какие инструменты меняют чертёж. Файл создаётся из плагина при упаковке релиза, вручную не править.
+
