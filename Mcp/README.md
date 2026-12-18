@@ -78,6 +78,7 @@ If CAD is busy or waits for the user (a modal window, the text or table editor),
 Before a series of changes to the drawing or settings call set_ai_status state=working with a short description, so that the user doesn't touch CAD meanwhile, and state=done after the last change, on failure or before asking the user; not needed for read-only queries or a single change.
 Values are invariant, not localized: numbers with a dot; lengths, areas, volumes in drawing units (see drawing_info); angles in radians; lineweight in mm; transparency in percent; enumerations by name; colors ByLayer, ByBlock, ACI 1-255 or r,g,b. Setting names, descriptions and texts are in the plugin UI language: answer the user in the user's language. set_properties creates missing layers, linetypes, materials, styles only with create=true.
 Several CAD windows running: optional 'cad' selects one by process id, CAD name/version (e.g. 'AutoCAD 2025') or name of a drawing open in it (list_instances in more_tools). With one CAD omit it.
+Licenses: settings and styles of not activated commands are read-only; tools that change the drawing (set_properties, create_annotation, create_geometry, transform_entities, copy_blocks, set/create/delete_cad_style, run_command) need AvcPalette, find_entities needs FindName or AvcPalette. The metric of solids (A>V>C> sizes, area, perimeter, volume, weight, cost... in get_properties and get_geometry) and the lay matrix need AvcPalette, Lay, NCP, Saw, DataTable, MatTable, DwgTree, Nesting or AvcNum, the CNC analysis of solids in get_geometry - NCP, unfolds - Unfold (see the tool descriptions). If a tool reports a missing license, tell the user which program includes it; don't reproduce the licensed function with other tools.
 ```
 
 ## Tools
@@ -126,7 +127,7 @@ List styles (named sets of settings) of a command and mark the current one.
 
 ✏️ Changes the drawing, the settings or the CAD state. 
 
-Create a style of a command as a copy of an existing one (default: the current) with all settings and table columns. Numbered styles get key 'key' or the first free key 1-9. For ALD, LeaderUpdate, PlaceLeaders a multileader style is created in the active drawing; 'name' is required. Not current unless current=true; edit it with set_setting style=&lt;key or name>.
+Create a style of a command as a copy of an existing one (default: the current) with all settings and table columns. Numbered styles get key 'key' or the first free key 1-9. For ALD, LeaderUpdate, PlaceLeaders a multileader style is created in the active drawing; 'name' is required. Not current unless current=true; edit it with set_setting style=&lt;key or name>. License: the command itself - styles of not activated commands cannot be changed (see list_commands).
 
 | Argument | Type | Required | Description |
 |---|---|---|---|
@@ -141,7 +142,7 @@ Create a style of a command as a copy of an existing one (default: the current) 
 
 ✏️ Changes the drawing, the settings or the CAD state. 
 
-Make a style of a command current: commands work with the current style, and commands of the same settings group and commands that use this group switch too. For multileader styles (ALD, LeaderUpdate, PlaceLeaders) it sets CMLEADERSTYLE of the active drawing. Call apply_settings after all changes.
+Make a style of a command current: commands work with the current style, and commands of the same settings group and commands that use this group switch too. For multileader styles (ALD, LeaderUpdate, PlaceLeaders) it sets CMLEADERSTYLE of the active drawing. Call apply_settings after all changes. License: the command itself - styles of not activated commands cannot be changed (see list_commands).
 
 | Argument | Type | Required | Description |
 |---|---|---|---|
@@ -153,7 +154,7 @@ Make a style of a command current: commands work with the current style, and com
 
 ✏️ Changes the drawing, the settings or the CAD state. 📦 Rarely needed: called through `more_tools`.
 
-Delete a numbered style of a command with all its settings. Style 1 cannot be deleted. If the current style is deleted, the previous existing style becomes current. Make a backup with export_settings first. Multileader styles are deleted with delete_cad_style kind=MLeaderStyle, not here.
+Delete a numbered style of a command with all its settings. Style 1 cannot be deleted. If the current style is deleted, the previous existing style becomes current. Make a backup with export_settings first. Multileader styles are deleted with delete_cad_style kind=MLeaderStyle, not here. License: the command itself - styles of not activated commands cannot be changed (see list_commands).
 
 | Argument | Type | Required | Description |
 |---|---|---|---|
@@ -175,7 +176,7 @@ Table columns of a style of a table command (DataTable, Saw, DrillTable, MatTabl
 
 ✏️ Changes the drawing, the settings or the CAD state. 
 
-Change table columns of a style (see list_columns). Actions: add - insert a data column at 'index' (1-based, default: last) with 'template', optional 'header' and 'flags' (defaults from the template); update - change header/template/flags of column 'index'; delete - remove column 'index'; move - column 'index' to position 'to'; group - template of the group column (always first, not a data column; empty - no grouping); reset - default columns. Returns the changed column.
+Change table columns of a style (see list_columns). Actions: add - insert a data column at 'index' (1-based, default: last) with 'template', optional 'header' and 'flags' (defaults from the template); update - change header/template/flags of column 'index'; delete - remove column 'index'; move - column 'index' to position 'to'; group - template of the group column (always first, not a data column; empty - no grouping); reset - default columns. Returns the changed column. License: the command itself - styles of not activated commands cannot be changed (see list_commands).
 
 | Argument | Type | Required | Description |
 |---|---|---|---|
@@ -204,7 +205,7 @@ Get current value of one setting, or of all settings of a command if name is omi
 
 ✏️ Changes the drawing, the settings or the CAD state. 
 
-Change settings of a command. Pass name+value for one setting or 'values' object {name: value} for several. Values are strings: numbers with a dot, booleans true/false, enum value names, flags 'A, B' or '+A, -B'. Lengths are in drawing units. The value is validated; the result shows the stored value. Settings of not activated commands cannot be changed. If the settings are shared with or used by other commands, the result warns that the change affects them too. Call apply_settings after all changes.
+Change settings of a command. Pass name+value for one setting or 'values' object {name: value} for several. Values are strings: numbers with a dot, booleans true/false, enum value names, flags 'A, B' or '+A, -B'. Lengths are in drawing units. The value is validated; the result shows the stored value. Settings of not activated commands cannot be changed (License: the command itself). If the settings are shared with or used by other commands, the result warns that the change affects them too. Call apply_settings after all changes.
 
 | Argument | Type | Required | Description |
 |---|---|---|---|
@@ -454,7 +455,7 @@ Read all properties of a CAD style as name = value, (ro) - read-only; details=tr
 
 ✏️ Changes the drawing, the settings or the CAD state. 
 
-Change properties of a CAD style, rename it or make it current. All values are checked first: if any value is wrong nothing is changed. Read the property names and types with get_cad_style. Table cell style properties are set as CellStyle.Property, new cell styles are added with cellStyles.
+Change properties of a CAD style, rename it or make it current. All values are checked first: if any value is wrong nothing is changed. Read the property names and types with get_cad_style. Table cell style properties are set as CellStyle.Property, new cell styles are added with cellStyles. License: AvcPalette (programs Palette, Kit2d, Kit, Pro).
 
 | Argument | Type | Required | Description |
 |---|---|---|---|
@@ -471,7 +472,7 @@ Change properties of a CAD style, rename it or make it current. All values are c
 
 ✏️ Changes the drawing, the settings or the CAD state. 
 
-Create a CAD style as a copy of an existing style (default: the current or standard one) and optionally set its properties and make it current. Annotation scales are created by name like 1:50.
+Create a CAD style as a copy of an existing style (default: the current or standard one) and optionally set its properties and make it current. Annotation scales are created by name like 1:50. License: AvcPalette (programs Palette, Kit2d, Kit, Pro).
 
 | Argument | Type | Required | Description |
 |---|---|---|---|
@@ -488,7 +489,7 @@ Create a CAD style as a copy of an existing style (default: the current or stand
 
 ✏️ Changes the drawing, the settings or the CAD state. 📦 Rarely needed: called through `more_tools`.
 
-Delete an unused CAD style. Current, built-in and used styles are not deleted. Deleting a style removes it only from this drawing.
+Delete an unused CAD style. Current, built-in and used styles are not deleted. Deleting a style removes it only from this drawing. License: AvcPalette (programs Palette, Kit2d, Kit, Pro).
 
 | Argument | Type | Required | Description |
 |---|---|---|---|
@@ -499,7 +500,7 @@ Delete an unused CAD style. Current, built-in and used styles are not deleted. D
 
 ### get_properties
 
-Read properties of drawing objects as in the A>V>C> properties palette: entities, blocks, layers, layouts, groups, materials, styles, the drawing itself. Output: name = value, (ro) - read-only. Several objects of one type are summarized: equal values once, different ones \*varies\*. With 'cells' - texts and properties of table cells, rows and columns.
+Read properties of drawing objects as in the A>V>C> properties palette: entities, blocks, layers, layouts, groups, materials, styles, the drawing itself. Output: name = value, (ro) - read-only. Several objects of one type are summarized: equal values once, different ones \*varies\*. With 'cells' - texts and properties of table cells, rows and columns. No license, but the metric of solids (Length, Width, Thickness, Area, Perimeter, Volume, Weight, Cost, Technology...) is shown only with a license for AvcPalette, Lay, NCP, Saw, DataTable, MatTable, DwgTree, Nesting or AvcNum (programs Palette, Lay, NCPrepare, Saw, DataTable, MatTable, DwgTree, Nesting, Numbering, Kit2d, Kit, Pro).
 
 | Argument | Type | Required | Description |
 |---|---|---|---|
@@ -517,7 +518,7 @@ Read properties of drawing objects as in the A>V>C> properties palette: entities
 
 ✏️ Changes the drawing, the settings or the CAD state. 
 
-Change properties of drawing objects as in the A>V>C> properties palette (the same values for all objects). All values are checked first: if any value is wrong nothing is changed. Read property names with get_properties. Hatch pattern, gradient type and boundaries are read-only: change them with HATCHEDIT in CAD. With 'cells' - change text, formulas and properties of table cells, rows and columns (Borders.X and Margins set all 4 sides; Merged=true merges the range; locked cells need ContentLocked=false / FormatLocked=false in the same values).
+Change properties of drawing objects as in the A>V>C> properties palette (the same values for all objects). All values are checked first: if any value is wrong nothing is changed. Read property names with get_properties. Hatch pattern, gradient type and boundaries are read-only: change them with HATCHEDIT in CAD. With 'cells' - change text, formulas and properties of table cells, rows and columns (Borders.X and Margins set all 4 sides; Merged=true merges the range; locked cells need ContentLocked=false / FormatLocked=false in the same values). License: AvcPalette (programs Palette, Kit2d, Kit, Pro).
 
 | Argument | Type | Required | Description |
 |---|---|---|---|
@@ -550,7 +551,7 @@ Select objects of the active drawing by handles. Entities of the current space a
 
 ### find_entities
 
-Find entities in all spaces and blocks: by A>V>C> Name, Kind and Info (substrings or wildcards) and/or by type, layer, owner, style. Without all=true only entities with A>V>C> names. Results are paged (offset, limit); count=type|layer|owner returns only numbers of found objects (then offset, limit page the groups, default limit 30).
+Find entities in all spaces and blocks: by A>V>C> Name, Kind and Info (substrings or wildcards) and/or by type, layer, owner, style. Without all=true only entities with A>V>C> names. Results are paged (offset, limit); count=type|layer|owner returns only numbers of found objects (then offset, limit page the groups, default limit 30). License: FindName or AvcPalette (programs FindName, Palette, Kit2d, Kit, Pro).
 
 | Argument | Type | Required | Description |
 |---|---|---|---|
@@ -631,7 +632,7 @@ Find named objects of a drawing by type, name and description: layers, blocks, l
 
 ✏️ Changes the drawing, the settings or the CAD state. 
 
-Run a CAD command line in the active drawing and report what happened: command line output, commands with their status, created, modified and erased objects, changed system variables. Space or line break acts as Enter (in text prompts only a line break); add line breaks to finish commands that repeat prompts. Use English names with \_ (\_LINE, option \_C) and - for command line versions without dialogs (-LAYER). Dialogs are off (FILEDIA=0, CMDDIA=0): file names are asked in the command line. Blocked: AutoLISP expressions, scripts, loading code and applications (APPLOAD, NETLOAD, VBA, VLISP), operating system commands (including PGP), external programs and hyperlinks, SECURITYOPTIONS, QSAVE of an unnamed drawing; change system variables only with set_sysvar (direct changes are restored). Save, close, export or overwrite files only at the user's request; open drawings with open_drawing. handles are selected before the command (pickfirst), including non-entities such as layers, blocks, styles for A>V>C> commands (e.g. AErase deletes selected layers and blocks with their contents). A command waiting for user input is cancelled after the timeout. If a dialog or the text or table editor opens, run_command returns at once while the commands keep running (the timeout is paused until the user closes it): tell the user and, in the same turn, wait for the result with cad_status wait=30.
+Run a CAD command line in the active drawing and report what happened: command line output, commands with their status, created, modified and erased objects, changed system variables. Space or line break acts as Enter (in text prompts only a line break); add line breaks to finish commands that repeat prompts. Use English names with \_ (\_LINE, option \_C) and - for command line versions without dialogs (-LAYER). Dialogs are off (FILEDIA=0, CMDDIA=0): file names are asked in the command line. Blocked: AutoLISP expressions, scripts, loading code and applications (APPLOAD, NETLOAD, VBA, VLISP), operating system commands (including PGP), external programs and hyperlinks, SECURITYOPTIONS, QSAVE of an unnamed drawing; change system variables only with set_sysvar (direct changes are restored). Save, close, export or overwrite files only at the user's request; open drawings with open_drawing. handles are selected before the command (pickfirst), including non-entities such as layers, blocks, styles for A>V>C> commands (e.g. AErase deletes selected layers and blocks with their contents). A command waiting for user input is cancelled after the timeout. If a dialog or the text or table editor opens, run_command returns at once while the commands keep running (the timeout is paused until the user closes it): tell the user and, in the same turn, wait for the result with cad_status wait=30. License: AvcPalette (programs Palette, Kit2d, Kit, Pro). A>V>C> commands also check their own licenses.
 
 | Argument | Type | Required | Description |
 |---|---|---|---|
@@ -657,7 +658,7 @@ What CAD is doing now: idle, a running command and its duration, a command waiti
 
 ✏️ Changes the drawing, the settings or the CAD state. 
 
-Create an annotation in a drawing: Text, MText, MLeader, dimensions (Linear, Aligned, Angular, Angular3Point, Radial, Diametric, Ordinate, Arc) or Table, with a CAD style (list_cad_styles) and optional properties. Points by type: Text, MText - insertion point; MLeader - arrow, content point, more arrows; Linear, Aligned - two extension line points and a dimension line point; Angular - start and end of line 1, of line 2, arc point; Angular3Point - center, two points, arc point; Radial - center, point on the curve; Diametric - two opposite points on the circle; Ordinate - feature point, leader end point; Arc - center, arc start, arc end, dimension arc point; Table - top left corner. values are set afterwards like set_properties (read names with get_properties): if a value is wrong nothing is created.
+Create an annotation in a drawing: Text, MText, MLeader, dimensions (Linear, Aligned, Angular, Angular3Point, Radial, Diametric, Ordinate, Arc) or Table, with a CAD style (list_cad_styles) and optional properties. Points by type: Text, MText - insertion point; MLeader - arrow, content point, more arrows; Linear, Aligned - two extension line points and a dimension line point; Angular - start and end of line 1, of line 2, arc point; Angular3Point - center, two points, arc point; Radial - center, point on the curve; Diametric - two opposite points on the circle; Ordinate - feature point, leader end point; Arc - center, arc start, arc end, dimension arc point; Table - top left corner. values are set afterwards like set_properties (read names with get_properties): if a value is wrong nothing is created. License: AvcPalette (programs Palette, Kit2d, Kit, Pro).
 
 | Argument | Type | Required | Description |
 |---|---|---|---|
@@ -686,12 +687,12 @@ Create an annotation in a drawing: Text, MText, MLeader, dimensions (Linear, Ali
 
 ✏️ Changes the drawing, the settings or the CAD state. 
 
-Create geometry by exact data in one undo step: curves, regions, solids, hatches, wipeouts, points, rays, xlines and solid primitives. Prefer it to drawing commands: no object snaps, UCS or prompts. Contours: vertices "x,y[,bulge]" in the object's ECS, bulge of the segment to the next vertex = tan(arc angle/4), positive counterclockwise (the get_geometry format; a circle - 2 vertices with bulge 1). Types and fields: Polyline (vertices, closed), Curve (Line, Arc, Circle or Polyline by the vertices), Circle (center, radius), Polyline3d (points, closed); closed contours with holes: Region, Solid (extruded by thickness along ECS Z, negative - back), Hatch (pattern, scale, angle), Wipeout (no holes, arcs become segments); Point (points; pointStyle, pointSize - PDMODE, PDSIZE of the drawing), Ray and XLine (basePoint, secondPoint or direction); primitives with rotation rx,ry,rz in degrees about position (X, then Y, then Z): Box, Wedge (position - corner, size sx,sy,sz; the vertical face at the corner, the slope goes down along +X), Cylinder, Cone (position - base center, radius and height or size dx,dy,height for an elliptic base, Cone topRadius - frustum), Pyramid (base center, radius, height, sides 3-32, topRadius), Sphere (center = position, radius), Torus (position, radius to the tube center, tubeRadius); name, kind, info, material, texture - A>V>C> part properties of primitives. ecs - ECS->WCS matrix by rows (as get_geometry returns) for any type: coordinates are in it; default WCS. values are set afterwards like set_properties. If any object is wrong nothing is created.
+Create geometry by exact data in one undo step: curves, regions, solids, hatches, wipeouts, points, rays, xlines and solid primitives. Prefer it to drawing commands: no object snaps, UCS or prompts. Contours: vertices "x,y[,bulge]" in the object's ECS, bulge of the segment to the next vertex = tan(arc angle/4), positive counterclockwise (the get_geometry format; a circle - 2 vertices with bulge 1). Types and fields: Polyline (vertices, closed), Curve (Line, Arc, Circle or Polyline by the vertices), Circle (center, radius), Polyline3d (points, closed); closed contours with holes: Region, Solid (extruded by thickness along ECS Z, negative - back), Hatch (pattern, scale, angle), Wipeout (no holes, arcs become segments); Point (points; pointStyle, pointSize - PDMODE, PDSIZE of the drawing), Ray and XLine (basePoint, secondPoint or direction); primitives with rotation rx,ry,rz in degrees about position (X, then Y, then Z): Box, Wedge (position - corner, size sx,sy,sz; the vertical face at the corner, the slope goes down along +X), Cylinder, Cone (position - base center, radius and height or size dx,dy,height for an elliptic base, Cone topRadius - frustum), Pyramid (base center, radius, height, sides 3-32, topRadius), Sphere (center = position, radius), Torus (position, radius to the tube center, tubeRadius); name, kind, info, material, texture - A>V>C> part properties of primitives. ecs - ECS->WCS matrix by rows (as get_geometry returns) for any type: coordinates are in it; default WCS. values are set afterwards like set_properties. If any object is wrong nothing is created. License: AvcPalette (programs Palette, Kit2d, Kit, Pro).
 
 | Argument | Type | Required | Description |
 |---|---|---|---|
 | `objects` | array of objects | yes | Objects to create |
-| `objects[].type` | string | yes | Polyline, Curve, Circle, Polyline3d, Region, Solid, Hatch, Wipeout, Point, Ray, XLine, Box, Wedge, Cylinder, Cone, Pyramid, Sphere, Torus |
+| `objects[].type` | string | yes | aOJ, aOj, aOK, aOk, aOL, aOl, aOM, aOm, aON, aOn, aOO, aOo, aOP, aOp, aOQ, aOq, aOR, aOr |
 | `objects[].vertices` | array of strings |  | Contour vertices "x,y[,bulge]" in ECS |
 | `objects[].closed` | boolean |  | Polyline, Curve, Polyline3d: closed. Default: false |
 | `objects[].holes` | array of arrays |  | Region, Solid, Hatch: inner contours, each - vertices "x,y[,bulge]" |
@@ -734,7 +735,7 @@ Create geometry by exact data in one undo step: curves, regions, solids, hatches
 
 ✏️ Changes the drawing, the settings or the CAD state. 📦 Rarely needed: called through `more_tools`.
 
-Transform entities by a matrix or by scale, rotate, mirror, move (applied in this order about basePoint). One undo step ATransform. Non-uniform scaling fails for circles, arcs, texts and blocks with such restriction. Mirrored texts follow MIRRTEXT only in the MIRROR command: here they are mirrored as geometry.
+Transform entities by a matrix or by scale, rotate, mirror, move (applied in this order about basePoint). One undo step ATransform. Non-uniform scaling fails for circles, arcs, texts and blocks with such restriction. Mirrored texts follow MIRRTEXT only in the MIRROR command: here they are mirrored as geometry. License: AvcPalette (programs Palette, Kit2d, Kit, Pro).
 
 | Argument | Type | Required | Description |
 |---|---|---|---|
@@ -754,7 +755,7 @@ Transform entities by a matrix or by scale, rotate, mirror, move (applied in thi
 
 ✏️ Changes the drawing, the settings or the CAD state. 📦 Rarely needed: called through `more_tools`.
 
-Copy block definitions with their nested blocks, layers and styles from another drawing or template (DWG, DWT, DXF) keeping the face colors of solids. Without 'blocks' lists the blocks of the file. Existing blocks are kept unless overwrite=true (then their references show the new contents). A name equal to the file name copies its model space as a block.
+Copy block definitions with their nested blocks, layers and styles from another drawing or template (DWG, DWT, DXF) keeping the face colors of solids. Without 'blocks' lists the blocks of the file. Existing blocks are kept unless overwrite=true (then their references show the new contents). A name equal to the file name copies its model space as a block. License: AvcPalette (programs Palette, Kit2d, Kit, Pro).
 
 | Argument | Type | Required | Description |
 |---|---|---|---|
@@ -767,7 +768,7 @@ Copy block definitions with their nested blocks, layers and styles from another 
 
 ### get_geometry
 
-Geometry of entities, coordinates in WCS. Several entities: only extents (min, max, size) of each one and the total. One entity: extents and by its type: 2D objects (curves, texts, dimensions, multileaders, hatches, regions, wipeouts...) - ECS: the plane of the 2D coordinates with the matrix ECS->WCS (WCS point = matrix x (x, y, 0, 1)); planar curves - the curve as a polyline in ECS: vertices x,y[,bulge], bulge = tan(arc angle/4) of the segment from this vertex, + counterclockwise; splines and ellipses are approximated within tolerance; dimensions and multileaders - text extents (block extents for a block multileader); hatches, regions, wipeouts - boundaries as polylines in ECS split into outer ones and inner ones (holes); meshes - vertices; 3D solids - lay matrix (WCS->laid part, as A>V>C> lays parts) and the analysis of the laid part as for CNC (in analysis coordinates with its own matrix): outline, windows, planes (tops, bottoms, dadoes, islands, slopes), edges, drills, 3D surfaces; sweep solids (bent parts) - instead of the analysis the flat unfold as the LAY command makes it (in its own 2D coordinates, extents min at the origin): outside contour, holes, contours of faces laid into holes, joint lines, other contours; rays and xlines - base point and direction.
+Geometry of entities, coordinates in WCS. Several entities: only extents (min, max, size) of each one and the total. One entity: extents and by its type: 2D objects (curves, texts, dimensions, multileaders, hatches, regions, wipeouts...) - ECS: the plane of the 2D coordinates with the matrix ECS->WCS (WCS point = matrix x (x, y, 0, 1)); planar curves - the curve as a polyline in ECS: vertices x,y[,bulge], bulge = tan(arc angle/4) of the segment from this vertex, + counterclockwise; splines and ellipses are approximated within tolerance; dimensions and multileaders - text extents (block extents for a block multileader); hatches, regions, wipeouts - boundaries as polylines in ECS split into outer ones and inner ones (holes); meshes - vertices; 3D solids - lay matrix (WCS->laid part, as A>V>C> lays parts) and the analysis of the laid part as for CNC (in analysis coordinates with its own matrix): outline, windows, planes (tops, bottoms, dadoes, islands, slopes), edges, drills, 3D surfaces; sweep solids (bent parts) - instead of the analysis the flat unfold as the LAY command makes it (in its own 2D coordinates, extents min at the origin): outside contour, holes, contours of faces laid into holes, joint lines, other contours; rays and xlines - base point and direction. License: A>V>C> sizes and the lay matrix of solids - AvcPalette, Lay, NCP, Saw, DataTable, MatTable, DwgTree, Nesting or AvcNum (programs Palette, Lay, NCPrepare, Saw, DataTable, MatTable, DwgTree, Nesting, Numbering, Kit2d, Kit, Pro), their CNC analysis - NCP (programs NCPrepare, Kit2d, Pro), the unfold of sweep solids - Unfold (programs Unfold, Kit2d, Kit, Pro); the rest needs no license.
 
 | Argument | Type | Required | Description |
 |---|---|---|---|
