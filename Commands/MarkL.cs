@@ -389,15 +389,277 @@ namespace AVC
         "Geçerli stili kullanmak için boş bırakın." };
 
     public static readonly string[] OnXYTip = {
-      "Project the mark's location on the XY plane of the current coordinate system.",
-      "Проецировать точку расположения метки на плоскость XY текущей системы координат.",
-      "Proiettare la posizione del segno sul piano XY del sistema di coordinate corrente.",
-      "Projizieren Sie die Position der Markierung auf die \r\n" +
-        "XY-Ebene des aktuellen Koordinatensystems.",
-      "将标记的位置投影到当前坐标系的 XY 平面上。",
-      "Proyectar la ubicación de la marca en el plano XY del sistema de coordenadas actual.",  // ES
-      "Projeter l'emplacement de la marque sur le plan XY du système de coordonnées actuel.",  // FR
-      "İşaretin konumunu geçerli koordinat sisteminin XY düzlemine yansıtın." };  // TR
+      "Obsolete: use the ZPosition setting = Zero.\r\n" +
+        "Project the mark's location on the XY plane of the mark's coordinate system.",
+      "Устарело: используйте настройку ZPosition = Zero.\r\n" +
+        "Проецировать точку расположения метки на плоскость XY системы координат метки.",
+      "Obsoleto: usare l'impostazione ZPosition = Zero.\r\n" +
+        "Proiettare la posizione del segno sul piano XY del sistema di coordinate del segno.",
+      "Veraltet: verwenden Sie die Einstellung ZPosition = Zero.\r\n" +
+        "Projizieren Sie die Position der Markierung auf die \r\n" +
+        "XY-Ebene des Koordinatensystems der Markierung.",
+      "已过时：请使用设置 ZPosition = Zero。\r\n" +
+        "将标记的位置投影到标记坐标系的 XY 平面上。",
+      "Obsoleto: use el ajuste ZPosition = Zero.\r\n" +  // ES
+        "Proyectar la ubicación de la marca en el plano XY del sistema de coordenadas de la marca.",
+      "Obsolète : utilisez le paramètre ZPosition = Zero.\r\n" +  // FR
+        "Projeter l'emplacement de la marque sur le plan XY du système de coordonnées de la marque.",
+      "Eski: ZPosition = Zero ayarını kullanın.\r\n" +  // TR
+        "İşaretin konumunu işaretin koordinat sisteminin XY düzlemine yansıtın." };
+
+    public static readonly string[] GbZPositionText = {
+      "Position along Z",
+      "Положение по Z",
+      "Posizione lungo Z",
+      "Position entlang Z",
+      "沿 Z 轴位置",
+      "Posición a lo largo de Z",                      // ES
+      "Position selon Z",                              // FR
+      "Z boyunca konum" };                             // TR
+
+    public static readonly string[] GbZPositionTip = {
+      "Position of the marks in the model along the Z axis.\r\n" +
+        "Info points always use the WCS and are placed in the model.\r\n" +
+        "Labels and blocks placed in the model use the current UCS,\r\n" +
+        "blocks placed in the model through a viewport use the WCS.\r\n" +
+        "Does not affect marks placed on paper.",
+      "Положение меток в модели по оси Z.\r\n" +
+        "Инфо-точки всегда используют МСК и расставляются в модели.\r\n" +
+        "Бирки и блоки в модели используют текущую ПСК,\r\n" +
+        "блоки, расставляемые в модели через видовой экран, используют МСК.\r\n" +
+        "На метки, расставляемые на бумагу, не влияет.",
+      "Posizione dei segni nel modello lungo l'asse Z.\r\n" +
+        "I punti info usano sempre il WCS e vengono posizionati nel modello.\r\n" +
+        "Etichette e blocchi nel modello usano l'UCS corrente,\r\n" +
+        "i blocchi posizionati nel modello tramite una finestra usano il WCS.\r\n" +
+        "Non influisce sui segni posizionati sulla carta.",
+      "Position der Markierungen im Modell entlang der Z-Achse.\r\n" +
+        "Infopunkte verwenden immer das WKS und werden im Modell platziert.\r\n" +
+        "Beschriftungen und Blöcke im Modell verwenden das aktuelle BKS,\r\n" +
+        "über ein Ansichtsfenster im Modell platzierte Blöcke verwenden das WKS.\r\n" +
+        "Wirkt sich nicht auf Markierungen auf dem Papier aus.",
+      "模型中标记沿 Z 轴的位置。\r\n" +
+        "信息点始终使用 WCS 并放置在模型中。\r\n" +
+        "模型中的标签和块使用当前 UCS，\r\n" +
+        "通过视口放置在模型中的块使用 WCS。\r\n" +
+        "不影响放置在图纸上的标记。",
+      "Posición de las marcas en el modelo a lo largo del eje Z.\r\n" +  // ES
+        "Los puntos de información siempre usan el SCU y se colocan en el modelo.\r\n" +
+        "Las etiquetas y bloques en el modelo usan el SCP actual,\r\n" +
+        "los bloques colocados en el modelo a través de una ventana usan el SCU.\r\n" +
+        "No afecta a las marcas colocadas en el papel.",
+      "Position des marques dans le modèle selon l'axe Z.\r\n" +  // FR
+        "Les points d'info utilisent toujours le SCG et sont placés dans le modèle.\r\n" +
+        "Les étiquettes et blocs dans le modèle utilisent le SCU courant,\r\n" +
+        "les blocs placés dans le modèle via une fenêtre utilisent le SCG.\r\n" +
+        "N'affecte pas les marques placées sur le papier.",
+      "İşaretlerin modelde Z ekseni boyunca konumu.\r\n" +  // TR
+        "Bilgi noktaları her zaman WCS kullanır ve modele yerleştirilir.\r\n" +
+        "Modeldeki etiketler ve bloklar geçerli UCS'yi kullanır,\r\n" +
+        "modele bir görünüm penceresi aracılığıyla yerleştirilen bloklar WCS kullanır.\r\n" +
+        "Kağıda yerleştirilen işaretleri etkilemez." };
+
+    public static readonly string[] ZCenterText = {
+      "In the center",
+      "В центре",
+      "Al centro",
+      "In der Mitte",
+      "在中心",
+      "En el centro",                                  // ES
+      "Au centre",                                     // FR
+      "Merkezde" };                                    // TR
+
+    public static readonly string[] ZCenterTip = {
+      "The mark stays at the Z of the center of the object extents\r\n" +
+        "(in the coordinate system of the mark).",
+      "Метка остается на уровне центра габаритов объекта по Z\r\n" +
+        "(в системе координат метки).",
+      "Il segno resta alla Z del centro dell'ingombro dell'oggetto\r\n" +
+        "(nel sistema di coordinate del segno).",
+      "Die Markierung bleibt auf der Z-Höhe der Mitte der Objektabmessungen\r\n" +
+        "(im Koordinatensystem der Markierung).",
+      "标记保持在对象范围中心的 Z 位置\r\n" +
+        "（在标记坐标系中）。",
+      "La marca permanece en la Z del centro de las dimensiones del objeto\r\n" +  // ES
+        "(en el sistema de coordenadas de la marca).",
+      "La marque reste au Z du centre de l'encombrement de l'objet\r\n" +  // FR
+        "(dans le système de coordonnées de la marque).",
+      "İşaret, nesne boyutlarının merkezinin Z konumunda kalır\r\n" +  // TR
+        "(işaretin koordinat sisteminde)." };
+
+    public static readonly string[] ZTopText = {
+      "On top",
+      "Поверх",
+      "Sopra",
+      "Oben auf",
+      "在顶部",
+      "Encima",                                        // ES
+      "Par-dessus",                                    // FR
+      "Üstte" };                                       // TR
+
+    public static readonly string[] ZTopTip = {
+      "The mark is raised along +Z above the highest point of the object extents\r\n" +
+        "(in the coordinate system of the mark), so it is visible in the top view.",
+      "Метка поднимается по +Z выше самой верхней точки габаритов объекта\r\n" +
+        "(в системе координат метки), чтобы быть видной на виде сверху.",
+      "Il segno viene sollevato lungo +Z sopra il punto più alto dell'ingombro dell'oggetto\r\n" +
+        "(nel sistema di coordinate del segno), per essere visibile nella vista dall'alto.",
+      "Die Markierung wird entlang +Z über den höchsten Punkt der Objektabmessungen angehoben\r\n" +
+        "(im Koordinatensystem der Markierung), damit sie in der Draufsicht sichtbar ist.",
+      "标记沿 +Z 抬高到对象范围最高点之上\r\n" +
+        "（在标记坐标系中），以便在俯视图中可见。",
+      "La marca se eleva a lo largo de +Z por encima del punto más alto del objeto\r\n" +  // ES
+        "(en el sistema de coordenadas de la marca), para que sea visible en la vista superior.",
+      "La marque est élevée selon +Z au-dessus du point le plus haut de l'objet\r\n" +  // FR
+        "(dans le système de coordonnées de la marque), pour être visible en vue de dessus.",
+      "İşaret, +Z boyunca nesnenin en yüksek noktasının üzerine kaldırılır\r\n" +  // TR
+        "(işaretin koordinat sisteminde), böylece üstten görünümde görünür." };
+
+    public static readonly string[] ZZeroText = {
+      "Z = 0",
+      "Z = 0",
+      "Z = 0",
+      "Z = 0",
+      "Z = 0",
+      "Z = 0",                                         // ES
+      "Z = 0",                                         // FR
+      "Z = 0" };                                       // TR
+
+    public static readonly string[] ZZeroTip = {
+      "Project the mark's location on the XY plane of the mark's coordinate system:\r\n" +
+        "WCS for info points and for blocks placed through a viewport,\r\n" +
+        "current UCS for labels and blocks in the model.",
+      "Проецировать точку расположения метки на плоскость XY системы координат метки:\r\n" +
+        "МСК для инфо-точек и для блоков, расставляемых через видовой экран,\r\n" +
+        "текущая ПСК для бирок и блоков в модели.",
+      "Proiettare la posizione del segno sul piano XY del sistema di coordinate del segno:\r\n" +
+        "WCS per i punti info e per i blocchi posizionati tramite una finestra,\r\n" +
+        "UCS corrente per etichette e blocchi nel modello.",
+      "Die Position der Markierung auf die XY-Ebene ihres Koordinatensystems projizieren:\r\n" +
+        "WKS für Infopunkte und über ein Ansichtsfenster platzierte Blöcke,\r\n" +
+        "aktuelles BKS für Beschriftungen und Blöcke im Modell.",
+      "将标记的位置投影到标记坐标系的 XY 平面上：\r\n" +
+        "信息点和通过视口放置的块使用 WCS，\r\n" +
+        "模型中的标签和块使用当前 UCS。",
+      "Proyectar la ubicación de la marca en el plano XY de su sistema de coordenadas:\r\n" +  // ES
+        "SCU para puntos de información y bloques colocados a través de una ventana,\r\n" +
+        "SCP actual para etiquetas y bloques en el modelo.",
+      "Projeter l'emplacement de la marque sur le plan XY de son système de coordonnées :\r\n" +  // FR
+        "SCG pour les points d'info et les blocs placés via une fenêtre,\r\n" +
+        "SCU courant pour les étiquettes et blocs dans le modèle.",
+      "İşaretin konumunu kendi koordinat sisteminin XY düzlemine yansıtın:\r\n" +  // TR
+        "bilgi noktaları ve görünüm penceresi aracılığıyla yerleştirilen bloklar için WCS,\r\n" +
+        "modeldeki etiketler ve bloklar için geçerli UCS." };
+
+    public static readonly string[] MoveToPartText = {
+      "Move onto the part",
+      "Сдвигать на деталь",
+      "Sposta sulla parte",
+      "Auf das Teil verschieben",
+      "移到零件上",
+      "Mover sobre la pieza",                          // ES
+      "Déplacer sur la pièce",                         // FR
+      "Parçanın üzerine taşı" };                       // TR
+
+    public static readonly string[] MoveToPartTip = {
+      "For solids, blocks and closed curves: the visible contours of the top view\r\n" +
+        "(in the coordinate system of the mark) are used.\r\n" +
+        "If the mark placed in the center of the object goes beyond the outer contour\r\n" +
+        "or crosses any visible inner contour, the mark is moved\r\n" +
+        "to the center of the largest free rectangle inside the part.\r\n" +
+        "The mark is also kept out of windows - inner contours through which no solid is visible.",
+      "Для солидов, блоков и замкнутых кривых: используются видимые контуры вида сверху\r\n" +
+        "(в системе координат метки).\r\n" +
+        "Если метка, установленная в центр объекта, выходит за наружный контур\r\n" +
+        "или пересекает какой-либо видимый внутренний контур, то метка переносится\r\n" +
+        "в центр наибольшего свободного прямоугольника внутри детали.\r\n" +
+        "Метка также не ставится в окна - внутренние контуры, сквозь которые не видно солидов.",
+      "Per solidi, blocchi e curve chiuse: si usano i contorni visibili della vista dall'alto\r\n" +
+        "(nel sistema di coordinate del segno).\r\n" +
+        "Se il segno posto al centro dell'oggetto esce dal contorno esterno\r\n" +
+        "o interseca un contorno interno visibile, il segno viene spostato\r\n" +
+        "al centro del più grande rettangolo libero all'interno della parte.\r\n" +
+        "Il segno non viene posto nelle finestre - contorni interni attraverso i quali non si vede alcun solido.",
+      "Für Volumenkörper, Blöcke und geschlossene Kurven: Es werden die sichtbaren Konturen\r\n" +
+        "der Draufsicht (im Koordinatensystem der Markierung) verwendet.\r\n" +
+        "Wenn die in der Objektmitte platzierte Markierung über die Außenkontur hinausragt\r\n" +
+        "oder eine sichtbare Innenkontur schneidet, wird sie\r\n" +
+        "in die Mitte des größten freien Rechtecks innerhalb des Teils verschoben.\r\n" +
+        "Die Markierung wird nicht in Fenster gesetzt - Innenkonturen, durch die kein Volumenkörper sichtbar ist.",
+      "对于实体、块和闭合曲线：使用俯视图的可见轮廓（在标记坐标系中）。\r\n" +
+        "如果放置在对象中心的标记超出外轮廓或与任何可见内轮廓相交，\r\n" +
+        "则将标记移动到零件内部最大空闲矩形的中心。\r\n" +
+        "标记也不会放入窗口（透过其看不到任何实体的内轮廓）。",
+      "Para sólidos, bloques y curvas cerradas: se usan los contornos visibles de la vista superior\r\n" +  // ES
+        "(en el sistema de coordenadas de la marca).\r\n" +
+        "Si la marca colocada en el centro del objeto sale del contorno exterior\r\n" +
+        "o cruza algún contorno interior visible, la marca se mueve\r\n" +
+        "al centro del mayor rectángulo libre dentro de la pieza.\r\n" +
+        "La marca tampoco se coloca en ventanas: contornos interiores a través de los cuales no se ve ningún sólido.",
+      "Pour les solides, blocs et courbes fermées : les contours visibles de la vue de dessus\r\n" +  // FR
+        "(dans le système de coordonnées de la marque) sont utilisés.\r\n" +
+        "Si la marque placée au centre de l'objet dépasse le contour extérieur\r\n" +
+        "ou coupe un contour intérieur visible, la marque est déplacée\r\n" +
+        "au centre du plus grand rectangle libre à l'intérieur de la pièce.\r\n" +
+        "La marque n'est pas placée dans les fenêtres - contours intérieurs à travers lesquels aucun solide n'est visible.",
+      "Katılar, bloklar ve kapalı eğriler için: üstten görünümün görünür konturları\r\n" +  // TR
+        "(işaretin koordinat sisteminde) kullanılır.\r\n" +
+        "Nesnenin merkezine yerleştirilen işaret dış konturun dışına taşarsa\r\n" +
+        "veya görünür bir iç konturu keserse, işaret\r\n" +
+        "parçanın içindeki en büyük boş dikdörtgenin merkezine taşınır.\r\n" +
+        "İşaret pencerelere de konmaz - içinden hiçbir katının görünmediği iç konturlar." };
+
+    public static readonly string[] ShrinkText = {
+      "Shrink if it doesn't fit",
+      "Уменьшать, если не лезет",
+      "Riduci se non entra",
+      "Verkleinern, wenn es nicht passt",
+      "放不下时缩小",
+      "Reducir si no cabe",                            // ES
+      "Réduire si elle ne tient pas",                  // FR
+      "Sığmazsa küçült" };                             // TR
+
+    public static readonly string[] ShrinkTip = {
+      "Scale down the label or block so that it fits with a small margin:\r\n" +
+        "above/under the object - into the object width (along the X axis of the mark),\r\n" +
+        "in the center - into the object extents\r\n" +
+        "or into the free rectangle found by the \"Move onto the part\" option.\r\n" +
+        "For open curves - only if the mark goes beyond the curve extents.",
+      "Уменьшать бирку или блок, чтобы они влезали с небольшим отступом:\r\n" +
+        "над/под объектом - в ширину объекта (вдоль оси X метки),\r\n" +
+        "в центре - в габариты объекта\r\n" +
+        "или в свободный прямоугольник, найденный опцией \"Сдвигать на деталь\".\r\n" +
+        "Для разомкнутых кривых - только если метка выходит за габариты кривой.",
+      "Ridurre l'etichetta o il blocco in modo che entri con un piccolo margine:\r\n" +
+        "sopra/sotto l'oggetto - nella larghezza dell'oggetto (lungo l'asse X del segno),\r\n" +
+        "al centro - nell'ingombro dell'oggetto\r\n" +
+        "o nel rettangolo libero trovato dall'opzione \"Sposta sulla parte\".\r\n" +
+        "Per le curve aperte - solo se il segno esce dall'ingombro della curva.",
+      "Beschriftung oder Block so verkleinern, dass sie mit kleinem Abstand passen:\r\n" +
+        "über/unter dem Objekt - in die Objektbreite (entlang der X-Achse der Markierung),\r\n" +
+        "in der Mitte - in die Objektabmessungen\r\n" +
+        "oder in das von der Option \"Auf das Teil verschieben\" gefundene freie Rechteck.\r\n" +
+        "Bei offenen Kurven - nur wenn die Markierung über die Kurvenabmessungen hinausragt.",
+      "缩小标签或块，使其以较小的边距放入：\r\n" +
+        "在对象上方/下方 - 放入对象宽度（沿标记的 X 轴），\r\n" +
+        "在中心 - 放入对象范围\r\n" +
+        "或放入\"移到零件上\"选项找到的空闲矩形。\r\n" +
+        "对于开放曲线 - 仅当标记超出曲线范围时。",
+      "Reducir la etiqueta o el bloque para que quepa con un pequeño margen:\r\n" +  // ES
+        "encima/debajo del objeto - en el ancho del objeto (a lo largo del eje X de la marca),\r\n" +
+        "en el centro - en las dimensiones del objeto\r\n" +
+        "o en el rectángulo libre encontrado por la opción \"Mover sobre la pieza\".\r\n" +
+        "Para curvas abiertas - solo si la marca sale de las dimensiones de la curva.",
+      "Réduire l'étiquette ou le bloc pour qu'il tienne avec une petite marge :\r\n" +  // FR
+        "au-dessus/en dessous de l'objet - dans la largeur de l'objet (le long de l'axe X de la marque),\r\n" +
+        "au centre - dans l'encombrement de l'objet\r\n" +
+        "ou dans le rectangle libre trouvé par l'option \"Déplacer sur la pièce\".\r\n" +
+        "Pour les courbes ouvertes - seulement si la marque dépasse l'encombrement de la courbe.",
+      "Etiketi veya bloğu küçük bir boşlukla sığacak şekilde küçültün:\r\n" +  // TR
+        "nesnenin üstünde/altında - nesne genişliğine (işaretin X ekseni boyunca),\r\n" +
+        "merkezde - nesnenin boyutlarına\r\n" +
+        "veya \"Parçanın üzerine taşı\" seçeneğiyle bulunan boş dikdörtgene.\r\n" +
+        "Açık eğriler için - yalnızca işaret eğrinin boyutlarını aşarsa." };
 
     public static readonly string[] ColAttrTip = {
       "Attribute Tag",
@@ -583,14 +845,22 @@ namespace AVC
       "Yukarıda" };  // TR
 
     public static readonly string[] AboveTip = {
-      "Over the dimensions of the detail.",
-      "Над габаритами детали",
-      "Oltre le dimensioni del dettaglio.",
-      "Über die Dimensionen des Details.",
-      "在细节的尺寸上。",
-      "Sobre las dimensiones del detalle.",  // ES
-      "Au-dessus des dimensions du détail.",  // FR
-      "Ayrıntının boyutlarının üzerinde." };  // TR
+      "Over the dimensions of the detail.\r\n" +
+        "For open curves - right above the curve at the middle of its length.",
+      "Над габаритами детали.\r\n" +
+        "Для разомкнутых кривых - вплотную над кривой в середине ее длины.",
+      "Oltre le dimensioni del dettaglio.\r\n" +
+        "Per le curve aperte - appena sopra la curva a metà della sua lunghezza.",
+      "Über die Dimensionen des Details.\r\n" +
+        "Bei offenen Kurven - direkt über der Kurve in der Mitte ihrer Länge.",
+      "在细节的尺寸上。\r\n" +
+        "对于开放曲线 - 紧贴在曲线长度中点的上方。",
+      "Sobre las dimensiones del detalle.\r\n" +  // ES
+        "Para curvas abiertas - justo encima de la curva en la mitad de su longitud.",
+      "Au-dessus des dimensions du détail.\r\n" +  // FR
+        "Pour les courbes ouvertes - juste au-dessus de la courbe au milieu de sa longueur.",
+      "Ayrıntının boyutlarının üzerinde.\r\n" +  // TR
+        "Açık eğriler için - eğrinin uzunluğunun ortasında hemen üstünde." };
 
     public static readonly string[] BlockTip = {
       "Use any your block with non-constant attributes.\r\n" +
@@ -631,14 +901,22 @@ namespace AVC
       "Merkezde" };  // TR
 
     public static readonly string[] CenterTip = {
-      "In the geometric center of the details.",
-      "В геометрическом центре детали.",
-      "Nel centro geometrico dei dettagli.",
-      "Im geometrischen Zentrum der Details.",
-      "在细节的几何中心。",
-      "En el centro geométrico del detalle.",  // ES
-      "Au centre géométrique du détail.",  // FR
-      "Ayrıntının geometrik merkezinde." };  // TR
+      "In the geometric center of the details.\r\n" +
+        "For open curves - at the middle of the curve length.",
+      "В геометрическом центре детали.\r\n" +
+        "Для разомкнутых кривых - в середине длины кривой.",
+      "Nel centro geometrico dei dettagli.\r\n" +
+        "Per le curve aperte - a metà della lunghezza della curva.",
+      "Im geometrischen Zentrum der Details.\r\n" +
+        "Bei offenen Kurven - in der Mitte der Kurvenlänge.",
+      "在细节的几何中心。\r\n" +
+        "对于开放曲线 - 在曲线长度的中点。",
+      "En el centro geométrico del detalle.\r\n" +  // ES
+        "Para curvas abiertas - en la mitad de la longitud de la curva.",
+      "Au centre géométrique du détail.\r\n" +  // FR
+        "Pour les courbes ouvertes - au milieu de la longueur de la courbe.",
+      "Ayrıntının geometrik merkezinde.\r\n" +  // TR
+        "Açık eğriler için - eğri uzunluğunun ortasında." };
 
     public static readonly string[] InfoPointText = {
       "InfoPoint",
@@ -724,13 +1002,21 @@ namespace AVC
       "Altında" };  // TR
 
     public static readonly string[] UnderTip = {
-      "Under the dimensions of the detail.",
-      "Под габаритами детали",
-      "Sotto le dimensioni del dettaglio.",
-      "Unter den Abmessungen des Details.",
-      "根据细节的尺寸。",
-      "Debajo de las dimensiones del detalle.",  // ES
-      "En dessous des dimensions du détail.",  // FR
-      "Ayrıntının boyutlarının altında." };  // TR
+      "Under the dimensions of the detail.\r\n" +
+        "For open curves - right under the curve at the middle of its length.",
+      "Под габаритами детали.\r\n" +
+        "Для разомкнутых кривых - вплотную под кривой в середине ее длины.",
+      "Sotto le dimensioni del dettaglio.\r\n" +
+        "Per le curve aperte - appena sotto la curva a metà della sua lunghezza.",
+      "Unter den Abmessungen des Details.\r\n" +
+        "Bei offenen Kurven - direkt unter der Kurve in der Mitte ihrer Länge.",
+      "根据细节的尺寸。\r\n" +
+        "对于开放曲线 - 紧贴在曲线长度中点的下方。",
+      "Debajo de las dimensiones del detalle.\r\n" +  // ES
+        "Para curvas abiertas - justo debajo de la curva en la mitad de su longitud.",
+      "En dessous des dimensions du détail.\r\n" +  // FR
+        "Pour les courbes ouvertes - juste en dessous de la courbe au milieu de sa longueur.",
+      "Ayrıntının boyutlarının altında.\r\n" +  // TR
+        "Açık eğriler için - eğrinin uzunluğunun ortasında hemen altında." };
   }
 }

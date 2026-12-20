@@ -41,11 +41,22 @@ namespace AVC
       "get_geometry gives extents, ECS and contours of entities (curves as polylines, boundaries of hatches and regions, " +
       "mesh vertices, lay matrix and CNC analysis of solids). " +
       "batch runs several tool calls in one request.\n" +
-      "Editing: create_annotation creates texts, mtexts, multileaders, dimensions and tables; create_geometry creates curves, " +
-      "regions, extruded solids, hatches, wipeouts, points, rays, xlines and solid primitives by exact data (prefer it to drawing " +
-      "commands); transform_entities (more_tools) " +
-      "moves, rotates, scales, mirrors entities or applies a matrix; copy_blocks (more_tools) copies block definitions from " +
-      "the template or another drawing. run_command runs a CAD command line with preselected objects (handles of entities " +
+      "Editing: always prefer specialized tools to CAD commands in run_command: they take exact data, need no object snaps, UCS " +
+      "or prompts, check all values first and make one undo step. " +
+      "create_geometry - curves, regions, solids (a closed contour with holes extruded by thickness), hatches, wipeouts, points, rays, " +
+      "xlines and solid primitives instead of LINE, PLINE, CIRCLE, ARC, REGION, EXTRUDE, BOX, CYLINDER, HATCH...; to extrude " +
+      "an existing closed curve pass its contour and ecs from get_geometry to create_geometry type=Solid. " +
+      "create_annotation - texts, mtexts, multileaders, dimensions and tables instead of TEXT, MTEXT, MLEADER, DIM..., TABLE. " +
+      "transform_entities (more_tools) instead of MOVE, ROTATE, SCALE, MIRROR; set_properties instead of CHPROP, CHANGE, -LAYER " +
+      "for properties of objects and layers; set/create_cad_style instead of -STYLE, -DIMSTYLE...; set_sysvar instead of SETVAR; " +
+      "get_properties, get_geometry instead of LIST, ID, AREA; set_selection instead of SELECT; copy_blocks (more_tools) copies " +
+      "block definitions from the template or another drawing. " +
+      "Use run_command only for A>V>C> commands, for operations without a specialized tool (fillets, trims, arrays, " +
+      "erasing...) or when the user asks for a command. Of commands with similar functions prefer A>V>C> commands to CAD commands: " +
+      "A>V>C> commands process the objects preselected by run_command handles without prompts, e.g. SUnion, SInt instead of " +
+      "UNION, INTERSECT for solids, CUnion, CInt for closed curves; AutoCAD UNION ignores the preselection and asks the user " +
+      "to select objects, which stops run_command until the user answers (SSub, CSub also ask for the subtracted objects). " +
+      "run_command runs a CAD command line with preselected objects (handles of entities " +
       "or of layers, blocks, styles... e.g. for AErase) and reports its messages, created, modified, erased objects and " +
       "changed system variables; commands dangerous for the computer or private data are blocked, " +
       "system variables are changed only with set_sysvar.\n" +
@@ -955,6 +966,11 @@ namespace AVC
     public static readonly string
     RunCommand = "Run a CAD command line in the active drawing and report what happened: command line output, commands with " +
       "their status, created, modified and erased objects, changed system variables. " +
+      "Use it only for A>V>C> commands, operations without a specialized tool or at the user's request: create curves, regions, " +
+      "solids (instead of EXTRUDE, BOX...), hatches with create_geometry, texts, dimensions, leaders, tables with create_annotation, " +
+      "move, rotate, scale, mirror with transform_entities, change properties with set_properties. " +
+      "Prefer A>V>C> commands to CAD commands with similar functions: they take the preselected handles without prompts " +
+      "(SUnion instead of _UNION, which asks the user to select objects). " +
       "Space or line break acts as Enter (in text prompts only a line break); add line breaks to finish commands that repeat prompts. " +
       "Use English names with _ (_LINE, option _C) and - for command line versions without dialogs (-LAYER). " +
       "Dialogs are off (FILEDIA=0, CMDDIA=0): file names are asked in the command line. " +
@@ -972,7 +988,7 @@ namespace AVC
     RunCommand2 = " A>V>C> commands also check their own licenses.";
 
     public static readonly string
-    RunCommandCommandArg = "Command line with options and values, e.g. \"_CIRCLE 0,0 50\" or \"_-LAYER _M Walls _C 1 Walls\\n\\n\"";
+    RunCommandCommandArg = "Command line with options and values, e.g. \"SUnion\" with handles of solids or \"_-LAYER _M Walls _C 1 Walls\\n\\n\"";
 
     public static readonly string
     RunCommandHandlesArg = "Optional handles of objects to select before the command";
@@ -996,6 +1012,7 @@ namespace AVC
     public static readonly string
     CreateAnnotation = "Create an annotation in a drawing: Text, MText, MLeader, dimensions (Linear, Aligned, Angular, Angular3Point, " +
       "Radial, Diametric, Ordinate, Arc) or Table, with a CAD style (list_cad_styles) and optional properties. " +
+      "Use it instead of TEXT, MTEXT, MLEADER, DIM..., TABLE commands. " +
       "Points by type: Text, MText - insertion point; MLeader - arrow, content point, more arrows; " +
       "Linear, Aligned - two extension line points and a dimension line point; Angular - start and end of line 1, of line 2, arc point; " +
       "Angular3Point - center, two points, arc point; Radial - center, point on the curve; Diametric - two opposite points on the circle; " +
@@ -1047,7 +1064,8 @@ namespace AVC
 
     public static readonly string
     CreateGeometry = "Create geometry by exact data in one undo step: curves, regions, solids, hatches, wipeouts, points, rays, xlines " +
-      "and solid primitives. Prefer it to drawing commands: no object snaps, UCS or prompts. " +
+      "and solid primitives. Use it instead of drawing commands (LINE, PLINE, CIRCLE, REGION, EXTRUDE, BOX, CYLINDER, HATCH...): " +
+      "no object snaps, UCS or prompts. To extrude an existing closed curve pass its contour and ecs from get_geometry as a Solid. " +
       "Contours: vertices \"x,y[,bulge]\" in the object's ECS, bulge of the segment to the next vertex = tan(arc angle/4), " +
       "positive counterclockwise (the get_geometry format; a circle - 2 vertices with bulge 1). " +
       "Types and fields: Polyline (vertices, closed), Curve (Line, Arc, Circle or Polyline by the vertices), Circle (center, radius), " +
@@ -1145,6 +1163,7 @@ namespace AVC
 
     public static readonly string
     TransformEntities = "Transform entities by a matrix or by scale, rotate, mirror, move (applied in this order about basePoint). " +
+      "Use it instead of MOVE, ROTATE, SCALE, MIRROR commands. " +
       "One undo step ATransform. Non-uniform scaling fails for circles, arcs, texts and blocks with such restriction. " +
       "Mirrored texts follow MIRRTEXT only in the MIRROR command: here they are mirrored as geometry.";
 
